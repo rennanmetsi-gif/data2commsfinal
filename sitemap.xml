@@ -54,6 +54,11 @@ layout: null
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>{{ site.url }}/cabotegravir/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>{{ site.url }}/sobre.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>

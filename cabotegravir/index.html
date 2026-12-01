@@ -3,9 +3,9 @@ layout: default
 permalink: /cabotegravir/
 nav_active: cabotegravir
 reading_progress: true
-title: "Cabotegravir no SUS: por que a PrEP injetável foi barrada e como reverter | data2comms"
-social_title: "PrEP injetável barrada no SUS: entenda os dados e assine a petição"
-description: "Em 23 de novembro de 2026, a Conitec virou o voto para 10 a 3 contra o cabotegravir no SUS. Veja os números, a disputa com a GSK, a análise política e assine a petição."
+title: "PrEP injetável barrada no SUS: entenda o caso do cabotegravir e assine a petição | data2comms"
+social_title: "O SUS barrou a injeção que previne o HIV por dois meses. A decisão ainda pode ser revertida."
+description: "A Conitec votou 10 a 3 contra o cabotegravir no SUS após a GSK recusar baixar o preço. Entenda os dados, a disputa política e assine a petição antes da portaria final."
 og_type: article
 date: 2026-12-01
 og_image: /cabotegravir/assets/apretude-fiocruz.jpg
@@ -13,21 +13,24 @@ image_alt: "Frasco brasileiro de cabotegravir injetável (Apretude 600 mg/3 mL, 
 ---
 
 <style>
+  .cab-page {
+    background: var(--white);
+    color: var(--ink);
+  }
+
   .cab-hero,
-  .cab-sec {
+  .cab-article {
     overflow-x: clip;
   }
 
   .cab-hero-grid > *,
-  .cab-stat-strip > *,
-  .cab-cols-2 > *,
-  .cab-cols-3 > *,
-  .cab-split > *,
-  .cab-alert-band > * {
+  .cab-two > *,
+  .cab-alert-grid > *,
+  .cab-vote-grid > * {
     min-width: 0;
   }
 
-  /* Hero editorial direto ao ponto */
+  /* HERO: direto, equilibrado e sem ruído */
   .cab-hero {
     background: var(--paper);
     border-bottom: 1px solid var(--line);
@@ -36,7 +39,7 @@ image_alt: "Frasco brasileiro de cabotegravir injetável (Apretude 600 mg/3 mL, 
 
   @media (min-width: 960px) {
     .cab-hero {
-      padding: 4rem 0 4.5rem;
+      padding: 4.25rem 0 4.75rem;
     }
   }
 
@@ -44,53 +47,53 @@ image_alt: "Frasco brasileiro de cabotegravir injetável (Apretude 600 mg/3 mL, 
     display: grid;
     grid-template-columns: 1fr;
     gap: 2.5rem;
-    align-items: start;
+    align-items: center;
   }
 
   @media (min-width: 1024px) {
     .cab-hero-grid {
-      grid-template-columns: 1.16fr 0.84fr;
-      gap: 3.5rem;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 4rem;
     }
   }
 
   .cab-h1 {
-    font-size: clamp(2rem, 4.1vw, 3.35rem);
+    font-size: clamp(2rem, 3.85vw, 3.15rem);
     font-weight: 800;
-    line-height: 1.06;
-    letter-spacing: -0.042em;
+    line-height: 1.08;
+    letter-spacing: -0.04em;
     color: var(--ink);
     margin: 0 0 1.25rem;
   }
 
   .cab-lead {
-    font-size: clamp(1.05rem, 1.3vw, 1.18rem);
+    font-size: clamp(1.04rem, 1.25vw, 1.15rem);
     line-height: 1.66;
     color: #363B45;
-    max-width: 590px;
-    margin: 0 0 1.85rem;
-  }
-
-  /* Contador limpo e integrado */
-  .cab-counter {
-    border-top: 2px solid var(--ink);
-    border-bottom: 1px solid var(--line-strong);
-    padding: 1.25rem 0;
+    margin: 0 0 1.75rem;
     max-width: 560px;
-    margin-bottom: 1.65rem;
   }
 
-  .cab-counter-top {
+  .cab-counter-panel {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--r-md);
+    padding: 1.3rem 1.45rem;
+    max-width: 540px;
+    margin-bottom: 1.45rem;
+  }
+
+  .cab-counter-row {
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
     justify-content: space-between;
-    gap: 0.45rem 1rem;
-    margin-bottom: 0.7rem;
+    gap: 0.4rem 1rem;
+    margin-bottom: 0.65rem;
   }
 
   .cab-counter-num {
-    font-size: clamp(2.1rem, 3.4vw, 2.85rem);
+    font-size: clamp(2rem, 3vw, 2.55rem);
     font-weight: 800;
     line-height: 1;
     letter-spacing: -0.04em;
@@ -98,11 +101,11 @@ image_alt: "Frasco brasileiro de cabotegravir injetável (Apretude 600 mg/3 mL, 
     font-variant-numeric: tabular-nums;
   }
 
-  .cab-counter-label {
+  .cab-counter-unit {
     font-size: 0.94rem;
     font-weight: 600;
-    color: var(--gray-600);
-    margin-left: 0.45rem;
+    color: #363B45;
+    margin-left: 0.4rem;
   }
 
   .cab-counter-goal {
@@ -111,60 +114,71 @@ image_alt: "Frasco brasileiro de cabotegravir injetável (Apretude 600 mg/3 mL, 
     color: var(--gray-600);
   }
 
-  .cab-progress-track {
+  .cab-bar-track {
     width: 100%;
-    height: 8px;
+    height: 9px;
     border-radius: 999px;
-    background: #DFE3E8;
+    background: var(--gray-100);
     overflow: hidden;
   }
 
-  .cab-progress-fill {
+  .cab-bar-fill {
     height: 100%;
     width: 7%;
     border-radius: 999px;
     background: var(--ink);
     position: relative;
-    transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1);
   }
 
-  .cab-progress-fill::after {
+  .cab-bar-fill::after {
     content: "";
     position: absolute;
     inset: 0;
     background: linear-gradient(90deg, var(--ink) 0%, #374151 60%, var(--green) 100%);
   }
 
-  .cab-counter-sub {
+  .cab-counter-note {
     margin: 0.65rem 0 0;
     font-size: 0.84rem;
-    line-height: 1.52;
+    line-height: 1.5;
     color: var(--gray-600);
   }
 
-  .cab-hero-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem;
+  .cab-hero-pdf {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--ink);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 1.5px;
+    padding: 0.3rem 0;
   }
 
-  /* Formulário da petição na hero */
-  .cab-sign-box {
+  .cab-hero-pdf:hover {
+    background: var(--green);
+  }
+
+  /* Formulário da petição */
+  .cab-form-card {
     background: var(--white);
     border: 1px solid var(--line-strong);
     border-top: 4px solid var(--ink);
     border-radius: var(--r-md);
     padding: 1.75rem;
-    box-shadow: var(--shadow-sm);
+    box-shadow: var(--shadow-md);
   }
 
   @media (min-width: 640px) {
-    .cab-sign-box {
+    .cab-form-card {
       padding: 2rem;
     }
   }
 
-  .cab-sign-title {
+  .cab-form-title {
     font-size: 1.28rem;
     font-weight: 700;
     letter-spacing: -0.025em;
@@ -172,7 +186,7 @@ image_alt: "Frasco brasileiro de cabotegravir injetável (Apretude 600 mg/3 mL, 
     margin: 0 0 0.4rem;
   }
 
-  .cab-sign-sub {
+  .cab-form-sub {
     font-size: 0.9rem;
     line-height: 1.55;
     color: var(--gray-600);
@@ -242,7 +256,7 @@ image_alt: "Frasco brasileiro de cabotegravir injetável (Apretude 600 mg/3 mL, 
 
   .cab-receipt-code {
     display: inline-block;
-    margin: 0.65rem 0;
+    margin: 0.6rem 0;
     padding: 0.35rem 0.65rem;
     border-radius: var(--r-sm);
     background: var(--white);
@@ -260,8 +274,8 @@ image_alt: "Frasco brasileiro de cabotegravir injetável (Apretude 600 mg/3 mL, 
     margin-top: 0.75rem;
   }
 
-  /* Subnavegação pegajosa */
-  .cab-subnav {
+  /* Barra de navegação enxuta: só 5 capítulos + Assinar */
+  .cab-nav {
     position: sticky;
     top: 72px;
     z-index: 30;
@@ -271,352 +285,348 @@ image_alt: "Frasco brasileiro de cabotegravir injetável (Apretude 600 mg/3 mL, 
     border-bottom: 1px solid var(--line);
   }
 
-  .cab-subnav-inner {
+  .cab-nav-inner {
     display: flex;
     align-items: center;
-    gap: 0.25rem;
+    gap: 0.35rem;
     overflow-x: auto;
-    padding: 0.62rem 0;
+    padding: 0.65rem 0;
     scrollbar-width: none;
   }
 
-  .cab-subnav-inner::-webkit-scrollbar {
+  .cab-nav-inner::-webkit-scrollbar {
     display: none;
   }
 
-  .cab-subnav-link {
+  .cab-nav-link {
     flex-shrink: 0;
-    padding: 0.4rem 0.68rem;
+    padding: 0.44rem 0.82rem;
     border-radius: var(--r-sm);
-    font-size: 0.8rem;
+    font-size: 0.84rem;
     font-weight: 600;
     color: var(--gray-600);
     transition: background-color 0.16s ease, color 0.16s ease;
   }
 
-  .cab-subnav-link:hover {
+  .cab-nav-link:hover {
     background: var(--paper);
     color: var(--ink);
   }
 
-  .cab-subnav-cta {
+  .cab-nav-cta {
     margin-left: auto;
     background: var(--green);
     color: var(--ink);
   }
 
-  .cab-subnav-cta:hover {
+  .cab-nav-cta:hover {
     background: var(--ink);
     color: var(--white);
   }
 
-  /* Faixa editorial de 4 números (sem caixas SaaS) */
-  .cab-stat-band {
-    background: var(--white);
-    border-bottom: 1px solid var(--line);
-    padding: 2.5rem 0;
-  }
-
-  .cab-stat-strip {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1.75rem;
-  }
-
-  @media (min-width: 640px) {
-    .cab-stat-strip {
-      grid-template-columns: repeat(2, 1fr);
-      gap: 2rem;
-    }
-  }
-
-  @media (min-width: 1024px) {
-    .cab-stat-strip {
-      grid-template-columns: repeat(4, 1fr);
-      gap: 0;
-    }
-    .cab-stat-item {
-      padding: 0 1.65rem;
-      border-left: 1px solid var(--line-strong);
-    }
-    .cab-stat-item:first-child {
-      padding-left: 0;
-      border-left: 0;
-    }
-    .cab-stat-item:last-child {
-      padding-right: 0;
-    }
-  }
-
-  .cab-stat-val {
-    font-size: clamp(1.75rem, 2.5vw, 2.25rem);
-    font-weight: 800;
-    line-height: 1.06;
-    letter-spacing: -0.04em;
-    color: var(--ink);
-    margin-bottom: 0.5rem;
-  }
-
-  .cab-stat-desc {
-    font-size: 0.92rem;
-    line-height: 1.54;
-    color: #363B45;
-    margin: 0;
-  }
-
-  /* Seções editoriais de revista/jornal */
-  .cab-sec {
-    padding: 3.75rem 0;
-    border-bottom: 1px solid var(--line);
-    scroll-margin-top: 132px;
+  /* CORPO DA REPORTAGEM: uma coluna central de leitura + respiros amplos para fotos e gráficos */
+  .cab-article {
+    padding: 3.5rem 0 5rem;
   }
 
   @media (min-width: 960px) {
-    .cab-sec {
-      padding: 5rem 0;
+    .cab-article {
+      padding: 4.75rem 0 6rem;
     }
   }
 
-  .cab-sec-white { background: var(--white); }
-  .cab-sec-paper { background: var(--paper); }
+  .cab-col {
+    width: 100%;
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
 
-  .cab-h2 {
-    font-size: clamp(1.65rem, 3vw, 2.35rem);
+  .cab-wide {
+    width: 100%;
+    max-width: 1040px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .cab-chapter {
+    padding-top: 3.5rem;
+    margin-top: 3.5rem;
+    border-top: 1px solid var(--line);
+    scroll-margin-top: 132px;
+  }
+
+  .cab-chapter:first-child {
+    padding-top: 0;
+    margin-top: 0;
+    border-top: 0;
+  }
+
+  .cab-article h2 {
+    font-size: clamp(1.65rem, 3vw, 2.3rem);
     font-weight: 800;
-    line-height: 1.13;
+    line-height: 1.14;
     letter-spacing: -0.036em;
     color: var(--ink);
-    margin: 0 0 0.85rem;
-    max-width: 24ch;
+    margin: 0 0 1.25rem;
   }
 
-  .cab-h3 {
-    font-size: 1.18rem;
+  .cab-article h3 {
+    font-size: clamp(1.18rem, 1.8vw, 1.38rem);
     font-weight: 700;
-    letter-spacing: -0.02em;
-    line-height: 1.3;
+    line-height: 1.28;
+    letter-spacing: -0.025em;
     color: var(--ink);
-    margin: 0 0 0.65rem;
+    margin: 2.5rem 0 0.85rem;
   }
 
-  .cab-intro {
-    font-size: 1.06rem;
-    line-height: 1.68;
-    color: #363B45;
-    max-width: 68ch;
-    margin: 0 0 2.5rem;
+  .cab-article p {
+    font-size: 1.07rem;
+    line-height: 1.78;
+    color: #20242B;
+    margin: 0 0 1.25rem;
   }
 
-  .cab-p {
-    font-size: 1.01rem;
-    line-height: 1.74;
-    color: #242830;
-    margin: 0 0 1.05rem;
-    max-width: 68ch;
-  }
-
-  .cab-p:last-child {
+  .cab-article p:last-child {
     margin-bottom: 0;
   }
 
-  .cab-source {
+  .cab-article strong {
+    color: var(--ink);
+  }
+
+  .cab-article a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1.5px;
+  }
+
+  .cab-article a:hover {
+    background: var(--green);
+  }
+
+  .cab-article a.btn {
+    text-decoration: none;
+  }
+
+  .cab-article a.btn-dark {
+    color: var(--white);
+  }
+
+  .cab-article a.btn-dark:hover {
+    background: var(--green);
+    color: var(--ink);
+  }
+
+  .cab-article a.btn-outline {
+    color: var(--ink);
+  }
+
+  .cab-article a.btn-outline:hover {
+    background: var(--paper);
+  }
+
+  .cab-article a.btn-green {
+    color: var(--ink);
+  }
+
+  .cab-article a.btn-green:hover {
+    background: var(--ink);
+    color: var(--white);
+  }
+
+  /* Fotos em destaque */
+  .cab-media {
+    margin: 2.5rem auto;
+  }
+
+  .cab-media figure {
+    margin: 0;
+  }
+
+  .cab-media img {
     display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--r-md);
+    border: 1px solid var(--line);
+  }
+
+  .cab-media figcaption {
     margin-top: 0.75rem;
+    font-size: 0.86rem;
+    line-height: 1.55;
+    color: var(--gray-600);
+    max-width: 720px;
+  }
+
+  .cab-media figcaption strong {
+    color: var(--ink);
+  }
+
+  /* Caixas visuais de dados integradas à narrativa */
+  .cab-graphic {
+    margin: 2.5rem auto;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--r-md);
+    padding: 1.65rem;
+  }
+
+  @media (min-width: 768px) {
+    .cab-graphic {
+      padding: 2.25rem;
+    }
+  }
+
+  .cab-graphic-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin: 0 0 0.45rem;
+  }
+
+  .cab-graphic-sub {
+    font-size: 0.94rem;
+    line-height: 1.55;
+    color: var(--gray-600);
+    margin: 0 0 1.5rem;
+  }
+
+  .cab-graphic-source {
+    margin: 1.1rem 0 0;
     font-size: 0.8rem;
+    line-height: 1.5;
+    color: var(--gray-600);
+  }
+
+  /* Comparativo limpo de barras HTML (muito mais legível no celular que SVG largo!) */
+  .cab-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .cab-bar-item-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.25rem 1rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .cab-bar-label {
+    font-size: 0.96rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .cab-bar-val {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .cab-bar-val.is-red { color: #B91C1C; }
+  .cab-bar-val.is-green { color: #3F6212; }
+  .cab-bar-val.is-muted { color: var(--gray-600); }
+
+  .cab-meter {
+    width: 100%;
+    height: 16px;
+    border-radius: 5px;
+    background: #E4E7EC;
+    overflow: hidden;
+  }
+
+  .cab-meter-fill {
+    height: 100%;
+    border-radius: 5px;
+    background: var(--ink);
+  }
+
+  .cab-meter-fill.is-red { background: #B91C1C; }
+  .cab-meter-fill.is-lime { background: #65A30D; }
+  .cab-meter-fill.is-muted { background: #9CA3AF; }
+
+  .cab-bar-hint {
+    margin: 0.35rem 0 0;
+    font-size: 0.84rem;
     line-height: 1.48;
     color: var(--gray-600);
   }
 
-  .cab-source a {
-    color: var(--ink);
-    text-decoration: underline;
-    text-underline-offset: 2px;
-  }
-
-  /* Grids editoriais abertos com filetes */
-  .cab-split {
+  /* Mini-métricas ligadas ao estudo da Fiocruz (dentro do mesmo gráfico, com contexto!) */
+  .cab-fiocruz-facts {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 2.25rem;
-    align-items: start;
+    gap: 1rem;
+    margin-top: 1.65rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line-strong);
   }
 
-  @media (min-width: 920px) {
-    .cab-split {
-      grid-template-columns: 1.08fr 0.92fr;
-      gap: 3.5rem;
-    }
-  }
-
-  .cab-cols-2 {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 2rem;
-  }
-
-  .cab-cols-3 {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 2rem;
-  }
-
-  @media (min-width: 768px) {
-    .cab-cols-2 {
-      grid-template-columns: repeat(2, 1fr);
-      gap: 2.25rem 3rem;
-    }
-    .cab-cols-3 {
+  @media (min-width: 680px) {
+    .cab-fiocruz-facts {
       grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+  }
+
+  .cab-fact-num {
+    font-size: 1.65rem;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    color: var(--ink);
+    line-height: 1.1;
+    margin-bottom: 0.3rem;
+  }
+
+  .cab-fact-text {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: #363B45;
+    margin: 0;
+  }
+
+  /* Alerta de maio de 2027 com foto de Beatriz Grinsztejn */
+  .cab-alert-box {
+    margin: 2.75rem auto;
+    background: var(--ink);
+    color: var(--white);
+    border-radius: var(--r-md);
+    padding: 1.65rem;
+  }
+
+  @media (min-width: 820px) {
+    .cab-alert-box {
+      padding: 2.25rem;
+    }
+  }
+
+  .cab-alert-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    align-items: center;
+  }
+
+  @media (min-width: 820px) {
+    .cab-alert-grid {
+      grid-template-columns: 0.85fr 1.15fr;
       gap: 2.25rem;
     }
   }
 
-  .cab-ruled-item {
-    border-top: 1px solid var(--line-strong);
-    padding-top: 1.35rem;
-  }
-
-  .cab-ruled-heavy {
-    border-top: 2px solid var(--ink);
-    padding-top: 1.35rem;
-  }
-
-  .cab-prose-stack {
-    display: flex;
-    flex-direction: column;
-    gap: 1.85rem;
-  }
-
-  /* Fotos editoriais limpas */
-  .cab-figure {
-    margin: 0;
-  }
-
-  .cab-figure img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: var(--r-sm);
-    border: 1px solid var(--line);
-    object-fit: cover;
-  }
-
-  .cab-figure figcaption {
-    margin-top: 0.7rem;
-    font-size: 0.84rem;
-    line-height: 1.52;
-    color: var(--gray-600);
-  }
-
-  .cab-figure figcaption strong {
-    color: var(--ink);
-  }
-
-  /* Gráficos SVG integrados à página */
-  .cab-chart-wrap {
-    margin: 2rem 0 0;
-  }
-
-  .cab-chart-svg {
-    width: 100%;
-    height: auto;
-    display: block;
-  }
-
-  /* Tabela limpa estilo jornal */
-  .cab-table-wrap {
-    overflow-x: auto;
-    border-top: 2px solid var(--ink);
-    border-bottom: 1px solid var(--line-strong);
-    background: var(--white);
-    margin-top: 2.75rem;
-  }
-
-  .cab-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 0.92rem;
-    min-width: 620px;
-  }
-
-  .cab-table th,
-  .cab-table td {
-    text-align: left;
-    padding: 1rem 1rem 1rem 0;
-    border-bottom: 1px solid var(--line);
-    vertical-align: top;
-    line-height: 1.52;
-  }
-
-  .cab-table th:first-child,
-  .cab-table td:first-child {
-    padding-left: 1rem;
-  }
-
-  .cab-table th:last-child,
-  .cab-table td:last-child {
-    padding-right: 1rem;
-  }
-
-  .cab-table thead th {
-    font-size: 0.78rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    color: var(--gray-600);
-    background: var(--paper);
-  }
-
-  .cab-table tbody tr:last-child td {
-    border-bottom: 0;
-  }
-
-  .cab-table .is-highlight td {
-    background: #F4FBE4;
-    color: var(--ink);
-  }
-
-  /* Faixa escura editorial para o alerta de maio de 2027 */
-  .cab-alert-band {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1.75rem;
-    align-items: center;
-    background: var(--ink);
-    color: var(--white);
-    border-radius: var(--r-md);
-    padding: 1.75rem;
-    margin-top: 3rem;
-  }
-
-  @media (min-width: 820px) {
-    .cab-alert-band {
-      grid-template-columns: 0.82fr 1.18fr;
-      padding: 2.25rem;
-      gap: 2.5rem;
-    }
-  }
-
-  .cab-alert-band h3 {
-    color: var(--green);
-    font-size: 1.38rem;
-    line-height: 1.22;
-    letter-spacing: -0.025em;
-    margin: 0 0 0.85rem;
-  }
-
-  .cab-alert-band p {
-    color: #DCE1E9;
-    font-size: 0.98rem;
-    line-height: 1.66;
-    margin: 0 0 0.9rem;
-  }
-
-  .cab-alert-band p:last-of-type {
-    margin-bottom: 0;
-  }
-
-  .cab-alert-photo img {
+  .cab-alert-box img {
     width: 100%;
     display: block;
     border-radius: var(--r-sm);
@@ -629,1052 +639,1010 @@ image_alt: "Frasco brasileiro de cabotegravir injetável (Apretude 600 mg/3 mL, 
     color: #B4BCC8;
   }
 
-  /* Linha do tempo enxuta sem caixas */
-  .cab-timeline {
+  .cab-alert-box h3 {
+    color: var(--green);
+    margin: 0 0 0.85rem;
+    font-size: 1.35rem;
+  }
+
+  .cab-alert-box p {
+    color: #DCE1E9;
+    font-size: 0.98rem;
+    line-height: 1.68;
+    margin: 0 0 0.9rem;
+  }
+
+  .cab-alert-box p:last-of-type {
+    margin-bottom: 0;
+  }
+
+  .cab-alert-box strong {
+    color: var(--white);
+  }
+
+  .cab-alert-box a {
+    color: var(--green);
+  }
+
+  .cab-alert-box a:hover {
+    color: var(--ink);
+  }
+
+  /* Tabela limpa */
+  .cab-table-wrap {
+    overflow-x: auto;
+    border-top: 2px solid var(--ink);
+    border-bottom: 1px solid var(--line-strong);
+    margin: 2rem 0 0.75rem;
+    background: var(--white);
+  }
+
+  .cab-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+    min-width: 600px;
+  }
+
+  .cab-table th,
+  .cab-table td {
+    text-align: left;
+    padding: 0.95rem 0.9rem;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+    line-height: 1.52;
+  }
+
+  .cab-table thead th {
+    background: var(--paper);
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .cab-table tbody tr:last-child td {
+    border-bottom: 0;
+  }
+
+  .cab-table tr.is-hl td {
+    background: #F4FBE4;
+  }
+
+  /* Listas limpas de leitura */
+  .cab-list {
     list-style: none;
     padding: 0;
-    margin: 2.5rem 0 0;
-    border-top: 1px solid var(--line-strong);
+    margin: 1.5rem 0;
+    border-top: 1px solid var(--line);
   }
 
-  .cab-timeline li {
+  .cab-list li {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 1.02rem;
+    line-height: 1.68;
+    color: #20242B;
+  }
+
+  /* Placar Antes e Depois da Conitec */
+  .cab-vote-grid {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 0.35rem 2rem;
-    padding: 1.35rem 0;
-    border-bottom: 1px solid var(--line);
+    gap: 1.5rem;
   }
 
-  @media (min-width: 768px) {
-    .cab-timeline li {
-      grid-template-columns: 210px 1fr;
-      align-items: baseline;
+  @media (min-width: 780px) {
+    .cab-vote-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
     }
   }
 
-  .cab-tl-date {
-    font-size: 0.88rem;
-    font-weight: 700;
-    color: var(--ink);
-  }
-
-  .cab-tl-body h3 {
-    font-size: 1.08rem;
-    font-weight: 700;
-    color: var(--ink);
-    margin: 0 0 0.35rem;
-  }
-
-  .cab-tl-body p {
-    font-size: 0.96rem;
-    line-height: 1.62;
-    color: #363B45;
-    margin: 0;
-    max-width: 66ch;
-  }
-
-  /* Placar comparativo de votos */
-  .cab-vote-wrap {
-    margin-top: 3rem;
-  }
-
-  .cab-vote-score {
-    display: flex;
-    align-items: baseline;
-    gap: 0.6rem;
-    margin: 0.35rem 0 1rem;
-  }
-
-  .cab-vote-big {
-    font-size: 2.2rem;
-    font-weight: 800;
-    letter-spacing: -0.04em;
-    color: var(--ink);
-  }
-
-  .cab-vote-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem;
-    margin-top: 0.45rem;
-  }
-
-  .cab-chip {
-    display: inline-flex;
-    align-items: center;
-    padding: 0.26rem 0.58rem;
-    border-radius: 3px;
-    font-size: 0.78rem;
-    font-weight: 600;
-  }
-
-  .cab-chip-yes {
-    background: #ECFCCB;
-    color: #1A2E05;
-    border: 1px solid #BEF264;
-  }
-
-  .cab-chip-no {
-    background: #FEE2E2;
-    color: #7F1D1D;
-    border: 1px solid #FECACA;
-  }
-
-  .cab-chip-abs {
-    background: var(--gray-100);
-    color: var(--gray-600);
+  .cab-vote-box {
+    background: var(--white);
     border: 1px solid var(--line-strong);
+    border-radius: var(--r-sm);
+    padding: 1.45rem;
   }
 
-  /* Citações da plenária estilo reportagem */
-  .cab-quote-item {
-    border-left: 3px solid var(--ink);
-    padding-left: 1.35rem;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 0.9rem;
+  .cab-vote-box.is-final {
+    border-color: var(--ink);
+    border-top: 4px solid var(--ink);
   }
 
-  .cab-quote-who {
-    font-size: 0.82rem;
+  .cab-vote-date {
+    font-size: 0.84rem;
     font-weight: 700;
     color: var(--gray-600);
     margin-bottom: 0.35rem;
   }
 
-  .cab-quote-text {
-    font-size: 1.05rem;
-    font-weight: 600;
-    line-height: 1.56;
+  .cab-vote-score {
+    font-size: 1.85rem;
+    font-weight: 800;
+    letter-spacing: -0.035em;
     color: var(--ink);
-    margin: 0 0 0.7rem;
+    margin-bottom: 0.85rem;
   }
 
-  .cab-quote-note {
-    font-size: 0.94rem;
-    line-height: 1.62;
-    color: #363B45;
-    margin: 0;
-  }
-
-  .cab-ts-link {
-    display: inline-flex;
-    align-items: center;
-    align-self: flex-start;
-    font-size: 0.84rem;
+  .cab-vote-group {
+    font-size: 0.82rem;
     font-weight: 700;
     color: var(--ink);
-    text-decoration: underline;
-    text-underline-offset: 3px;
-    padding: 0.15rem 0;
+    margin: 0.75rem 0 0.4rem;
   }
 
-  .cab-ts-link:hover {
-    background: var(--green);
+  .cab-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.38rem;
   }
 
-  /* Coluna de análise política estilo ensaio de revista */
-  .cab-essay-list {
-    max-width: 740px;
+  .cab-chip {
+    display: inline-flex;
+    padding: 0.24rem 0.56rem;
+    border-radius: 3px;
+    font-size: 0.78rem;
+    font-weight: 600;
+  }
+
+  .cab-chip-yes { background: #ECFCCB; color: #1A2E05; border: 1px solid #BEF264; }
+  .cab-chip-no  { background: #FEE2E2; color: #7F1D1D; border: 1px solid #FECACA; }
+  .cab-chip-abs { background: var(--gray-100); color: var(--gray-600); border: 1px solid var(--line-strong); }
+
+  /* Citações da plenária */
+  .cab-quote {
+    margin: 1.75rem 0;
+    padding: 1.25rem 1.45rem;
+    background: var(--paper);
+    border-left: 4px solid var(--ink);
+    border-radius: 0 var(--r-sm) var(--r-sm) 0;
+  }
+
+  .cab-quote p {
+    font-size: 1.03rem;
+    line-height: 1.68;
+    margin-bottom: 0.65rem;
+  }
+
+  .cab-quote footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    font-size: 0.84rem;
+    color: var(--gray-600);
+  }
+
+  /* Duas frentes (MPF e Câmara) */
+  .cab-two {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  @media (min-width: 860px) {
+    .cab-two {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2.25rem;
+    }
+  }
+
+  .cab-front-box {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--r-md);
+    padding: 1.75rem;
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
+    gap: 1.25rem;
   }
 
-  .cab-essay-item {
-    border-top: 1px solid var(--line-strong);
-    padding: 1.85rem 0;
+  .cab-front-box h3 {
+    margin-top: 0;
   }
 
-  .cab-essay-item:first-child {
-    border-top: 2px solid var(--ink);
+  .cab-front-box p {
+    font-size: 0.98rem;
   }
 
-  .cab-essay-item h3 {
-    font-size: clamp(1.2rem, 2vw, 1.42rem);
-    font-weight: 700;
-    letter-spacing: -0.025em;
-    line-height: 1.26;
-    color: var(--ink);
-    margin: 0 0 0.85rem;
+  .cab-front-box .cab-list li {
+    font-size: 0.93rem;
+    padding: 0.72rem 0;
   }
 
-  /* Listas limpas das frentes institucionais */
-  .cab-front-list {
-    list-style: none;
-    padding: 0;
-    margin: 1.15rem 0 1.6rem;
-    border-top: 1px solid var(--line);
+  /* Modelo de e-mail */
+  .cab-email-wrap {
+    margin-top: 2.5rem;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--r-md);
+    padding: 1.65rem;
   }
 
-  .cab-front-list li {
-    padding: 0.8rem 0;
-    border-bottom: 1px solid var(--line);
-    font-size: 0.95rem;
-    line-height: 1.58;
-    color: #242830;
-  }
-
-  /* Bloco do e-mail */
-  .cab-email-box {
+  .cab-email-pre {
     background: var(--white);
     border: 1px solid var(--line-strong);
     border-radius: var(--r-sm);
-    padding: 1.5rem;
-    font-size: 0.91rem;
+    padding: 1.35rem;
+    font-size: 0.9rem;
     line-height: 1.66;
     color: var(--ink);
     white-space: pre-wrap;
     overflow-wrap: anywhere;
     word-break: break-word;
     font-family: inherit;
-    margin: 1rem 0 1.4rem;
+    margin: 0.85rem 0 1.25rem;
     max-width: 100%;
   }
 
-  .cab-ref-list {
-    padding-left: 1.35rem;
-    margin: 0;
+  /* Fontes */
+  .cab-refs {
+    padding-left: 1.3rem;
+    margin: 1.25rem 0 0;
     display: flex;
     flex-direction: column;
-    gap: 0.8rem;
-    font-size: 0.92rem;
-    line-height: 1.62;
+    gap: 0.75rem;
+    font-size: 0.9rem;
+    line-height: 1.6;
     color: #363B45;
   }
 
-  .cab-ref-list a {
-    color: var(--ink);
-    text-decoration: underline;
-    text-underline-offset: 2px;
-    word-break: break-word;
-  }
-
   @media (max-width: 520px) {
-    .cab-sign-box,
-    .cab-alert-band {
+    .cab-form-card,
+    .cab-graphic,
+    .cab-alert-box,
+    .cab-front-box,
+    .cab-email-wrap {
       padding: 1.25rem;
     }
     .cab-h1 {
-      font-size: 1.85rem;
+      font-size: 1.82rem;
     }
   }
 </style>
 
-<!-- HERO + PETIÇÃO -->
-<section id="assinar" class="cab-hero">
-  <div class="wrap">
-    <div class="cab-hero-grid">
-      <div>
-        <h1 class="cab-h1">
-          A Conitec barrou a PrEP injetável no SUS por 10 a 3. <span class="hl-sweep">A decisão ainda pode ser revertida.</span>
-        </h1>
+<div class="cab-page">
+  <!-- HERO + PETIÇÃO -->
+  <section id="assinar" class="cab-hero">
+    <div class="wrap">
+      <div class="cab-hero-grid">
+        <div>
+          <h1 class="cab-h1">
+            O SUS barrou a injeção que previne o HIV por dois meses. <span class="hl-sweep">A decisão ainda pode ser revertida.</span>
+          </h1>
 
-        <p class="cab-lead">
-          O cabotegravir reduz em até 89% as infecções por HIV frente ao comprimido diário, manteve 90,8% dos dias protegidos no estudo da Fiocruz no SUS e foi considerado custo-efetivo pela própria Conitec. O veto veio após a GSK se recusar a baixar o preço, mas a portaria final do Ministério da Saúde ainda não saiu no Diário Oficial.
-        </p>
-
-        <div class="cab-counter" aria-live="polite">
-          <div class="cab-counter-top">
-            <div>
-              <span class="cab-counter-num js-sig-count" id="hero-sig-count">34</span>
-              <span class="cab-counter-label">pessoas já assinaram</span>
-            </div>
-            <span class="cab-counter-goal" id="hero-sig-goal">Próxima meta: 500</span>
-          </div>
-          <div class="cab-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="500" aria-valuenow="34" id="hero-sig-bar-wrap">
-            <div class="cab-progress-fill" id="hero-sig-bar" style="width: 6.8%;"></div>
-          </div>
-          <p class="cab-counter-sub">
-            As assinaturas reforçam o pedido de audiência pública na SCTIE/MS, a representação protocolada no Ministério Público Federal e a inclusão do cabotegravir no PL nº 418/2026.
+          <p class="cab-lead">
+            Uma aplicação bimestral de cabotegravir substitui 365 comprimidos por ano e reduziu em até 89% as infecções por HIV frente à PrEP oral diária. O Ministério da Saúde votou contra a oferta no SUS porque a fabricante GSK se recusou a baixar o preço, mas a portaria definitiva ainda não foi publicada no Diário Oficial.
           </p>
-        </div>
 
-        <div class="cab-hero-links">
-          <a href="/cabotegravir/representacao-mpf-cabotegravir.pdf" target="_blank" rel="noopener" class="btn btn-outline">
-            Ler representação ao MPF (PDF)
-          </a>
-          <a href="#o-que-e" class="btn btn-outline">
-            Ver dados e documentos
-          </a>
-        </div>
-      </div>
-
-      <div class="cab-sign-box">
-        <h2 class="cab-sign-title">Assine a petição agora</h2>
-        <p class="cab-sign-sub">
-          Pressione o Ministério da Saúde a abrir audiência pública, incorporar a PrEP injetável para quem mais precisa e fixar prazo para licença compulsória caso a GSK mantenha o preço de monopólio.
-        </p>
-
-        <form id="cabSignForm" class="form-stack" novalidate>
-          <div>
-            <label for="c-nome" class="field-label">Nome completo *</label>
-            <input id="c-nome" name="nome" type="text" required autocomplete="name" class="field-input" placeholder="Seu nome completo">
-          </div>
-
-          <div>
-            <label for="c-cidade" class="field-label">Cidade / UF *</label>
-            <input id="c-cidade" name="cidade" type="text" required autocomplete="address-level2" class="field-input" placeholder="Ex.: São Paulo, SP">
-          </div>
-
-          <div>
-            <label for="c-email" class="field-label">E-mail (opcional, para receber novidades da campanha)</label>
-            <input id="c-email" name="email" type="email" autocomplete="email" class="field-input" placeholder="voce@exemplo.com.br">
-          </div>
-
-          <div>
-            <button type="button" id="cab-org-btn" class="cab-org-toggle" aria-expanded="false" aria-controls="cab-org-box">
-              + Assinar por organização, coletivo ou grupo de pesquisa (opcional)
-            </button>
-          </div>
-
-          <div id="cab-org-box" class="cab-org-box">
-            <div>
-              <label for="c-org" class="field-label">Nome da organização, coletivo ou instituição</label>
-              <input id="c-org" name="org" type="text" class="field-input" placeholder="Ex.: Coletivo, ONG, laboratório ou núcleo acadêmico">
+          <div class="cab-counter-panel" aria-live="polite">
+            <div class="cab-counter-row">
+              <div>
+                <span class="cab-counter-num js-sig-count" id="hero-sig-count">34</span>
+                <span class="cab-counter-unit">pessoas já assinaram</span>
+              </div>
+              <span class="cab-counter-goal" id="hero-sig-goal">Próxima meta: 500</span>
             </div>
-            <div>
-              <label for="c-cargo" class="field-label">Cargo ou vínculo</label>
-              <input id="c-cargo" name="cargo" type="text" class="field-input" placeholder="Ex.: Coordenação, pesquisador(a), diretoria">
+            <div class="cab-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="500" aria-valuenow="34" id="hero-sig-bar-wrap">
+              <div class="cab-bar-fill" id="hero-sig-bar" style="width: 6.8%;"></div>
             </div>
-          </div>
-
-          <label class="cab-check-row">
-            <input id="c-consent" type="checkbox" required>
-            <span>
-              Apoio os pedidos desta mobilização e autorizo o uso do meu nome e cidade/UF na lista de signatários entregue ao Ministério da Saúde, ao MPF e ao Congresso Nacional (LGPD). O e-mail, se informado, não será publicado.
-            </span>
-          </label>
-
-          <button type="submit" id="btn-cab-sign" class="btn btn-dark btn-full">
-            Assinar petição
-          </button>
-
-          <div id="cab-error" class="form-feedback form-feedback-error" role="alert"></div>
-
-          <div id="cab-receipt" class="cab-receipt" role="status" aria-live="polite">
-            <strong style="font-size: 1rem; color: var(--ink);">Assinatura registrada com sucesso.</strong>
-            <p class="t-body mt-1" id="cab-receipt-summary" style="font-size: 0.88rem; color: var(--ink);"></p>
-            <div class="cab-receipt-code" id="cab-receipt-code"></div>
-            <p class="t-body" style="font-size: 0.84rem;">
-              Ajude a ampliar a pressão compartilhando esta página antes da publicação da portaria no Diário Oficial.
+            <p class="cab-counter-note">
+              As assinaturas apoiam o pedido de audiência pública no Ministério da Saúde, a representação protocolada no MPF e a inclusão do cabotegravir no PL nº 418/2026.
             </p>
-            <div class="cab-share-row">
-              <a id="cab-share-wa" href="#" target="_blank" rel="noopener" class="btn btn-dark" style="min-height: 40px; padding: 0.5rem 1rem; font-size: 0.84rem;">
-                Compartilhar no WhatsApp
-              </a>
-              <button type="button" id="cab-copy-link" class="btn btn-outline" style="min-height: 40px; padding: 0.5rem 1rem; font-size: 0.84rem;">
-                Copiar link
+          </div>
+
+          <a href="/cabotegravir/representacao-mpf-cabotegravir.pdf" target="_blank" rel="noopener" class="cab-hero-pdf">
+            Ler a representação protocolada no Ministério Público Federal (PDF)
+          </a>
+        </div>
+
+        <div class="cab-form-card">
+          <h2 class="cab-form-title">Assine a petição</h2>
+          <p class="cab-form-sub">
+            Pressione o Ministério da Saúde a abrir audiência pública, incorporar a PrEP injetável para quem mais precisa e fixar prazo para licença compulsória caso a GSK mantenha o preço de monopólio.
+          </p>
+
+          <form id="cabSignForm" class="form-stack" novalidate>
+            <div>
+              <label for="c-nome" class="field-label">Nome completo *</label>
+              <input id="c-nome" name="nome" type="text" required autocomplete="name" class="field-input" placeholder="Seu nome completo">
+            </div>
+
+            <div>
+              <label for="c-cidade" class="field-label">Cidade / UF *</label>
+              <input id="c-cidade" name="cidade" type="text" required autocomplete="address-level2" class="field-input" placeholder="Ex.: São Paulo, SP">
+            </div>
+
+            <div>
+              <label for="c-email" class="field-label">E-mail (opcional, para receber novidades)</label>
+              <input id="c-email" name="email" type="email" autocomplete="email" class="field-input" placeholder="voce@exemplo.com.br">
+            </div>
+
+            <div>
+              <button type="button" id="cab-org-btn" class="cab-org-toggle" aria-expanded="false" aria-controls="cab-org-box">
+                + Assinar por organização, coletivo ou grupo de pesquisa (opcional)
               </button>
             </div>
-          </div>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
 
-<!-- SUBNAVEGAÇÃO -->
-<nav class="cab-subnav" aria-label="Seções da página">
-  <div class="wrap">
-    <div class="cab-subnav-inner">
-      <a href="#o-que-e" class="cab-subnav-link">O que é</a>
-      <a href="#ciencia" class="cab-subnav-link">Ciência no SUS</a>
-      <a href="#abandono" class="cab-subnav-link">Abandono oral</a>
-      <a href="#virada" class="cab-subnav-link">A virada</a>
-      <a href="#preco" class="cab-subnav-link">Preço</a>
-      <a href="#plenaria" class="cab-subnav-link">Plenária</a>
-      <a href="#analise" class="cab-subnav-link">Análise política</a>
-      <a href="#frentes" class="cab-subnav-link">MPF e PL 418</a>
-      <a href="#pressione" class="cab-subnav-link">E-mail</a>
-      <a href="#fontes" class="cab-subnav-link">Fontes</a>
-      <a href="#assinar" class="cab-subnav-link cab-subnav-cta">Assinar</a>
-    </div>
-  </div>
-</nav>
+            <div id="cab-org-box" class="cab-org-box">
+              <div>
+                <label for="c-org" class="field-label">Nome da organização, coletivo ou instituição</label>
+                <input id="c-org" name="org" type="text" class="field-input" placeholder="Ex.: Coletivo, ONG, laboratório ou núcleo acadêmico">
+              </div>
+              <div>
+                <label for="c-cargo" class="field-label">Cargo ou vínculo</label>
+                <input id="c-cargo" name="cargo" type="text" class="field-input" placeholder="Ex.: Coordenação, pesquisador(a), diretoria">
+              </div>
+            </div>
 
-<!-- FAIXA DIRETA DE NÚMEROS -->
-<section class="cab-stat-band" aria-label="Números centrais">
-  <div class="wrap">
-    <div class="cab-stat-strip">
-      <div class="cab-stat-item">
-        <div class="cab-stat-val">10 a 3</div>
-        <p class="cab-stat-desc">Placar em 23 de novembro de 2026 que reverteu a aprovação preliminar de agosto e barrou o cabotegravir no SUS.</p>
-        <span class="cab-source">Fonte: Conitec / MS (32ª Reunião Extraordinária)</span>
-      </div>
+            <label class="cab-check-row">
+              <input id="c-consent" type="checkbox" required>
+              <span>
+                Autorizo incluir meu nome e cidade/UF no abaixo-assinado entregue ao Ministério da Saúde, ao MPF e ao Congresso Nacional (LGPD). O e-mail, se informado, não será publicado.
+              </span>
+            </label>
 
-      <div class="cab-stat-item">
-        <div class="cab-stat-val">90,8% vs. 35,5%</div>
-        <p class="cab-stat-desc">Dias protegidos contra o HIV no SUS entre usuários do cabotegravir frente à PrEP oral de rotina.</p>
-        <span class="cab-source">Fonte: ImPrEP CAB Brasil (INI/Fiocruz, The Lancet HIV)</span>
-      </div>
+            <button type="submit" id="btn-cab-sign" class="btn btn-dark btn-full">
+              Assinar petição
+            </button>
 
-      <div class="cab-stat-item">
-        <div class="cab-stat-val">R$ 20.735</div>
-        <p class="cab-stat-desc">Custo por QALY calculado pelo NATS, praticamente metade do teto de R$ 40 mil adotado pelo SUS.</p>
-        <span class="cab-source">Fonte: Ata da 154ª Reunião da Conitec, p. 30</span>
-      </div>
+            <div id="cab-error" class="form-feedback form-feedback-error" role="alert"></div>
 
-      <div class="cab-stat-item">
-        <div class="cab-stat-val">Maio de 2027</div>
-        <p class="cab-stat-desc">Quando termina o estoque do estudo da Fiocruz após a GSK cancelar doação suplementar, sem plano de transição do governo.</p>
-        <span class="cab-source">Fonte: INI/Fiocruz / Agência de Notícias da Aids</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- O QUE É O CABOTEGRAVIR -->
-<section id="o-que-e" class="cab-sec cab-sec-paper">
-  <div class="wrap">
-    <h2 class="cab-h2">O que é o cabotegravir injetável</h2>
-    <p class="cab-intro">
-      A alternativa de longa duração ao comprimido diário já tem registro na Anvisa e recomendação da Organização Mundial da Saúde desde 2022.
-    </p>
-
-    <div class="cab-split">
-      <div class="cab-prose-stack">
-        <div class="cab-ruled-heavy">
-          <h3 class="cab-h3">Como funciona no organismo</h3>
-          <p class="cab-p">
-            O cabotegravir suspensão injetável de liberação prolongada 200 mg/mL (comercializado como Apretude pela ViiV Healthcare, empresa controlada pela GSK) é um antirretroviral aplicado por injeção intramuscular para prevenir a infecção pelo HIV-1 antes da exposição.
-          </p>
-          <p class="cab-p">
-            Em vez de exigir um comprimido por dia, o medicamento forma um depósito intramuscular que mantém proteção contínua por dois meses entre as aplicações.
-          </p>
-          <span class="cab-source">Fonte: Relatório para a Sociedade nº 747 (Conitec/MS, ago/2026)</span>
-        </div>
-
-        <div class="cab-ruled-item">
-          <h3 class="cab-h3">Quantas doses são necessárias por ano</h3>
-          <p class="cab-p">
-            O esquema começa com duas doses iniciais aplicadas com intervalo de um mês. Depois dessa fase, o usuário passa a receber uma injeção a cada dois meses.
-          </p>
-          <p class="cab-p">
-            Na prática, são 7 doses no primeiro ano de uso e 6 doses por ano a partir do segundo ano.
-          </p>
-          <span class="cab-source">Fonte: Bula registrada na Anvisa e Relatório nº 747 (Conitec/MS)</span>
-        </div>
-
-        <div class="cab-ruled-item">
-          <h3 class="cab-h3">Registro sanitário e recomendação internacional</h3>
-          <p class="cab-p">
-            A Organização Mundial da Saúde recomenda o cabotegravir injetável como opção adicional de prevenção ao HIV desde 2022. No Brasil, a Anvisa aprovou o registro em 5 de junho de 2023 para adultos e adolescentes a partir de 12 anos com peso mínimo de 35 kg.
-          </p>
-          <span class="cab-source">Fonte: Anvisa (05/06/2023) e Organização Mundial da Saúde (2022)</span>
+            <div id="cab-receipt" class="cab-receipt" role="status" aria-live="polite">
+              <strong style="font-size: 1rem; color: var(--ink);">Assinatura registrada.</strong>
+              <p class="t-body mt-1" id="cab-receipt-summary" style="font-size: 0.88rem; color: var(--ink);"></p>
+              <div class="cab-receipt-code" id="cab-receipt-code"></div>
+              <p class="t-body" style="font-size: 0.84rem;">
+                Compartilhe esta página para aumentar a pressão antes da publicação da portaria no Diário Oficial.
+              </p>
+              <div class="cab-share-row">
+                <a id="cab-share-wa" href="#" target="_blank" rel="noopener" class="btn btn-dark" style="min-height: 40px; padding: 0.5rem 1rem; font-size: 0.84rem;">
+                  Compartilhar no WhatsApp
+                </a>
+                <button type="button" id="cab-copy-link" class="btn btn-outline" style="min-height: 40px; padding: 0.5rem 1rem; font-size: 0.84rem;">
+                  Copiar link
+                </button>
+              </div>
+            </div>
+          </form>
         </div>
       </div>
-
-      <figure class="cab-figure">
-        <img src="/cabotegravir/assets/apretude-fiocruz.jpg" alt="Frasco brasileiro do Apretude (cabotegravir 600 mg/3 mL, GlaxoSmithKline) ao lado da fita vermelha do HIV" width="1400" height="780" loading="lazy" decoding="async">
-        <figcaption>
-          <strong>Apretude (cabotegravir 600 mg/3 mL), fabricado pela GSK/ViiV Healthcare.</strong> Cada frasco equivale a uma dose intramuscular aplicada a cada dois meses após a fase inicial. Foto: Alexandre Magno / INI/Fiocruz.
-        </figcaption>
-      </figure>
     </div>
+  </section>
 
-    <div class="cab-table-wrap">
-      <table class="cab-table">
-        <thead>
-          <tr>
-            <th>Modalidade de PrEP</th>
-            <th>Frequência</th>
-            <th>Quem pode usar no SUS</th>
-            <th>Custo anual por pessoa</th>
-            <th>Principal limite prático</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>PrEP oral diária</strong><br>(TDF + FTC)</td>
-            <td>1 comprimido por dia (365 por ano)</td>
-            <td>Todas as pessoas elegíveis</td>
-            <td>R$ 1.113<br>(R$ 3,05 por comprimido)</td>
-            <td>Alta taxa de abandono entre jovens, estigma do frasco e dificuldade de rotina diária</td>
-          </tr>
-          <tr>
-            <td><strong>PrEP oral sob demanda</strong><br>(esquema 2+1+1)</td>
-            <td>Antes e após cada relação sexual</td>
-            <td>Restrita a homens cis, pessoas trans designadas do sexo masculino ao nascer sem uso de estradiol e com relações previsíveis</td>
-            <td>Variável conforme frequência sexual</td>
-            <td>Não é indicada para mulheres cis, travestis e mulheres trans em uso de estradiol</td>
-          </tr>
-          <tr class="is-highlight">
-            <td><strong>PrEP injetável</strong><br>(Cabotegravir)</td>
-            <td>7 doses no 1º ano; 6 doses por ano a partir do 2º ano</td>
-            <td>Barrada pela Conitec em 23/11/2026 (pedido analisado previa HSH e mulheres trans de 15 a 30 anos)</td>
-            <td>R$ 7.770 no 1º ano e R$ 6.660 nos anos seguintes (preço GSK); genérico estimado em US$ 50</td>
-            <td>Monopólio patentário e recusa da fabricante em reduzir preço</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <span class="cab-source">Fontes: Relatório nº 747 (Conitec/MS, p. 6), parecer econômico do NATS (plenária de 23/11/2026, minuto 03:21:54) e estimativa independente citada pelo NATS (minuto 03:56:28).</span>
-  </div>
-</section>
-
-<!-- CIÊNCIA E VIDA REAL NO SUS -->
-<section id="ciencia" class="cab-sec cab-sec-white">
-  <div class="wrap">
-    <h2 class="cab-h2">Comprovada em ensaios globais e na rotina real do SUS</h2>
-    <p class="cab-intro">
-      Os dados de proteção e viabilidade não dependem de projeções estrangeiras. Além dos ensaios clínicos globais de fase 3, a própria Fiocruz testou a aplicação dentro de serviços públicos brasileiros.
-    </p>
-
-    <div class="cab-cols-2">
-      <div class="cab-ruled-heavy">
-        <div class="cab-stat-val">66% menos infecções</div>
-        <h3 class="cab-h3">HPTN 083 (homens que fazem sexo com homens e mulheres trans)</h3>
-        <p class="cab-p">
-          Na comparação direta com a PrEP oral diária, o grupo injetável registrou 0,41 infecção por 100 pessoas-ano, contra 1,22 no grupo oral.
-        </p>
-        <p class="cab-p">
-          Quando o estudo abriu a escolha livre na fase aberta, 96% dos participantes optaram por seguir com o cabotegravir injetável.
-        </p>
-        <span class="cab-source">Fonte: Relatório nº 747 (Conitec/MS) e apresentação na plenária de 23/11/2026 (minuto 02:53:32)</span>
-      </div>
-
-      <div class="cab-ruled-heavy">
-        <div class="cab-stat-val">88% a 89% menos infecções</div>
-        <h3 class="cab-h3">HPTN 084 (mulheres cisgênero)</h3>
-        <p class="cab-p">
-          O grupo com cabotegravir registrou 0,20 infecção por 100 pessoas-ano, contra 1,85 entre usuárias do comprimido diário.
-        </p>
-        <p class="cab-p">
-          O ganho de proteção entre mulheres cisgênero é decisivo porque elas não têm indicação para o esquema oral sob demanda.
-        </p>
-        <span class="cab-source">Fonte: Relatório nº 747 (Conitec/MS) e ensaio clínico HPTN 084</span>
+  <!-- NAVEGAÇÃO ENXUTA POR CAPÍTULOS -->
+  <nav class="cab-nav" aria-label="Navegação da reportagem">
+    <div class="wrap">
+      <div class="cab-nav-inner">
+        <a href="#entenda" class="cab-nav-link">Entenda o caso</a>
+        <a href="#ciencia" class="cab-nav-link">O que a ciência provou</a>
+        <a href="#disputa" class="cab-nav-link">A virada e o preço da GSK</a>
+        <a href="#analise" class="cab-nav-link">Análise política</a>
+        <a href="#agir" class="cab-nav-link">MPF, Câmara e e-mail</a>
+        <a href="#assinar" class="cab-nav-link cab-nav-cta">Assinar</a>
       </div>
     </div>
+  </nav>
 
-    <div class="cab-ruled-heavy mt-4" style="margin-top: 3.25rem;">
-      <h3 class="cab-h3">Na rede pública brasileira: estudo ImPrEP CAB Brasil (INI/Fiocruz, The Lancet HIV)</h3>
-      <p class="cab-p">
-        Conduzido pelo Instituto Nacional de Infectologia Evandro Chagas (INI/Fiocruz) em parceria com o Ministério da Saúde, a Unitaid e a OMS, o estudo publicado em setembro de 2026 acompanhou a oferta da PrEP injetável em serviços do SUS de seis capitais: São Paulo, Campinas, Rio de Janeiro, Manaus, Salvador e Florianópolis.
-      </p>
+  <!-- REPORTAGEM CONTÍNUA -->
+  <article class="cab-article">
 
-      <div class="cab-chart-wrap">
-        <svg class="cab-chart-svg" viewBox="0 0 820 300" role="img" aria-label="Gráfico do estudo ImPrEP CAB Brasil no SUS: 90,8% dos dias protegidos com cabotegravir injetável contra 35,5% na PrEP oral de rotina; 83% escolheram a injetável; 92% de pontualidade nas aplicações; incidência de HIV caiu de 1,48 para 0,20 por 100 pessoas-ano.">
-          <rect x="0" y="0" width="820" height="300" rx="8" fill="#F7F8F5"/>
-          <text x="28" y="42" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#17191C">Dias acompanhados com proteção efetiva no SUS</text>
+    <!-- CAPÍTULO 1: ENTENDA O CASO -->
+    <section id="entenda" class="cab-chapter">
+      <div class="cab-col">
+        <h2>O que é a PrEP injetável e por que ela foi barrada</h2>
 
-          <text x="28" y="76" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#17191C">Cabotegravir injetável</text>
-          <rect x="210" y="59" width="490" height="26" rx="4" fill="#E4E7EC"/>
-          <rect x="210" y="59" width="445" height="26" rx="4" fill="#17191C"/>
-          <rect x="647" y="59" width="8" height="26" rx="2" fill="#CCFF00"/>
-          <text x="714" y="77" font-family="Inter, sans-serif" font-size="16" font-weight="800" fill="#17191C">90,8%</text>
-
-          <text x="28" y="116" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#525866">PrEP oral de rotina no SUS</text>
-          <rect x="210" y="99" width="490" height="26" rx="4" fill="#E4E7EC"/>
-          <rect x="210" y="99" width="174" height="26" rx="4" fill="#9CA3AF"/>
-          <text x="714" y="117" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#525866">35,5%</text>
-
-          <line x1="28" y1="150" x2="792" y2="150" stroke="#D8DCE3" stroke-width="1"/>
-
-          <rect x="28" y="170" width="242" height="106" rx="6" fill="#FFFFFF" stroke="#E2E5EB"/>
-          <text x="46" y="206" font-family="Inter, sans-serif" font-size="28" font-weight="800" fill="#17191C">83,0%</text>
-          <text x="46" y="230" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#17191C">escolheram a PrEP injetável</text>
-          <text x="46" y="250" font-family="Inter, sans-serif" font-size="11.5" fill="#525866">1.201 de 1.447 participantes</text>
-
-          <rect x="289" y="170" width="242" height="106" rx="6" fill="#FFFFFF" stroke="#E2E5EB"/>
-          <text x="307" y="206" font-family="Inter, sans-serif" font-size="28" font-weight="800" fill="#17191C">92,0%</text>
-          <text x="307" y="230" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#17191C">injeções aplicadas no prazo</text>
-          <text x="307" y="250" font-family="Inter, sans-serif" font-size="11.5" fill="#525866">viabilidade na rotina pública</text>
-
-          <rect x="550" y="170" width="242" height="106" rx="6" fill="#17191C"/>
-          <text x="568" y="206" font-family="Inter, sans-serif" font-size="28" font-weight="800" fill="#CCFF00">0,20 vs. 1,48</text>
-          <text x="568" y="230" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF">casos por 100 pessoas-ano</text>
-          <text x="568" y="250" font-family="Inter, sans-serif" font-size="11.5" fill="#B9C0CC">apenas 3 infecções no grupo CAB</text>
-        </svg>
-      </div>
-
-      <span class="cab-source">Fonte: <a href="https://fiocruz.br/noticia/2026/09/estudo-comprova-efetividade-e-viabilidade-da-prep-de-longa-duracao" target="_blank" rel="noopener">Fiocruz / INI (estudo ImPrEP CAB Brasil, publicado na revista The Lancet HIV em setembro de 2026)</a></span>
-    </div>
-
-    <div class="cab-alert-band">
-      <div class="cab-alert-photo">
-        <img src="/cabotegravir/assets/beatriz-grinsztejn-fiocruz.webp" alt="Dra. Beatriz Grinsztejn, investigadora principal do estudo ImPrEP CAB Brasil no INI/Fiocruz" width="875" height="492" loading="lazy" decoding="async">
-        <div class="cab-alert-cap">
-          Dra. Beatriz Grinsztejn, chefe do LapClin Aids (INI/Fiocruz) e coordenadora do ImPrEP CAB Brasil. Foto: Divulgação / INI/Fiocruz.
-        </div>
-      </div>
-      <div>
-        <h3>O estoque do estudo da Fiocruz acaba em maio de 2027</h3>
         <p>
-          Em entrevista publicada pela Agência de Notícias da Aids em 30 de novembro de 2026, a pesquisadora Beatriz Grinsztejn alertou que o suprimento de cabotegravir usado no ImPrEP CAB Brasil dura apenas até maio de 2027.
+          Desde 2018, o SUS oferece gratuitamente a PrEP oral, um comprimido diário que impede a infecção pelo HIV. O método funciona muito bem quando a pessoa consegue tomar a pílula todos os dias sem falhas, mas exige 365 comprimidos por ano.
         </p>
+
         <p>
-          Uma doação suplementar anteriormente sinalizada pela GSK não será fornecida, e o Ministério da Saúde ainda não divulgou plano de transição para os participantes que hoje dependem da injeção.
+          O <strong>cabotegravir injetável</strong> (vendido sob o nome comercial Apretude, da farmacêutica GSK e de sua controlada ViiV Healthcare) resolve exatamente essa barreira. Ele é aplicado por injeção intramuscular e mantém a proteção ativa no organismo por dois meses seguidos.
         </p>
-        <span class="cab-source" style="color: #B9C0CC;">Fonte: <a href="https://agenciaaids.com.br/noticias/conitec-nao-recomenda-incorporacao-do-cabotegravir-ao-sus-governo-diz-que-fabricante-recusou-reduzir-preco/" target="_blank" rel="noopener" style="color: #CCFF00;">Agência de Notícias da Aids (30/11/2026)</a></span>
-      </div>
-    </div>
-  </div>
-</section>
 
-<!-- QUEM ABANDONA A PREP ORAL -->
-<section id="abandono" class="cab-sec cab-sec-paper">
-  <div class="wrap">
-    <h2 class="cab-h2">Por que a PrEP oral sozinha não protege quem mais precisa</h2>
-    <p class="cab-intro">
-      O Brasil registrou 39.210 novos casos de HIV em 2024, além de 36.955 casos de aids e 9.157 óbitos (Boletim Epidemiológico HIV/Aids 2025, DATHI/MS). O comprimido diário funciona quando tomado corretamente, mas os registros do próprio Ministério da Saúde mostram que a maioria dos jovens abandona o esquema.
-    </p>
+        <p>
+          O tratamento começa com duas aplicações com intervalo de um mês. Depois disso, basta uma injeção a cada dois meses, o que equivale a <strong>7 doses no primeiro ano</strong> e <strong>6 doses por ano</strong> a partir do segundo ano.
+        </p>
 
-    <div class="cab-chart-wrap" style="margin-top: 0;">
-      <svg class="cab-chart-svg" viewBox="0 0 820 176" role="img" aria-label="Taxa de descontinuação da PrEP oral no SUS: 80% entre menores de 18 anos e 56% entre jovens de 18 a 24 anos.">
-        <rect x="0" y="0" width="820" height="176" rx="8" fill="#FFFFFF" stroke="#E2E5EB"/>
-
-        <text x="28" y="54" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#17191C">Menores de 18 anos</text>
-        <rect x="215" y="34" width="490" height="30" rx="4" fill="#E4E7EC"/>
-        <rect x="215" y="34" width="392" height="30" rx="4" fill="#B91C1C"/>
-        <text x="720" y="55" font-family="Inter, sans-serif" font-size="18" font-weight="800" fill="#B91C1C">80%</text>
-        <text x="215" y="80" font-family="Inter, sans-serif" font-size="11.5" fill="#525866">Oito em cada dez adolescentes interrompem o comprimido diário</text>
-
-        <text x="28" y="128" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#17191C">Jovens de 18 a 24 anos</text>
-        <rect x="215" y="108" width="490" height="30" rx="4" fill="#E4E7EC"/>
-        <rect x="215" y="108" width="274" height="30" rx="4" fill="#17191C"/>
-        <text x="720" y="129" font-family="Inter, sans-serif" font-size="18" font-weight="800" fill="#17191C">56%</text>
-        <text x="215" y="154" font-family="Inter, sans-serif" font-size="11.5" fill="#525866">Mais da metade abandona a profilaxia oral no acompanhamento</text>
-      </svg>
-    </div>
-    <span class="cab-source">Fonte: Painel PrEP do Ministério da Saúde (dados até 12/08/2026), citado em <a href="https://brasilparticipativo.presidencia.gov.br/processes/cp-guiaprofilaxiashivjovens/f/4034/proposals/173765" target="_blank" rel="noopener">documento do governo federal no Brasil Participativo</a> e na plenária da Conitec (23/11/2026, minuto 03:05:45).</span>
-
-    <div class="cab-cols-2" style="margin-top: 2.75rem;">
-      <div class="cab-ruled-item">
-        <h3 class="cab-h3">Adolescentes sem privacidade em casa</h3>
-        <p class="cab-p">
-          Guardar frascos de antirretrovirais no quarto expõe jovens a questionamentos familiares, violência doméstica e estigma. A aplicação bimestral no serviço de saúde elimina o frasco dentro de casa.
+        <p>
+          A Organização Mundial da Saúde recomenda o cabotegravir desde 2022. No Brasil, a Anvisa aprovou o medicamento em 5 de junho de 2023 para adultos e adolescentes a partir de 12 anos com peso mínimo de 35 kg.
         </p>
       </div>
 
-      <div class="cab-ruled-item">
-        <h3 class="cab-h3">Mulheres cisgênero e mulheres vulnerabilizadas</h3>
-        <p class="cab-p">
-          Pelo protocolo vigente do SUS, mulheres cisgênero não podem usar a PrEP oral sob demanda e dependem exclusivamente do comprimido diário. Em cenários de violência ou falta de autonomia sobre o preservativo, a injeção bimestral garante proteção discreta.
+      <div class="cab-wide cab-media">
+        <figure>
+          <img src="/cabotegravir/assets/apretude-fiocruz.jpg" alt="Frasco brasileiro de cabotegravir injetável (Apretude 600 mg/3 mL, GSK) acompanhado do laço vermelho de resposta ao HIV" width="1400" height="780" loading="lazy" decoding="async">
+          <figcaption>
+            <strong>Apretude (cabotegravir 600 mg/3 mL), fabricado pela GSK/ViiV Healthcare.</strong> Em vez de um comprimido diário, cada aplicação garante proteção por dois meses após a fase inicial. Foto: Alexandre Magno / INI/Fiocruz.
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="cab-col">
+        <p>
+          Em 23 de novembro de 2026, porém, a Conitec (comissão que recomenda quais remédios entram no SUS) votou por <strong>10 votos a 3 contra</strong> a incorporação do cabotegravir. O bloqueio surpreendeu porque, três meses antes, a mesma comissão havia aprovado a entrada do remédio em parecer preliminar.
+        </p>
+
+        <p>
+          O motivo do veto não foi falta de eficácia. A fabricante GSK manteve o preço em <strong>R$ 1.110 por dose</strong> e se recusou a negociar desconto para compras públicas em larga escala.
+        </p>
+
+        <p>
+          A decisão da Conitec, porém, é apenas uma recomendação. Quem bate o martelo é a Secretaria de Ciência, Tecnologia e Inovação em Saúde do Ministério da Saúde (SCTIE/MS), por meio de portaria no Diário Oficial da União, que ainda não foi publicada.
         </p>
       </div>
 
-      <div class="cab-ruled-item">
-        <h3 class="cab-h3">Travestis e mulheres trans em uso de estradiol</h3>
-        <p class="cab-p">
-          Pessoas trans em terapia hormonal com estradiol também não têm indicação para o esquema oral sob demanda. Para quem enfrenta barreiras de acesso e jornadas instáveis, seis aplicações anuais reduzem drasticamente a perda de seguimento.
+      <div class="cab-wide">
+        <div class="cab-table-wrap">
+          <table class="cab-table">
+            <thead>
+              <tr>
+                <th>Tipo de PrEP</th>
+                <th>Como se usa</th>
+                <th>Quem pode usar no SUS</th>
+                <th>Custo por ano no SUS</th>
+                <th>Principal limite na prática</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>PrEP oral diária</strong><br>(TDF + FTC)</td>
+                <td>1 comprimido por dia (365 por ano)</td>
+                <td>Todas as pessoas elegíveis</td>
+                <td>R$ 1.113<br>(R$ 3,05 por comprimido)</td>
+                <td>Alto abandono entre jovens, estigma do frasco e dificuldade de rotina diária</td>
+              </tr>
+              <tr>
+                <td><strong>PrEP oral sob demanda</strong><br>(esquema 2+1+1)</td>
+                <td>Comprimidos antes e depois da relação sexual</td>
+                <td>Apenas homens cis e pessoas trans designadas do sexo masculino ao nascer sem uso de estradiol</td>
+                <td>Varia conforme a frequência sexual</td>
+                <td>Não é indicada para mulheres cis nem para travestis e mulheres trans em uso de estradiol</td>
+              </tr>
+              <tr class="is-hl">
+                <td><strong>PrEP injetável</strong><br>(Cabotegravir)</td>
+                <td>7 doses no 1º ano; 6 doses por ano do 2º ano em diante</td>
+                <td>Barrada pela Conitec em 23/11/2026 (pedido avaliava HSH e mulheres trans de 15 a 30 anos)</td>
+                <td>R$ 7.770 no 1º ano e R$ 6.660 nos anos seguintes (preço GSK); genérico estimado em US$ 50</td>
+                <td>Patente exclusiva e recusa da fabricante em baixar o preço</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cab-graphic-source">
+          Fontes: Relatório para a Sociedade nº 747 (Conitec/MS, p. 6) e cálculos apresentados pelo Núcleo de Avaliação de Tecnologias em Saúde (NATS) na reunião da Conitec de 23/11/2026 (minutos 03:21:54 e 03:56:28).
+        </p>
+      </div>
+    </section>
+
+    <!-- CAPÍTULO 2: O QUE A CIÊNCIA PROVOU E QUEM FICA DESPROTEGIDO -->
+    <section id="ciencia" class="cab-chapter">
+      <div class="cab-col">
+        <h2>O que os estudos mostraram na prática do SUS</h2>
+
+        <p>
+          O Brasil ainda registra cerca de 40 mil novos diagnósticos de HIV todos os anos. No Boletim Epidemiológico de HIV e Aids 2025 do Ministério da Saúde (com dados consolidados de 2024), foram <strong>39.210 novos casos de HIV</strong>, 36.955 casos de aids e 9.157 mortes.
+        </p>
+
+        <p>
+          Nos grandes ensaios clínicos internacionais que compararam a injeção ao comprimido diário, o cabotegravir reduziu em <strong>66%</strong> as infecções entre homens que fazem sexo com homens e mulheres trans (estudo HPTN 083, no qual 96% escolheram a injeção na fase aberta) e em <strong>88% a 89%</strong> entre mulheres cisgênero (estudo HPTN 084).
+        </p>
+
+        <p>
+          Mas o dado mais forte veio de dentro do próprio SUS. Em setembro de 2026, a Fundação Oswaldo Cruz (INI/Fiocruz), em parceria com o Ministério da Saúde, a Unitaid e a OMS, publicou na revista científica <em>The Lancet HIV</em> o estudo <strong>ImPrEP CAB Brasil</strong>, feito em serviços públicos de seis capitais: São Paulo, Campinas, Rio de Janeiro, Manaus, Salvador e Florianópolis.
         </p>
       </div>
 
-      <div class="cab-ruled-item">
-        <h3 class="cab-h3">Pessoas em situação de rua e trabalhadores do sexo</h3>
-        <p class="cab-p">
-          A dificuldade concreta de conservar comprimidos e cumprir horários rígidos foi reconhecida na própria reunião de 23 de novembro tanto pela Sociedade Brasileira de Infectologia quanto pelo departamento de HIV do Ministério da Saúde.
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
+      <div class="cab-wide">
+        <div class="cab-graphic">
+          <h3 class="cab-graphic-title">Proteção real dentro do SUS: injeção bimestral contra comprimido diário</h3>
+          <p class="cab-graphic-sub">
+            No estudo da Fiocruz em seis capitais brasileiras, pessoas que usaram o cabotegravir ficaram protegidas por mais que o dobro do tempo em comparação à rotina da PrEP oral no SUS.
+          </p>
 
-<!-- DA PROMESSA NA AIDS 2026 À VIRADA DE 10 A 3 -->
-<section id="virada" class="cab-sec cab-sec-white">
-  <div class="wrap">
-    <h2 class="cab-h2">Da promessa na AIDS 2026 à virada de 10 a 3</h2>
-    <p class="cab-intro">
-      Em quatro meses, o governo federal passou do discurso internacional por acesso à PrEP injetável ao voto unânime de todas as suas seis secretarias contra a incorporação.
-    </p>
+          <div class="cab-bars">
+            <div>
+              <div class="cab-bar-item-head">
+                <span class="cab-bar-label">Cabotegravir injetável (ImPrEP CAB Brasil)</span>
+                <span class="cab-bar-val">90,8% dos dias protegidos</span>
+              </div>
+              <div class="cab-meter">
+                <div class="cab-meter-fill" style="width: 90.8%;"></div>
+              </div>
+            </div>
 
-    <figure class="cab-figure">
-      <img src="/cabotegravir/assets/aids2026-padilha-ms.jpg" alt="Ministro da Saúde Alexandre Padilha ao lado do diretor-geral da OMS, Tedros Adhanom Ghebreyesus, e do diretor da OPAS, Jarbas Barbosa, na coletiva da AIDS 2026 no Rio de Janeiro" width="1280" height="590" loading="lazy" decoding="async">
-      <figcaption>
-        <strong>AIDS 2026, no Rio de Janeiro (julho de 2026).</strong> O ministro Alexandre Padilha (segundo da esquerda para a direita), ao lado de Tedros Adhanom Ghebreyesus (OMS) e Jarbas Barbosa (OPAS), afirmou que "inovação sem acesso é injustiça" e anunciou o encaminhamento da PrEP injetável à Conitec. Foto: João Risi / Ministério da Saúde.
-      </figcaption>
-    </figure>
+            <div>
+              <div class="cab-bar-item-head">
+                <span class="cab-bar-label">PrEP oral na rotina do SUS</span>
+                <span class="cab-bar-val is-muted">35,5% dos dias protegidos</span>
+              </div>
+              <div class="cab-meter">
+                <div class="cab-meter-fill is-muted" style="width: 35.5%;"></div>
+              </div>
+            </div>
+          </div>
 
-    <ol class="cab-timeline">
-      <li>
-        <div class="cab-tl-date">Julho de 2026</div>
-        <div class="cab-tl-body">
-          <h3>Promessa pública na abertura da AIDS 2026</h3>
-          <p>
-            No Rio de Janeiro, o ministro da Saúde Alexandre Padilha declara que "inovação sem acesso é injustiça" e manifesta a intenção do governo federal de levar a PrEP injetável de longa duração ao SUS.
+          <div class="cab-fiocruz-facts">
+            <div>
+              <div class="cab-fact-num">83%</div>
+              <p class="cab-fact-text">escolheram a injeção quando puderam optar entre o comprimido e o cabotegravir (1.201 de 1.447 pessoas).</p>
+            </div>
+            <div>
+              <div class="cab-fact-num">92%</div>
+              <p class="cab-fact-text">das aplicações aconteceram dentro do prazo certo, mostrando que o SUS consegue operar a logística.</p>
+            </div>
+            <div>
+              <div class="cab-fact-num">0,20 vs. 1,48</div>
+              <p class="cab-fact-text">taxa de novas infecções por 100 pessoas-ano: apenas 3 casos no grupo injetável frente à rotina oral do SUS.</p>
+            </div>
+          </div>
+
+          <p class="cab-graphic-source">
+            Fonte: <a href="https://fiocruz.br/noticia/2026/09/estudo-comprova-efetividade-e-viabilidade-da-prep-de-longa-duracao" target="_blank" rel="noopener">Fiocruz / INI (estudo ImPrEP CAB Brasil, publicado na revista The Lancet HIV em setembro de 2026)</a>.
           </p>
         </div>
-      </li>
-
-      <li>
-        <div class="cab-tl-date">5 de agosto de 2026</div>
-        <div class="cab-tl-body">
-          <h3>Aprovação preliminar na 154ª Reunião Ordinária da Conitec</h3>
-          <p>
-            Por 7 votos a 6 e 1 abstenção, o Comitê de Medicamentos recomenda preliminarmente incorporar o cabotegravir para o recorte proposto pela GSK (homens que fazem sexo com homens e mulheres trans de 15 a 30 anos). A área técnica de HIV do Ministério da Saúde apoia a proposta.
-          </p>
-        </div>
-      </li>
-
-      <li>
-        <div class="cab-tl-date">10 a 31 de agosto de 2026</div>
-        <div class="cab-tl-body">
-          <h3>Consulta Pública nº 76/2026 recebe 4.228 contribuições</h3>
-          <p>
-            Sociedade civil, pacientes, pesquisadores e profissionais de saúde enviam 4.228 contribuições (4.226 consideradas válidas), em ampla maioria favoráveis à oferta do medicamento na rede pública.
-          </p>
-        </div>
-      </li>
-
-      <li>
-        <div class="cab-tl-date">23 de novembro de 2026</div>
-        <div class="cab-tl-body">
-          <h3>Virada de voto na 32ª Reunião Extraordinária: 10 a 3 contra</h3>
-          <p>
-            Diante da manutenção do preço de R$ 1.110 por dose pela GSK, a área de HIV recua do apoio de agosto e todas as seis secretarias do Ministério da Saúde presentes votam contra a incorporação. Apenas AMB, CFM e Conselho Nacional de Saúde sustentam o voto favorável.
-          </p>
-        </div>
-      </li>
-
-      <li>
-        <div class="cab-tl-date">30 de novembro e 1º de dezembro de 2026</div>
-        <div class="cab-tl-body">
-          <h3>Nota do Ministério da Saúde sem portaria no Diário Oficial</h3>
-          <p>
-            Em nota à Agência de Notícias da Aids, a pasta atribui o parecer contrário à "negativa da empresa de negociar qualquer redução de preço" e informa que ainda analisa a recomendação. Até 1º de dezembro, a SCTIE/MS não havia publicado portaria decisória definitiva no DOU.
-          </p>
-        </div>
-      </li>
-    </ol>
-
-    <div class="cab-vote-wrap">
-      <div class="cab-cols-2">
-        <div class="cab-ruled-item">
-          <h3 class="cab-h3">5 de agosto de 2026 (154ª Reunião Ordinária)</h3>
-          <div class="cab-vote-score">
-            <span class="cab-vote-big">7 a 6</span>
-            <span class="t-body" style="font-size: 0.9rem;">favorável (e 1 abstenção)</span>
-          </div>
-          <p class="t-body" style="font-size: 0.85rem; margin-bottom: 0.35rem;"><strong>A favor (7):</strong></p>
-          <div class="cab-vote-list">
-            <span class="cab-chip cab-chip-yes">SE/MS</span>
-            <span class="cab-chip cab-chip-yes">SVSA/MS</span>
-            <span class="cab-chip cab-chip-yes">SEIDIGI/MS</span>
-            <span class="cab-chip cab-chip-yes">CNS</span>
-            <span class="cab-chip cab-chip-yes">ANS</span>
-            <span class="cab-chip cab-chip-yes">CONASS</span>
-            <span class="cab-chip cab-chip-yes">AMB</span>
-          </div>
-          <p class="t-body mt-2" style="font-size: 0.85rem; margin-bottom: 0.35rem;"><strong>Contra (6) e abstenção (1):</strong></p>
-          <div class="cab-vote-list">
-            <span class="cab-chip cab-chip-no">SCTIE/MS</span>
-            <span class="cab-chip cab-chip-no">SAES/MS</span>
-            <span class="cab-chip cab-chip-no">SGTES/MS</span>
-            <span class="cab-chip cab-chip-no">ANVISA</span>
-            <span class="cab-chip cab-chip-no">CONASEMS</span>
-            <span class="cab-chip cab-chip-no">NATS</span>
-            <span class="cab-chip cab-chip-abs">SAPS/MS (abstenção)</span>
-          </div>
-          <span class="cab-source">Fonte: Ata da 154ª Reunião Ordinária da Conitec, pp. 30 a 34.</span>
-        </div>
-
-        <div class="cab-ruled-heavy">
-          <h3 class="cab-h3">23 de novembro de 2026 (32ª Reunião Extraordinária)</h3>
-          <div class="cab-vote-score">
-            <span class="cab-vote-big">10 a 3</span>
-            <span class="t-body" style="font-size: 0.9rem;">contra a incorporação</span>
-          </div>
-          <p class="t-body" style="font-size: 0.85rem; margin-bottom: 0.35rem;"><strong>Mantiveram o voto a favor (3):</strong></p>
-          <div class="cab-vote-list">
-            <span class="cab-chip cab-chip-yes">AMB</span>
-            <span class="cab-chip cab-chip-yes">CFM</span>
-            <span class="cab-chip cab-chip-yes">CNS</span>
-          </div>
-          <p class="t-body mt-2" style="font-size: 0.85rem; margin-bottom: 0.35rem;"><strong>Votaram contra (10), incluindo as 6 secretarias do MS presentes:</strong></p>
-          <div class="cab-vote-list">
-            <span class="cab-chip cab-chip-no">SAES/MS</span>
-            <span class="cab-chip cab-chip-no">SGTES/MS</span>
-            <span class="cab-chip cab-chip-no">SEIDIGI/MS</span>
-            <span class="cab-chip cab-chip-no">SE/MS</span>
-            <span class="cab-chip cab-chip-no">SVSA/MS</span>
-            <span class="cab-chip cab-chip-no">SCTIE/MS</span>
-            <span class="cab-chip cab-chip-no">CONASS</span>
-            <span class="cab-chip cab-chip-no">NATS</span>
-            <span class="cab-chip cab-chip-no">ANS</span>
-            <span class="cab-chip cab-chip-no">ANVISA / CONASEMS</span>
-          </div>
-          <span class="cab-source">Fonte: Transmissão da 32ª Reunião Extraordinária da Conitec (minutos 03:58:00 a 04:03:56).</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PREÇO E MONOPÓLIO DA GSK -->
-<section id="preco" class="cab-sec cab-sec-paper">
-  <div class="wrap">
-    <h2 class="cab-h2">A conta do preço da GSK frente ao custo de produção genérica</h2>
-    <p class="cab-intro">
-      O medicamento passou no teste de custo-efetividade do próprio SUS. O bloqueio veio do valor exigido sob patente e da recusa da fabricante em abrir mão da margem.
-    </p>
-
-    <div class="cab-chart-wrap" style="margin-top: 0;">
-      <svg class="cab-chart-svg" viewBox="0 0 820 306" role="img" aria-label="Custo anual por pessoa: produção genérica estimada ~R$ 290 (US$ 50), PrEP oral no SUS R$ 1.113, cabotegravir manutenção GSK R$ 6.660, cabotegravir 1º ano GSK R$ 7.770, mercado privado brasileiro ~R$ 24.000.">
-        <rect x="0" y="0" width="820" height="306" rx="8" fill="#FFFFFF" stroke="#E2E5EB"/>
-
-        <text x="24" y="45" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#17191C">Genérico estimado (CHAI / Hill)</text>
-        <rect x="255" y="28" width="420" height="24" rx="4" fill="#E4E7EC"/>
-        <rect x="255" y="28" width="12" height="24" rx="4" fill="#65A30D"/>
-        <text x="690" y="45" font-family="Inter, sans-serif" font-size="13.5" font-weight="800" fill="#3F6212">~US$ 50 (~R$ 290)</text>
-
-        <text x="24" y="99" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#17191C">PrEP oral no SUS (365 comp.)</text>
-        <rect x="255" y="82" width="420" height="24" rx="4" fill="#E4E7EC"/>
-        <rect x="255" y="82" width="24" height="24" rx="4" fill="#6B7280"/>
-        <text x="690" y="99" font-family="Inter, sans-serif" font-size="13.5" font-weight="700" fill="#374151">R$ 1.113 / ano</text>
-
-        <text x="24" y="153" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#17191C">GSK no SUS (2º ano+, 6 doses)</text>
-        <rect x="255" y="136" width="420" height="24" rx="4" fill="#E4E7EC"/>
-        <rect x="255" y="136" width="117" height="24" rx="4" fill="#17191C"/>
-        <text x="690" y="153" font-family="Inter, sans-serif" font-size="13.5" font-weight="800" fill="#17191C">R$ 6.660 (6× oral)</text>
-
-        <text x="24" y="207" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#17191C">GSK no SUS (1º ano, 7 doses)</text>
-        <rect x="255" y="190" width="420" height="24" rx="4" fill="#E4E7EC"/>
-        <rect x="255" y="190" width="136" height="24" rx="4" fill="#B91C1C"/>
-        <text x="690" y="207" font-family="Inter, sans-serif" font-size="13.5" font-weight="800" fill="#B91C1C">R$ 7.770 (7× oral)</text>
-
-        <text x="24" y="261" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#525866">Mercado privado no Brasil</text>
-        <rect x="255" y="244" width="420" height="24" rx="4" fill="#E4E7EC"/>
-        <rect x="255" y="244" width="420" height="24" rx="4" fill="#9CA3AF"/>
-        <text x="690" y="261" font-family="Inter, sans-serif" font-size="13.5" font-weight="700" fill="#525866">~R$ 24.000 / ano</text>
-
-        <text x="24" y="294" font-family="Inter, sans-serif" font-size="11" fill="#525866">Escala proporcional ao valor anual. Proposta da GSK ao SUS: R$ 1.110 por dose. Estimativa privada: cerca de R$ 4.000 por dose.</text>
-      </svg>
-    </div>
-    <span class="cab-source">Fontes: Parecer econômico do NATS na 32ª Reunião da Conitec (minutos 03:21:54 e 03:56:28), Ata da 154ª Reunião (p. 30) e estimativas CHAI / Andrew Hill.</span>
-
-    <div class="cab-cols-3" style="margin-top: 2.75rem;">
-      <div class="cab-ruled-heavy">
-        <h3 class="cab-h3">Custo-efetivo segundo o próprio NATS</h3>
-        <p class="cab-p">
-          Mesmo a R$ 1.110 por dose, o parecer econômico do NATS apurou R$ 20.735 por QALY ganho (a GSK calculou R$ 21.313), praticamente metade do teto de R$ 40.000 por QALY adotado pelo SUS.
-        </p>
-        <p class="cab-p">
-          O entrave foi o impacto orçamentário acumulado em cinco anos, estimado pelo NATS entre R$ 612,9 milhões e R$ 949,2 milhões.
-        </p>
-        <span class="cab-source">Fonte: Ata da 154ª Reunião da Conitec (p. 30) e Relatório nº 747 (p. 7)</span>
       </div>
 
-      <div class="cab-ruled-heavy">
-        <h3 class="cab-h3">A recusa de desconto e de doação pela GSK</h3>
-        <p class="cab-p">
-          A GlaxoSmithKline Brasil Ltda. (CNPJ 33.247.743/0001-10) manteve R$ 1.110 por dose sem oferecer desconto adicional após a consulta pública.
+      <div class="cab-col">
+        <h3>Por que tanta gente abandona o comprimido diário</h3>
+
+        <p>
+          O salto de proteção registrado pela Fiocruz tem explicação simples: tomar um comprimido todos os dias exige privacidade, estabilidade e rotina. Dados do Painel PrEP do próprio Ministério da Saúde (atualizados até 12 de agosto de 2026) mostram onde o comprimido diário mais falha.
         </p>
-        <p class="cab-p">
-          Em agosto, o Ministério havia citado compra de 7.000 frascos somada à doação de 14.000 frascos. Oficiada pela Conitec, a fabricante respondeu recusando vincular qualquer doação à proposta comercial.
-        </p>
-        <span class="cab-source">Fonte: Plenária da Conitec (23/11/2026, minutos 03:25:52 e 03:52:26)</span>
       </div>
 
-      <div class="cab-ruled-heavy">
-        <h3 class="cab-h3">O que existe hoje na PDP com a Fiocruz</h3>
-        <p class="cab-p">
-          Há uma proposta de Parceria para o Desenvolvimento Produtivo (PDP) envolvendo Farmanguinhos/Fiocruz, ViiV Healthcare e Nortec Química para o cabotegravir 200 mg/mL.
-        </p>
-        <p class="cab-p">
-          Essa proposta não se confunde com a transferência já concluída do dolutegravir nem com o memorando da Gilead para o lenacapavir, e segue sem cronograma público nem redução imediata de preço.
-        </p>
-        <span class="cab-source">Fonte: Registros públicos do MS e cobertura especializada (jul/2026)</span>
+      <div class="cab-wide">
+        <div class="cab-graphic">
+          <h3 class="cab-graphic-title">Quem mais interrompe a PrEP oral no SUS</h3>
+          <p class="cab-graphic-sub">
+            Percentual de descontinuação da PrEP oral por faixa etária registrado pelo Ministério da Saúde.
+          </p>
+
+          <div class="cab-bars">
+            <div>
+              <div class="cab-bar-item-head">
+                <span class="cab-bar-label">Adolescentes menores de 18 anos</span>
+                <span class="cab-bar-val is-red">80% abandonam</span>
+              </div>
+              <div class="cab-meter">
+                <div class="cab-meter-fill is-red" style="width: 80%;"></div>
+              </div>
+              <p class="cab-bar-hint">Oito em cada dez adolescentes que iniciam o comprimido diário deixam de tomar.</p>
+            </div>
+
+            <div>
+              <div class="cab-bar-item-head">
+                <span class="cab-bar-label">Jovens de 18 a 24 anos</span>
+                <span class="cab-bar-val">56% abandonam</span>
+              </div>
+              <div class="cab-meter">
+                <div class="cab-meter-fill" style="width: 56%;"></div>
+              </div>
+              <p class="cab-bar-hint">Mais da metade interrompe a profilaxia oral durante o acompanhamento.</p>
+            </div>
+          </div>
+
+          <p class="cab-graphic-source">
+            Fonte: Painel PrEP do Ministério da Saúde (dados até 12/08/2026), citado em <a href="https://brasilparticipativo.presidencia.gov.br/processes/cp-guiaprofilaxiashivjovens/f/4034/proposals/173765" target="_blank" rel="noopener">documento do governo federal na plataforma Brasil Participativo</a> e na reunião da Conitec de 23/11/2026 (minuto 03:05:45).
+          </p>
+        </div>
       </div>
-    </div>
-  </div>
-</section>
 
-<!-- O QUE FOI DITO NA PLENÁRIA DE 23 DE NOVEMBRO -->
-<section id="plenaria" class="cab-sec cab-sec-white">
-  <div class="wrap">
-    <h2 class="cab-h2">O que foi dito na plenária de 23 de novembro</h2>
-    <p class="cab-intro">
-      A reunião do Comitê de Medicamentos da Conitec foi transmitida ao vivo no YouTube. Os trechos decisivos ficam entre 02:46:28 e 04:04:35 da gravação.
-    </p>
+      <div class="cab-col">
+        <p>
+          Na prática do dia a dia, quatro perfis são os mais atingidos pela ausência da PrEP injetável no SUS:
+        </p>
 
-    <figure class="cab-figure">
-      <img src="/cabotegravir/assets/conitec-32a-reuniao.jpg" alt="Cartão da transmissão da 32ª Reunião Extraordinária da Conitec em 23 de novembro de 2026 com a pauta do cabotegravir" width="1280" height="720" loading="lazy" decoding="async">
-      <figcaption>
-        <strong>Transmissão pública da 32ª Reunião Extraordinária da Conitec (23/11/2026).</strong> Reprodução: Canal da Conitec / Ministério da Saúde.
-      </figcaption>
-    </figure>
+        <ul class="cab-list">
+          <li><strong>Adolescentes e jovens sem privacidade em casa:</strong> guardar frascos de antirretrovirais no quarto expõe jovens a questionamentos familiares, violência doméstica e estigma. A aplicação no posto de saúde a cada dois meses elimina o frasco dentro de casa.</li>
+          <li><strong>Mulheres cisgênero e mulheres vulnerabilizadas:</strong> o protocolo atual do SUS não autoriza o uso da PrEP oral sob demanda para mulheres cis. Para quem enfrenta violência ou não consegue negociar o preservativo, depender só do comprimido diário amplia o risco.</li>
+          <li><strong>Travestis e mulheres trans em uso de estradiol:</strong> quem faz terapia hormonal com estradiol também não pode usar o esquema oral sob demanda e depende do comprimido todos os dias.</li>
+          <li><strong>Pessoas em situação de rua e trabalhadores do sexo:</strong> conservar frascos e cumprir horários rígidos em rotinas instáveis é uma barreira reconhecida na própria reunião da Conitec tanto pela Sociedade Brasileira de Infectologia quanto pela área de HIV do Ministério da Saúde.</li>
+        </ul>
+      </div>
 
-    <div class="cab-cols-2" style="margin-top: 2.75rem;">
-      <article class="cab-quote-item">
-        <div>
-          <div class="cab-quote-who">DATHI / Ministério da Saúde</div>
-          <p class="cab-quote-text">
+      <div class="cab-wide">
+        <div class="cab-alert-box">
+          <div class="cab-alert-grid">
+            <div>
+              <img src="/cabotegravir/assets/beatriz-grinsztejn-fiocruz.webp" alt="Dra. Beatriz Grinsztejn, investigadora principal do estudo ImPrEP CAB Brasil no INI/Fiocruz" width="875" height="492" loading="lazy" decoding="async">
+              <div class="cab-alert-cap">
+                Dra. Beatriz Grinsztejn, chefe do LapClin Aids (INI/Fiocruz) e coordenadora do estudo ImPrEP CAB Brasil. Foto: Divulgação / INI/Fiocruz.
+              </div>
+            </div>
+            <div>
+              <h3>O relógio já está correndo: o estoque da Fiocruz acaba em maio de 2027</h3>
+              <p>
+                Quem hoje recebe o cabotegravir pelo estudo da Fiocruz também corre risco de ficar sem o medicamento. Em entrevista publicada pela Agência de Notícias da Aids em 30 de novembro de 2026, a pesquisadora Beatriz Grinsztejn alertou que o estoque do estudo dura apenas até <strong>maio de 2027</strong>.
+              </p>
+              <p>
+                Segundo ela, uma doação suplementar anteriormente sinalizada pela GSK não será fornecida, e o Ministério da Saúde ainda não anunciou nenhum plano de transição para essas pessoas.
+              </p>
+              <p style="font-size: 0.82rem; color: #B4BCC8;">
+                Fonte: <a href="https://agenciaaids.com.br/noticias/conitec-nao-recomenda-incorporacao-do-cabotegravir-ao-sus-governo-diz-que-fabricante-recusou-reduzir-preco/" target="_blank" rel="noopener">Agência de Notícias da Aids (30/11/2026)</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPÍTULO 3: A VIRADA DE VOTO E A DISPUTA DE PREÇO COM A GSK -->
+    <section id="disputa" class="cab-chapter">
+      <div class="cab-col">
+        <h2>Da promessa na AIDS 2026 ao voto de 10 a 3</h2>
+
+        <p>
+          Em julho de 2026, durante a abertura da 26ª Conferência Internacional de Aids (AIDS 2026), no Rio de Janeiro, o ministro da Saúde Alexandre Padilha afirmou diante de líderes da OMS e da OPAS que <strong>"inovação sem acesso é injustiça"</strong> e anunciou o movimento do governo federal para levar a PrEP injetável de longa duração ao SUS.
+        </p>
+      </div>
+
+      <div class="cab-wide cab-media">
+        <figure>
+          <img src="/cabotegravir/assets/aids2026-padilha-ms.jpg" alt="Ministro da Saúde Alexandre Padilha ao lado do diretor-geral da OMS, Tedros Adhanom Ghebreyesus, e do diretor da OPAS, Jarbas Barbosa, na AIDS 2026 no Rio de Janeiro" width="1280" height="590" loading="lazy" decoding="async">
+          <figcaption>
+            <strong>Julho de 2026, na AIDS 2026 no Rio de Janeiro.</strong> O ministro Alexandre Padilha (segundo da esquerda para a direita), ao lado de Tedros Adhanom Ghebreyesus (OMS) e Jarbas Barbosa (OPAS), defendeu acesso equitativo à PrEP injetável no SUS. Foto: João Risi / Ministério da Saúde.
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="cab-col">
+        <p>
+          Poucas semanas depois, em <strong>5 de agosto de 2026</strong>, o Comitê de Medicamentos da Conitec analisou o pedido apresentado pela GSK (já recortado para homens que fazem sexo com homens e mulheres trans de 15 a 30 anos) e emitiu parecer preliminar <strong>favorável por 7 votos a 6 e 1 abstenção</strong>. Naquela sessão, o departamento de HIV do Ministério da Saúde apoiou a entrada do remédio.
+        </p>
+
+        <p>
+          Em seguida, entre <strong>10 e 31 de agosto</strong>, a Consulta Pública nº 76/2026 reuniu <strong>4.228 contribuições</strong> (4.226 válidas), em ampla maioria favoráveis à oferta do cabotegravir na rede pública.
+        </p>
+
+        <p>
+          Mas quando o tema voltou para a votação final em <strong>23 de novembro de 2026</strong>, o governo mudou completamente de lado. Todas as seis secretarias do Ministério da Saúde presentes na reunião votaram contra, virando o placar para <strong>10 votos contra e 3 a favor</strong>. Apenas a Associação Médica Brasileira (AMB), o Conselho Federal de Medicina (CFM) e o Conselho Nacional de Saúde (CNS) sustentaram o voto favorável.
+        </p>
+      </div>
+
+      <div class="cab-wide">
+        <div class="cab-graphic">
+          <h3 class="cab-graphic-title">Como o placar da Conitec virou entre agosto e novembro</h3>
+          <p class="cab-graphic-sub">
+            Em três meses, secretarias do próprio Ministério da Saúde que haviam votado a favor passaram a votar pelo bloqueio total.
+          </p>
+
+          <div class="cab-vote-grid">
+            <div class="cab-vote-box">
+              <div class="cab-vote-date">5 de agosto de 2026 (parecer preliminar)</div>
+              <div class="cab-vote-score">7 a 6 a favor</div>
+              <div class="cab-vote-group">Votaram a favor (7)</div>
+              <div class="cab-chips">
+                <span class="cab-chip cab-chip-yes">SE/MS</span>
+                <span class="cab-chip cab-chip-yes">SVSA/MS</span>
+                <span class="cab-chip cab-chip-yes">SEIDIGI/MS</span>
+                <span class="cab-chip cab-chip-yes">CNS</span>
+                <span class="cab-chip cab-chip-yes">ANS</span>
+                <span class="cab-chip cab-chip-yes">CONASS</span>
+                <span class="cab-chip cab-chip-yes">AMB</span>
+              </div>
+              <div class="cab-vote-group">Contra (6) e abstenção (1)</div>
+              <div class="cab-chips">
+                <span class="cab-chip cab-chip-no">SCTIE/MS</span>
+                <span class="cab-chip cab-chip-no">SAES/MS</span>
+                <span class="cab-chip cab-chip-no">SGTES/MS</span>
+                <span class="cab-chip cab-chip-no">ANVISA</span>
+                <span class="cab-chip cab-chip-no">CONASEMS</span>
+                <span class="cab-chip cab-chip-no">NATS</span>
+                <span class="cab-chip cab-chip-abs">SAPS/MS (abstenção)</span>
+              </div>
+            </div>
+
+            <div class="cab-vote-box is-final">
+              <div class="cab-vote-date">23 de novembro de 2026 (recomendação final)</div>
+              <div class="cab-vote-score">10 a 3 contra</div>
+              <div class="cab-vote-group">Mantiveram o voto a favor (3)</div>
+              <div class="cab-chips">
+                <span class="cab-chip cab-chip-yes">AMB</span>
+                <span class="cab-chip cab-chip-yes">CFM</span>
+                <span class="cab-chip cab-chip-yes">CNS</span>
+              </div>
+              <div class="cab-vote-group">Votaram contra (10), com todas as 6 secretarias do MS presentes</div>
+              <div class="cab-chips">
+                <span class="cab-chip cab-chip-no">SAES/MS</span>
+                <span class="cab-chip cab-chip-no">SGTES/MS</span>
+                <span class="cab-chip cab-chip-no">SEIDIGI/MS</span>
+                <span class="cab-chip cab-chip-no">SE/MS</span>
+                <span class="cab-chip cab-chip-no">SVSA/MS</span>
+                <span class="cab-chip cab-chip-no">SCTIE/MS</span>
+                <span class="cab-chip cab-chip-no">CONASS</span>
+                <span class="cab-chip cab-chip-no">NATS</span>
+                <span class="cab-chip cab-chip-no">ANS</span>
+                <span class="cab-chip cab-chip-no">ANVISA / CONASEMS</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="cab-graphic-source">
+            Fontes: Ata da 154ª Reunião Ordinária da Conitec (05/08/2026, pp. 30 a 34) e transmissão da 32ª Reunião Extraordinária (23/11/2026, minutos 03:58:00 a 04:03:56).
+          </p>
+        </div>
+      </div>
+
+      <div class="cab-col">
+        <h3>A conta do preço da GSK e a distância para o genérico</h3>
+
+        <p>
+          O travamento aconteceu em torno do preço cobrado sob monopólio patentário pela GlaxoSmithKline Brasil Ltda. (CNPJ 33.247.743/0001-10). Mesmo após a consulta pública, a empresa manteve o valor em <strong>R$ 1.110 por dose</strong>.
+        </p>
+
+        <p>
+          Isso significa gastar <strong>R$ 7.770 por pessoa no primeiro ano</strong> (7 doses) e <strong>R$ 6.660 nos anos seguintes</strong> (6 doses). Pelos cálculos da própria equipe econômica da Conitec (NATS), a PrEP oral custa hoje R$ 3,05 por comprimido no SUS, ou <strong>R$ 1.113 por ano</strong>. Ou seja, a GSK quer cobrar quase seis vezes o valor da PrEP oral na manutenção e quase sete vezes no primeiro ano.
+        </p>
+
+        <p>
+          Além disso, em agosto o Ministério da Saúde havia mencionado a compra de 7.000 frascos acompanhada de uma doação de 14.000 frascos adicionais. Oficiada pela Conitec antes da votação de novembro, a GSK respondeu recusando vincular qualquer doação à proposta comercial.
+        </p>
+
+        <p>
+          O ponto mais revelador da conta, porém, veio de dentro da própria comissão. Antes da votação, o parecerista técnico do NATS registrou em plenária um estudo internacional independente (da Clinton Health Access Initiative e do pesquisador Andrew Hill) segundo o qual o custo para fabricar o cabotegravir genérico em larga escala seria de cerca de <strong>US$ 50 por pessoa ao ano</strong> (aproximadamente R$ 290).
+        </p>
+      </div>
+
+      <div class="cab-wide">
+        <div class="cab-graphic">
+          <h3 class="cab-graphic-title">Quanto custa um ano de prevenção por pessoa</h3>
+          <p class="cab-graphic-sub">
+            Comparação proporcional entre o custo estimado de produção genérica, a PrEP oral no SUS, a proposta final da GSK ao Ministério da Saúde e o valor cobrado em clínicas privadas no Brasil.
+          </p>
+
+          <div class="cab-bars">
+            <div>
+              <div class="cab-bar-item-head">
+                <span class="cab-bar-label">Produção genérica estimada em larga escala (CHAI / Andrew Hill)</span>
+                <span class="cab-bar-val is-green">~US$ 50 (~R$ 290 / ano)</span>
+              </div>
+              <div class="cab-meter">
+                <div class="cab-meter-fill is-lime" style="width: 2.2%;"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="cab-bar-item-head">
+                <span class="cab-bar-label">PrEP oral diária no SUS (365 comprimidos a R$ 3,05)</span>
+                <span class="cab-bar-val is-muted">R$ 1.113 / ano</span>
+              </div>
+              <div class="cab-meter">
+                <div class="cab-meter-fill is-muted" style="width: 5.5%;"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="cab-bar-item-head">
+                <span class="cab-bar-label">Proposta da GSK ao SUS a partir do 2º ano (6 doses a R$ 1.110)</span>
+                <span class="cab-bar-val">R$ 6.660 / ano (quase 6× a PrEP oral)</span>
+              </div>
+              <div class="cab-meter">
+                <div class="cab-meter-fill" style="width: 27.8%;"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="cab-bar-item-head">
+                <span class="cab-bar-label">Proposta da GSK ao SUS no 1º ano (7 doses a R$ 1.110)</span>
+                <span class="cab-bar-val is-red">R$ 7.770 / ano (quase 7× a PrEP oral)</span>
+              </div>
+              <div class="cab-meter">
+                <div class="cab-meter-fill is-red" style="width: 32.4%;"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="cab-bar-item-head">
+                <span class="cab-bar-label">Mercado privado no Brasil (cerca de R$ 4.000 por dose)</span>
+                <span class="cab-bar-val is-muted">~R$ 24.000 / ano</span>
+              </div>
+              <div class="cab-meter">
+                <div class="cab-meter-fill is-muted" style="width: 100%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <p class="cab-graphic-source">
+            Fontes: Cálculos apresentados pelo NATS na 32ª Reunião Extraordinária da Conitec (minutos 03:21:54 e 03:56:28), Ata da 154ª Reunião (p. 30) e análises farmacoeconômicas CHAI / Andrew Hill.
+          </p>
+        </div>
+      </div>
+
+      <div class="cab-col">
+        <h3>O remédio passou no teste econômico do próprio SUS</h3>
+
+        <p>
+          Para decidir se um medicamento vale o dinheiro público, o SUS calcula quanto custa preservar um ano de vida saudável (indicador chamado QALY) e adota um teto de <strong>R$ 40 mil</strong>. Mesmo com o preço elevado da GSK, o parecer econômico independente da Conitec (NATS) calculou esse custo em <strong>R$ 20.735</strong>, praticamente metade do limite permitido.
+        </p>
+
+        <p>
+          O que assustou o Ministério foi o gasto total acumulado em cinco anos caso dezenas de milhares de pessoas migrassem para a injeção a esse preço: entre <strong>R$ 612,9 milhões e R$ 949,2 milhões</strong> (Ata da 154ª Reunião, p. 30).
+        </p>
+
+        <p>
+          Também existe uma proposta de Parceria para o Desenvolvimento Produtivo (PDP) envolvendo Farmanguinhos/Fiocruz, ViiV Healthcare e Nortec Química para fabricar o cabotegravir no Brasil. Esse projeto, porém, ainda não tem cronograma público nem resolve o preço no curto prazo (e não se confunde com a transferência já concluída do dolutegravir nem com o memorando assinado com a Gilead para o lenacapavir).
+        </p>
+
+        <h3>O que foi dito na transmissão pública da Conitec</h3>
+
+        <p>
+          A sessão de 23 de novembro foi transmitida ao vivo no canal da Conitec no YouTube. As falas registradas em vídeo ajudam a entender as contradições da decisão.
+        </p>
+      </div>
+
+      <div class="cab-wide cab-media">
+        <figure>
+          <img src="/cabotegravir/assets/conitec-32a-reuniao.jpg" alt="Cartão da transmissão da 32ª Reunião Extraordinária da Conitec de 23 de novembro de 2026 com a pauta do cabotegravir" width="1280" height="720" loading="lazy" decoding="async">
+          <figcaption>
+            <strong>Gravação da 32ª Reunião Extraordinária do Comitê de Medicamentos da Conitec (23/11/2026).</strong> A discussão do cabotegravir vai de 02:46:28 a 04:04:35. Reprodução: Canal da Conitec / Ministério da Saúde.
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="cab-col">
+        <blockquote class="cab-quote">
+          <p>
             "A gente de fato não quer trocar seis por meia dúzia, a gente não quer pegar as pessoas que já estão se beneficiando da PrEP oral e que elas passem a usar a PrEP injetável, só ia custar seis vezes mais caro para o SUS."
           </p>
-          <p class="cab-quote-note">
-            O estudo da Fiocruz na própria rede do SUS refuta a ideia de equivalência: os dias efetivamente protegidos saltaram de 35,5% para 90,8%, e a incidência de HIV caiu de 1,48 para 0,20 por 100 pessoas-ano.
-          </p>
-        </div>
-        <a href="https://www.youtube.com/watch?v=ZG5TtEF-qUc&t=13262s" target="_blank" rel="noopener" class="cab-ts-link">
-          Assistir em 03:41:02
-        </a>
-      </article>
+          <footer>
+            <span>Representante do departamento de HIV do Ministério da Saúde (DATHI/MS)</span>
+            <a href="https://www.youtube.com/watch?v=ZG5TtEF-qUc&t=13262s" target="_blank" rel="noopener">Assistir em 03:41:02</a>
+          </footer>
+        </blockquote>
 
-      <article class="cab-quote-item">
-        <div>
-          <div class="cab-quote-who">DATHI / Ministério da Saúde</div>
-          <p class="cab-quote-text">
-            O departamento de HIV recuou do apoio manifestado em agosto e repetiu quatro vezes o pedido de "mais estudos operacionais", sugerindo esperar também pelo lenacapavir e por futuras tecnologias.
-          </p>
-          <p class="cab-quote-note">
-            O estudo operacional brasileiro dentro de serviços públicos do SUS (ImPrEP CAB Brasil) havia acabado de ser concluído e publicado na revista The Lancet HIV em setembro de 2026.
-          </p>
-        </div>
-        <a href="https://www.youtube.com/watch?v=ZG5TtEF-qUc&t=13293s" target="_blank" rel="noopener" class="cab-ts-link">
-          Assistir em 03:41:33
-        </a>
-      </article>
+        <p>
+          A comparação com "trocar seis por meia dúzia" entra em choque com os próprios dados da Fiocruz na rede pública: a cobertura efetiva saltou de 35,5% para 90,8% dos dias protegidos, e as infecções caíram drasticamente.
+        </p>
 
-      <article class="cab-quote-item">
-        <div>
-          <div class="cab-quote-who">Parecerista técnico do NATS</div>
-          <p class="cab-quote-text">
-            Antes da votação, o parecerista técnico quebrou o protocolo para registrar em plenária o estudo internacional independente segundo o qual o custo de produção genérica do cabotegravir gira em torno de US$ 50 por ano.
+        <blockquote class="cab-quote">
+          <p>
+            Na mesma fala, após recuar do apoio dado em agosto, o representante do DATHI repetiu quatro vezes que o Ministério precisava de "mais estudos operacionais" e sugeriu aguardar o lenacapavir e futuras tecnologias.
           </p>
-          <p class="cab-quote-note">
-            A fala deixou documentada na própria sessão a distância entre o custo fabril estimado e os R$ 6.660 a R$ 7.770 anuais exigidos pela GSK.
-          </p>
-        </div>
-        <a href="https://www.youtube.com/watch?v=ZG5TtEF-qUc&t=14188s" target="_blank" rel="noopener" class="cab-ts-link">
-          Assistir em 03:56:28
-        </a>
-      </article>
+          <footer>
+            <span>DATHI / Ministério da Saúde (minutos 03:41:33, 03:42:36, 03:43:36 e 03:55:15)</span>
+            <a href="https://www.youtube.com/watch?v=ZG5TtEF-qUc&t=13293s" target="_blank" rel="noopener">Assistir em 03:41:33</a>
+          </footer>
+        </blockquote>
 
-      <article class="cab-quote-item">
-        <div>
-          <div class="cab-quote-who">SCTIE e SAES / Ministério da Saúde</div>
-          <p class="cab-quote-text">
-            A presidência da SCTIE citou a possibilidade de incorporação provisória e a representante da SAES admitiu que um recorte focalizado (como população em situação de rua e mulheres vulnerabilizadas) facilitaria voto favorável.
-          </p>
-          <p class="cab-quote-note">
-            Mesmo reconhecendo saídas intermediárias viáveis, todas as seis secretarias do Ministério da Saúde presentes votaram pelo veto total.
-          </p>
-        </div>
-        <a href="https://www.youtube.com/watch?v=ZG5TtEF-qUc&t=14364s" target="_blank" rel="noopener" class="cab-ts-link">
-          Assistir em 03:59:24
-        </a>
-      </article>
-    </div>
-  </div>
-</section>
+        <p>
+          O pedido de "mais estudos operacionais" ignora que o ImPrEP CAB Brasil acabou de entregar exatamente esse estudo dentro do SUS, publicado na revista <em>The Lancet HIV</em> dois meses antes da votação.
+        </p>
 
-<!-- ANÁLISE POLÍTICA (COLUNA DE ENSAIO LIMPA, SEM CAIXAS) -->
-<section id="analise" class="cab-sec cab-sec-paper">
-  <div class="wrap">
-    <h2 class="cab-h2">Por que o impasse virou paralisia regulatória</h2>
+        <blockquote class="cab-quote">
+          <p>
+            Antes do voto, o parecerista do NATS pediu a palavra para registrar o estudo independente segundo o qual o custo de produção genérica do cabotegravir fica perto de US$ 50 por ano. Logo depois, representantes da SCTIE e da SAES reconheceram em plenária que existiriam caminhos intermediários, como incorporação provisória ou focalizada para população em situação de rua e mulheres vulnerabilizadas, mas ainda assim votaram pelo bloqueio integral.
+          </p>
+          <footer>
+            <span>NATS, SCTIE/MS e SAES/MS na plenária de 23/11/2026</span>
+            <span>
+              <a href="https://www.youtube.com/watch?v=ZG5TtEF-qUc&t=14188s" target="_blank" rel="noopener">03:56:28</a> ·
+              <a href="https://www.youtube.com/watch?v=ZG5TtEF-qUc&t=14364s" target="_blank" rel="noopener">03:59:24</a>
+            </span>
+          </footer>
+        </blockquote>
 
-    <div class="cab-essay-list mt-3">
-      <article class="cab-essay-item">
+        <p>
+          Em 30 de novembro, procurado pela Agência de Notícias da Aids, o Ministério da Saúde divulgou nota atribuindo o parecer contrário à "negativa da empresa de negociar qualquer redução de preço" e afirmou que ainda analisa a recomendação.
+        </p>
+      </div>
+    </section>
+
+    <!-- CAPÍTULO 4: ANÁLISE POLÍTICA -->
+    <section id="analise" class="cab-chapter">
+      <div class="cab-col">
+        <h2>Análise política: por que o impasse virou paralisia</h2>
+
         <h3>Questionar o preço da GSK é legítimo; zerar o acesso não é</h3>
-        <p class="cab-p">
-          O SUS tem orçamento finito e precisa defender cada real de compra pública. Pagar quase sete vezes o valor da PrEP oral no primeiro ano por causa de um preço de monopólio é um problema real que merece enfrentamento duro.
+        <p>
+          O SUS tem orçamento finito e precisa defender cada real de compra pública. Pagar quase sete vezes o valor da PrEP oral no primeiro ano por causa de uma patente exclusiva é um problema fiscal real que merece enfrentamento duro.
         </p>
-        <p class="cab-p">
-          O erro político do Ministério da Saúde não foi recusar o preço abusivo da GSK. O erro foi responder à intransigência corporativa punindo quem mais precisa da prevenção, escolhendo o bloqueio total em vez de incorporar para os grupos de maior abandono enquanto aciona mecanismos legais contra o monopólio.
+        <p>
+          O erro político do Ministério da Saúde não foi recusar o preço abusivo da GSK. O erro foi responder à intransigência da farmacêutica fechando a porta para 100% da população, em vez de garantir acesso focalizado aos grupos que mais abandonam a PrEP oral enquanto usa a lei para quebrar o monopólio.
         </p>
-      </article>
 
-      <article class="cab-essay-item">
-        <h3>Negociação voluntária sem prazo entrega o relógio à farmacêutica</h3>
-        <p class="cab-p">
-          A legislação brasileira não obriga o Executivo a assistir passivamente a uma recusa comercial. O art. 71 da Lei de Propriedade Industrial (Lei nº 9.279/1996, alterada pela Lei nº 14.200/2021) autoriza a declaração de interesse público e a licença compulsória, com pagamento de royalties e respaldo do Acordo TRIPS da OMC.
+        <h3>Negociar sem prazo entrega o relógio à farmacêutica</h3>
+        <p>
+          O governo brasileiro não está de mãos atadas. O art. 71 da Lei de Propriedade Industrial (Lei nº 9.279/1996, alterada pela Lei nº 14.200/2021) permite declarar um medicamento de interesse público e emitir licença compulsória, pagando royalties ao titular da patente e respeitando o Acordo TRIPS da OMC.
         </p>
-        <p class="cab-p">
-          Em 2007, o Brasil usou esse mesmo instrumento no caso do efavirenz (Decreto nº 6.108/2007), garantiu o programa universal de Aids e economizou centenas de milhões de dólares. Sem prazo público nem consequência legal caso não haja acordo, nenhuma multinacional tem incentivo para baixar preço.
+        <p>
+          O Brasil já fez isso em 2007 com o efavirenz (Decreto nº 6.108/2007), salvou o orçamento do programa de Aids e garantiu tratamento universal. Quando o Ministério diz apenas que "continuará negociando", sem prazo público nem consequência legal, a GSK não tem nenhum incentivo para ceder.
         </p>
-      </article>
 
-      <article class="cab-essay-item">
-        <h3>Esperar o lenacapavir reproduz a mesma armadilha</h3>
-        <p class="cab-p">
-          Na plenária de 23 de novembro, a área técnica sugeriu aguardar por futuras tecnologias como o lenacapavir, a PrEP injetável semestral produzida pela Gilead Sciences e aprovada pela Anvisa em janeiro de 2026.
+        <h3>Esperar pelo lenacapavir repete a mesma armadilha</h3>
+        <p>
+          Na plenária de novembro, a área técnica sugeriu esperar por tecnologias futuras, como o lenacapavir, a PrEP injetável semestral da farmacêutica Gilead Sciences aprovada pela Anvisa em janeiro de 2026.
         </p>
-        <p class="cab-p">
-          A aposta ignora que o Brasil foi excluído dos acordos voluntários de genéricos da Gilead e que as negociações diretas do Ministério com a empresa também travaram na AIDS 2026. Sem enfrentar simultaneamente os dois monopólios, a espera vira adiamento sem fim.
+        <p>
+          O problema é que o Brasil já foi excluído dos acordos voluntários de genéricos da Gilead e as conversas diretas do Ministério com a empresa também travaram durante a AIDS 2026. Sem enfrentar simultaneamente os monopólios da GSK e da Gilead, a promessa de esperar pelo próximo remédio vira adiamento sem fim.
         </p>
-      </article>
 
-      <article class="cab-essay-item">
-        <h3>A palavra final ainda está nas mãos da SCTIE/MS</h3>
-        <p class="cab-p">
-          A deliberação da Conitec tem caráter recomendatório. Pela Lei nº 8.080/1990 (art. 19-R, § 1º, IV) e pelo Decreto nº 7.646/2011 (arts. 21 e 23), a decisão definitiva cabe à Secretaria de Ciência, Tecnologia e Inovação em Saúde (SCTIE/MS), que pode convocar audiência pública antes de publicar qualquer portaria no Diário Oficial da União.
+        <h3>A palavra final ainda está na mesa da SCTIE/MS</h3>
+        <p>
+          A Conitec apenas recomenda. Pela Lei nº 8.080/1990 (art. 19-R, § 1º, IV) e pelo Decreto nº 7.646/2011 (arts. 21 e 23), a decisão definitiva cabe à Secretaria de Ciência, Tecnologia e Inovação em Saúde (SCTIE/MS), que pode convocar audiência pública antes de publicar qualquer portaria no Diário Oficial da União.
         </p>
-        <p class="cab-p">
-          Confirmar o veto sem audiência pública e sem plano para maio de 2027 teria alto custo sanitário e político, contradizendo diretamente o compromisso assumido pelo próprio governo na AIDS 2026.
+        <p>
+          Confirmar o veto sem audiência pública e sem plano para maio de 2027 teria alto custo sanitário e político, contradizendo diretamente o discurso que o próprio governo fez ao mundo na AIDS 2026.
         </p>
-      </article>
-    </div>
-  </div>
-</section>
+      </div>
+    </section>
 
-<!-- MPF E CONGRESSO NACIONAL -->
-<section id="frentes" class="cab-sec cab-sec-white">
-  <div class="wrap">
-    <h2 class="cab-h2">Duas frentes em curso: MPF e Câmara dos Deputados</h2>
-    <p class="cab-intro">
-      A mobilização atua simultaneamente na via de controle externo federal e na via legislativa para destravar o acesso à PrEP de longa duração.
-    </p>
+    <!-- CAPÍTULO 5: COMO AGIR (MPF, CÂMARA E E-MAIL) -->
+    <section id="agir" class="cab-chapter">
+      <div class="cab-col">
+        <h2>As duas frentes em andamento e como pressionar agora</h2>
+        <p>
+          Enquanto a portaria definitiva não sai no Diário Oficial, a pressão corre em duas frentes institucionais complementares: no Ministério Público Federal e na Câmara dos Deputados.
+        </p>
+      </div>
 
-    <div class="cab-cols-2">
-      <article class="cab-ruled-heavy">
-        <h3 class="cab-h3">Representação ao Ministério Público Federal</h3>
-        <p class="cab-p">
-          Encaminhada à Procuradoria da República no Distrito Federal (PRDF/MPF) em 1º de dezembro de 2026, com pedido de atuação coordenada da PFDC, da 1ª CCR e da 3ª CCR, a representação pede seis medidas urgentes:
-        </p>
-        <ul class="cab-front-list">
-          <li><strong>Audiência pública prévia:</strong> recomendar à SCTIE/MS que não publique portaria de veto antes de ouvir sociedade civil, CNS, Fiocruz e populações vulnerabilizadas.</li>
-          <li><strong>Incorporação focalizada imediata:</strong> priorizar grupos com maiores taxas de abandono da PrEP oral (adolescentes, jovens de 18 a 24 anos, travestis, mulheres trans, mulheres vulnerabilizadas, trabalhadores do sexo e pessoas em situação de rua).</li>
-          <li><strong>Prazo objetivo com licença compulsória:</strong> fixar de 30 a 60 dias para redução real de preço pela GSK, sob pena de instauração do procedimento do art. 71 da LPI.</li>
-          <li><strong>Fiscalização de CMED, CADE e INPI:</strong> apurar precificação pública, indícios de abuso de posição dominante sob monopólio e levantar todas as patentes e pedidos pendentes do cabotegravir no Brasil.</li>
-          <li><strong>Transparência da PDP e dos ofícios:</strong> requisitar o estágio real da proposta de PDP da Fiocruz/ViiV/Nortec e a íntegra da correspondência com a GSK.</li>
-          <li><strong>Plano para maio de 2027:</strong> garantir continuidade assistencial aos participantes do estudo ImPrEP CAB Brasil.</li>
-        </ul>
-        <a href="/cabotegravir/representacao-mpf-cabotegravir.pdf" target="_blank" rel="noopener" class="btn btn-dark">
-          Baixar representação completa ao MPF (PDF)
-        </a>
-      </article>
+      <div class="cab-wide">
+        <div class="cab-two">
+          <div class="cab-front-box">
+            <div>
+              <h3>Representação no Ministério Público Federal</h3>
+              <p>
+                Encaminhada à Procuradoria da República no Distrito Federal (PRDF/MPF) em 1º de dezembro de 2026, com pedido de atuação coordenada da PFDC, da 1ª CCR e da 3ª CCR, a representação pede seis medidas urgentes:
+              </p>
+              <ul class="cab-list">
+                <li><strong>Audiência pública prévia:</strong> impedir a publicação de portaria de veto antes de ouvir sociedade civil, CNS, Fiocruz e populações vulnerabilizadas.</li>
+                <li><strong>Incorporação focalizada imediata:</strong> atender já os grupos com maiores taxas de abandono da PrEP oral (adolescentes, jovens de 18 a 24 anos, travestis, mulheres trans, mulheres vulnerabilizadas, trabalhadores do sexo e pessoas em situação de rua).</li>
+                <li><strong>Prazo com licença compulsória:</strong> dar de 30 a 60 dias para redução real de preço pela GSK, sob pena de abertura do procedimento do art. 71 da Lei de Propriedade Industrial.</li>
+                <li><strong>Fiscalização de CMED, CADE e INPI:</strong> apurar o preço cobrado ao setor público, investigar eventual abuso de posição dominante e levantar todas as patentes e pedidos do cabotegravir no Brasil.</li>
+                <li><strong>Transparência da PDP e dos ofícios:</strong> exigir acesso público ao estágio da proposta de PDP da Fiocruz/ViiV/Nortec e às cartas trocadas com a GSK.</li>
+                <li><strong>Transição para maio de 2027:</strong> garantir continuidade do remédio aos participantes do estudo da Fiocruz.</li>
+              </ul>
+            </div>
+            <div>
+              <a href="/cabotegravir/representacao-mpf-cabotegravir.pdf" target="_blank" rel="noopener" class="btn btn-dark btn-full">
+                Baixar representação completa ao MPF (PDF)
+              </a>
+            </div>
+          </div>
 
-      <article class="cab-ruled-heavy">
-        <h3 class="cab-h3">PL nº 418/2026 e inclusão do cabotegravir junto ao lenacapavir</h3>
-        <p class="cab-p">
-          Tramita na Câmara dos Deputados o Projeto de Lei nº 418/2026, protocolado em 9 de fevereiro de 2026 pela deputada federal Duda Salabert (PDT-MG), que declara o lenacapavir (Gilead) de interesse público para fins de licença compulsória.
-        </p>
-        <p class="cab-p">
-          A iniciativa dialoga com a mobilização do movimento Vida Acima da Patente, que cobra acesso efetivo e a preço justo às tecnologias de prevenção de longa duração no SUS.
-        </p>
-        <ul class="cab-front-list">
-          <li><strong>O que propomos incluir:</strong> estender o escopo do PL nº 418/2026 para abranger também o cabotegravir (GSK/ViiV Healthcare), hoje em estágio regulatório e de avaliação na Conitec mais avançado no país.</li>
-          <li><strong>Objetivo estratégico:</strong> criar respaldo legislativo claro para licença compulsória das duas PrEPs injetáveis caso GSK e Gilead mantenham recusa em ofertar preços compatíveis com o SUS.</li>
-        </ul>
-        <div class="hero-actions">
-          <a href="https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3096819&filename=Avulso%20PL%20418/2026" target="_blank" rel="noopener" class="btn btn-outline">
-            Ler PL nº 418/2026 (PDF)
-          </a>
-          <a href="https://vidaacimadapatente.com.br/" target="_blank" rel="noopener" class="btn btn-outline">
-            Conhecer Vida Acima da Patente
-          </a>
+          <div class="cab-front-box">
+            <div>
+              <h3>PL nº 418/2026 na Câmara dos Deputados</h3>
+              <p>
+                Já tramita na Câmara o Projeto de Lei nº 418/2026, apresentado em 9 de fevereiro de 2026 pela deputada federal Duda Salabert (PDT-MG), que declara o lenacapavir (Gilead) de interesse público para licença compulsória.
+              </p>
+              <p>
+                A proposta dialoga com a campanha <strong>Vida Acima da Patente</strong>, que mobiliza organizações e cidadãos pelo acesso a preço justo às PrEPs de longa duração no SUS.
+              </p>
+              <ul class="cab-list">
+                <li><strong>Inclusão do cabotegravir:</strong> reivindicamos incluir também o cabotegravir (GSK/ViiV Healthcare) no texto do PL nº 418/2026, já que ele está mais avançado na avaliação regulatória do SUS.</li>
+                <li><strong>Pressão sobre os dois monopólios:</strong> criar respaldo legislativo para licença compulsória das duas PrEPs injetáveis caso GSK e Gilead sigam recusando preços viáveis para o SUS.</li>
+              </ul>
+            </div>
+            <div class="hero-actions">
+              <a href="https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3096819&filename=Avulso%20PL%20418/2026" target="_blank" rel="noopener" class="btn btn-outline" style="flex: 1;">
+                Ler PL nº 418/2026 (PDF)
+              </a>
+              <a href="https://vidaacimadapatente.com.br/" target="_blank" rel="noopener" class="btn btn-outline" style="flex: 1;">
+                Vida Acima da Patente
+              </a>
+            </div>
+          </div>
         </div>
-      </article>
-    </div>
-  </div>
-</section>
+      </div>
 
-<!-- PRESSIONE POR E-MAIL -->
-<section id="pressione" class="cab-sec cab-sec-paper">
-  <div class="wrap-reading">
-    <h2 class="cab-h2">Copie e envie seu e-mail de cobrança</h2>
-    <p class="cab-p">
-      Além de assinar a petição no topo desta página, você pode copiar o modelo abaixo e enviar à ouvidoria do Ministério da Saúde, à SCTIE/MS e a parlamentares da Comissão de Saúde da Câmara.
-    </p>
+      <div class="cab-col">
+        <div class="cab-email-wrap">
+          <h3 style="margin-top: 0;">Copie e envie seu e-mail de cobrança</h3>
+          <p style="font-size: 0.96rem; margin-bottom: 1rem;">
+            Além de assinar a petição, copie o modelo abaixo e envie à ouvidoria do Ministério da Saúde, à SCTIE/MS e a parlamentares da Comissão de Saúde da Câmara.
+          </p>
 
-    <div class="cab-ruled-heavy mt-3">
-      <p class="t-body" style="font-size: 0.85rem; margin-bottom: 0.35rem;"><strong>Assunto sugerido:</strong></p>
-      <p class="t-body" style="font-weight: 700; color: var(--ink); margin-bottom: 0.5rem;">
-        Pedido de audiência pública e incorporação do cabotegravir (PrEP injetável) no SUS
-      </p>
+          <p style="font-size: 0.85rem; margin-bottom: 0.25rem;"><strong>Assunto sugerido:</strong></p>
+          <p style="font-size: 0.94rem; font-weight: 700; margin-bottom: 0.4rem;">
+            Pedido de audiência pública e incorporação do cabotegravir (PrEP injetável) no SUS
+          </p>
 
-      <pre id="cab-email-text" class="cab-email-box">Prezadas autoridades do Ministério da Saúde e da Secretaria de Ciência, Tecnologia e Inovação em Saúde (SCTIE/MS),
+          <pre id="cab-email-text" class="cab-email-pre">Prezadas autoridades do Ministério da Saúde e da Secretaria de Ciência, Tecnologia e Inovação em Saúde (SCTIE/MS),
 
 Escrevo como cidadão(ã) para manifestar preocupação com a recomendação de não incorporação do cabotegravir injetável (PrEP de longa duração) aprovada na 32ª Reunião Extraordinária da Conitec, em 23 de novembro de 2026.
 
@@ -1691,66 +1659,69 @@ Atenciosamente,
 [Seu nome]
 [Sua cidade / UF]</pre>
 
-      <div class="hero-actions">
-        <button type="button" id="cab-copy-email" class="btn btn-dark">
-          Copiar texto do e-mail
-        </button>
-        <a id="cab-mailto-btn" href="#" class="btn btn-outline">
-          Abrir no aplicativo de e-mail
-        </a>
-        <a href="#assinar" class="btn btn-green">
-          <span>Assinar a petição (<strong class="js-sig-count">34</strong> assinaturas)</span>
-        </a>
+          <div class="hero-actions">
+            <button type="button" id="cab-copy-email" class="btn btn-dark">
+              Copiar texto do e-mail
+            </button>
+            <a id="cab-mailto-btn" href="#" class="btn btn-outline">
+              Abrir no aplicativo de e-mail
+            </a>
+            <a href="#assinar" class="btn btn-green">
+              <span>Assinar a petição (<strong class="js-sig-count">34</strong> assinaturas)</span>
+            </a>
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- FONTES -->
-<section id="fontes" class="cab-sec cab-sec-white" style="border-bottom: 0;">
-  <div class="wrap-reading">
-    <h2 class="cab-h2">Fontes</h2>
+    <!-- FONTES -->
+    <section id="fontes" class="cab-chapter">
+      <div class="cab-col">
+        <h2>Fontes</h2>
 
-    <ol class="cab-ref-list mt-3">
-      <li>
-        <strong>Conitec / Ministério da Saúde.</strong> Pauta e resultado da 32ª Reunião Extraordinária do Comitê de Medicamentos (23/11/2026). <a href="https://www.gov.br/conitec/pt-br/midias/reuniao_conitec/2026/pauta-32a-reuniao-extraordinaria-medicamentos-comite.pdf/@@display-file/file" target="_blank" rel="noopener">Acessar PDF</a>.
-      </li>
-      <li>
-        <strong>Conitec / Ministério da Saúde.</strong> Gravação na íntegra da 32ª Reunião Extraordinária do Comitê de Medicamentos (23/11/2026, item do cabotegravir entre 02:46:28 e 04:04:35). <a href="https://www.youtube.com/watch?v=ZG5TtEF-qUc" target="_blank" rel="noopener">Assistir no YouTube</a>.
-      </li>
-      <li>
-        <strong>Conitec / Ministério da Saúde.</strong> Ata da 154ª Reunião Ordinária do Comitê de Medicamentos (05/08/2026), pp. 30 a 34 (placar preliminar 7 a 6 e 1 abstenção, RCEI de R$ 20.735/QALY e impacto orçamentário). <a href="https://www.gov.br/conitec/pt-br/midias/reuniao_conitec/2026/ata-da-154o-reuniao-da-conitec_medicamentos.pdf/@@display-file/file" target="_blank" rel="noopener">Acessar PDF</a>.
-      </li>
-      <li>
-        <strong>Conitec / SCTIE / Ministério da Saúde.</strong> Relatório para a Sociedade nº 747: Cabotegravir para profilaxia pré-exposição à infecção pelo HIV-1 (agosto de 2026). <a href="https://www.gov.br/conitec/pt-br/midias/consultas/relatorios/2026/sociedade/relatorio-para-sociedade-no-747-cabotegravir.pdf/@@display-file/file" target="_blank" rel="noopener">Acessar PDF</a>.
-      </li>
-      <li>
-        <strong>Fundação Oswaldo Cruz (INI/Fiocruz).</strong> Estudo ImPrEP CAB Brasil, publicado na revista <em>The Lancet HIV</em> (setembro de 2026). <a href="https://fiocruz.br/noticia/2026/09/estudo-comprova-efetividade-e-viabilidade-da-prep-de-longa-duracao" target="_blank" rel="noopener">Ler no Portal Fiocruz</a> e <a href="https://www.ini.fiocruz.br/estudo-comprova-efetividade-e-viabilidade-da-prep-de-longa-duracao/" target="_blank" rel="noopener">no portal do INI/Fiocruz</a>.
-      </li>
-      <li>
-        <strong>Agência de Notícias da Aids.</strong> "Conitec não recomenda incorporação do cabotegravir ao SUS; governo diz que fabricante recusou reduzir preço" (30/11/2026), contendo a nota do Ministério da Saúde e o alerta da Dra. Beatriz Grinsztejn sobre o fim do estoque em maio de 2027. <a href="https://agenciaaids.com.br/noticias/conitec-nao-recomenda-incorporacao-do-cabotegravir-ao-sus-governo-diz-que-fabricante-recusou-reduzir-preco/" target="_blank" rel="noopener">Ler reportagem</a>.
-      </li>
-      <li>
-        <strong>Ministério da Saúde (DATHI/SVSA).</strong> Boletim Epidemiológico de HIV e Aids 2025 (39.210 novos casos de HIV em 2024, 36.955 casos de aids e 9.157 óbitos) e Painel PrEP (taxas de descontinuidade até 12/08/2026: 80% em menores de 18 anos e 56% de 18 a 24 anos, citadas na plataforma <a href="https://brasilparticipativo.presidencia.gov.br/processes/cp-guiaprofilaxiashivjovens/f/4034/proposals/173765" target="_blank" rel="noopener">Brasil Participativo</a>).
-      </li>
-      <li>
-        <strong>Ministério da Saúde.</strong> "Brasil vai ampliar prevenção do HIV com oferta de PrEP injetável de longa duração no SUS" (julho de 2026, AIDS 2026 no Rio de Janeiro). <a href="https://www.gov.br/saude/pt-br/assuntos/noticias/2026/julho/brasil-vai-ampliar-prevencao-do-hiv-com-oferta-de-prep-injetavel-de-longa-duracao-no-sus" target="_blank" rel="noopener">Ler no gov.br</a>.
-      </li>
-      <li>
-        <strong>Câmara dos Deputados.</strong> Projeto de Lei nº 418/2026 (autoria da deputada Duda Salabert, protocolado em 09/02/2026) sobre declaração de interesse público do lenacapavir nos termos do art. 71 da Lei nº 9.279/1996. <a href="https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3096819&filename=Avulso%20PL%20418/2026" target="_blank" rel="noopener">Acessar avulso em PDF</a>.
-      </li>
-      <li>
-        <strong>Campanha Vida Acima da Patente.</strong> Mobilização da sociedade civil pelo licenciamento compulsório e acesso a tecnologias de longa duração contra o HIV. <a href="https://vidaacimadapatente.com.br/" target="_blank" rel="noopener">vidaacimadapatente.com.br</a>.
-      </li>
-      <li>
-        <strong>Estimativa independente de produção genérica (~US$ 50/ano).</strong> Análises farmacoeconômicas da Clinton Health Access Initiative (CHAI) e Andrew Hill, referenciadas em plenária pelo parecerista do NATS em 23/11/2026 (minuto 03:56:28).
-      </li>
-      <li>
-        <strong>Legislação e normas citadas:</strong> Constituição Federal (arts. 5º, 6º, 37, 127, 129, 170, 173, 196 e 198); Lei nº 8.080/1990 (art. 19-R, § 1º, IV); Decreto nº 7.646/2011 (arts. 21 e 23); Lei nº 9.313/1996; Lei nº 9.279/1996 (arts. 8º, 31, 50 a 55, 68 e 71, com redação da Lei nº 14.200/2021); Decreto nº 3.201/1999; Decreto nº 6.108/2007 (licenciamento compulsório do efavirenz); Decreto nº 1.355/1994 (Acordo TRIPS); Lei nº 10.742/2003 (CMED); Lei nº 12.529/2011 (CADE, arts. 36 e 38, IV, "a"); Portaria GM/MS nº 12.011/2026; Receita Federal (GlaxoSmithKline Brasil Ltda., CNPJ 33.247.743/0001-10).
-      </li>
-    </ol>
-  </div>
-</section>
+        <ol class="cab-refs">
+          <li>
+            <strong>Conitec / Ministério da Saúde.</strong> Pauta e resultado da 32ª Reunião Extraordinária do Comitê de Medicamentos (23/11/2026). <a href="https://www.gov.br/conitec/pt-br/midias/reuniao_conitec/2026/pauta-32a-reuniao-extraordinaria-medicamentos-comite.pdf/@@display-file/file" target="_blank" rel="noopener">Acessar PDF</a>.
+          </li>
+          <li>
+            <strong>Conitec / Ministério da Saúde.</strong> Gravação na íntegra da 32ª Reunião Extraordinária do Comitê de Medicamentos (23/11/2026, item do cabotegravir entre 02:46:28 e 04:04:35). <a href="https://www.youtube.com/watch?v=ZG5TtEF-qUc" target="_blank" rel="noopener">Assistir no YouTube</a>.
+          </li>
+          <li>
+            <strong>Conitec / Ministério da Saúde.</strong> Ata da 154ª Reunião Ordinária do Comitê de Medicamentos (05/08/2026), pp. 30 a 34 (placar preliminar 7 a 6 e 1 abstenção, RCEI de R$ 20.735/QALY e impacto orçamentário). <a href="https://www.gov.br/conitec/pt-br/midias/reuniao_conitec/2026/ata-da-154o-reuniao-da-conitec_medicamentos.pdf/@@display-file/file" target="_blank" rel="noopener">Acessar PDF</a>.
+          </li>
+          <li>
+            <strong>Conitec / SCTIE / Ministério da Saúde.</strong> Relatório para a Sociedade nº 747: Cabotegravir para profilaxia pré-exposição à infecção pelo HIV-1 (agosto de 2026). <a href="https://www.gov.br/conitec/pt-br/midias/consultas/relatorios/2026/sociedade/relatorio-para-sociedade-no-747-cabotegravir.pdf/@@display-file/file" target="_blank" rel="noopener">Acessar PDF</a>.
+          </li>
+          <li>
+            <strong>Fundação Oswaldo Cruz (INI/Fiocruz).</strong> Estudo ImPrEP CAB Brasil, publicado na revista <em>The Lancet HIV</em> (setembro de 2026). <a href="https://fiocruz.br/noticia/2026/09/estudo-comprova-efetividade-e-viabilidade-da-prep-de-longa-duracao" target="_blank" rel="noopener">Portal Fiocruz</a> e <a href="https://www.ini.fiocruz.br/estudo-comprova-efetividade-e-viabilidade-da-prep-de-longa-duracao/" target="_blank" rel="noopener">INI/Fiocruz</a>.
+          </li>
+          <li>
+            <strong>Agência de Notícias da Aids.</strong> "Conitec não recomenda incorporação do cabotegravir ao SUS; governo diz que fabricante recusou reduzir preço" (30/11/2026), com a nota do Ministério da Saúde e o alerta da Dra. Beatriz Grinsztejn sobre o fim do estoque em maio de 2027. <a href="https://agenciaaids.com.br/noticias/conitec-nao-recomenda-incorporacao-do-cabotegravir-ao-sus-governo-diz-que-fabricante-recusou-reduzir-preco/" target="_blank" rel="noopener">Ler reportagem</a>.
+          </li>
+          <li>
+            <strong>Ministério da Saúde (DATHI/SVSA).</strong> Boletim Epidemiológico de HIV e Aids 2025 (39.210 novos casos de HIV em 2024, 36.955 casos de aids e 9.157 óbitos) e Painel PrEP (taxas de descontinuidade até 12/08/2026: 80% em menores de 18 anos e 56% de 18 a 24 anos, citadas na plataforma <a href="https://brasilparticipativo.presidencia.gov.br/processes/cp-guiaprofilaxiashivjovens/f/4034/proposals/173765" target="_blank" rel="noopener">Brasil Participativo</a>).
+          </li>
+          <li>
+            <strong>Ministério da Saúde.</strong> "Brasil vai ampliar prevenção do HIV com oferta de PrEP injetável de longa duração no SUS" (julho de 2026, AIDS 2026 no Rio de Janeiro). <a href="https://www.gov.br/saude/pt-br/assuntos/noticias/2026/julho/brasil-vai-ampliar-prevencao-do-hiv-com-oferta-de-prep-injetavel-de-longa-duracao-no-sus" target="_blank" rel="noopener">Ler no gov.br</a>.
+          </li>
+          <li>
+            <strong>Câmara dos Deputados.</strong> Projeto de Lei nº 418/2026 (autoria da deputada Duda Salabert, protocolado em 09/02/2026) sobre declaração de interesse público do lenacapavir nos termos do art. 71 da Lei nº 9.279/1996. <a href="https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3096819&filename=Avulso%20PL%20418/2026" target="_blank" rel="noopener">Acessar avulso em PDF</a>.
+          </li>
+          <li>
+            <strong>Campanha Vida Acima da Patente.</strong> Mobilização da sociedade civil pelo licenciamento compulsório e acesso a tecnologias de longa duração contra o HIV. <a href="https://vidaacimadapatente.com.br/" target="_blank" rel="noopener">vidaacimadapatente.com.br</a>.
+          </li>
+          <li>
+            <strong>Estimativa independente de produção genérica (~US$ 50/ano).</strong> Análises farmacoeconômicas da Clinton Health Access Initiative (CHAI) e Andrew Hill, referenciadas em plenária pelo parecerista do NATS em 23/11/2026 (minuto 03:56:28).
+          </li>
+          <li>
+            <strong>Legislação e normas citadas:</strong> Constituição Federal (arts. 5º, 6º, 37, 127, 129, 170, 173, 196 e 198); Lei nº 8.080/1990 (art. 19-R, § 1º, IV); Decreto nº 7.646/2011 (arts. 21 e 23); Lei nº 9.313/1996; Lei nº 9.279/1996 (arts. 8º, 31, 50 a 55, 68 e 71, com redação da Lei nº 14.200/2021); Decreto nº 3.201/1999; Decreto nº 6.108/2007 (licenciamento compulsório do efavirenz); Decreto nº 1.355/1994 (Acordo TRIPS); Lei nº 10.742/2003 (CMED); Lei nº 12.529/2011 (CADE, arts. 36 e 38, IV, "a"); Portaria GM/MS nº 12.011/2026; Receita Federal (GlaxoSmithKline Brasil Ltda., CNPJ 33.247.743/0001-10).
+          </li>
+        </ol>
+      </div>
+    </section>
+
+  </article>
+</div>
 
 <script>
 (function () {
@@ -1909,7 +1880,7 @@ Atenciosamente,
       }
 
       if (!consent) {
-        errBox.textContent = 'Marque a caixa de apoio e consentimento LGPD para concluir a assinatura.';
+        errBox.textContent = 'Marque a caixa de consentimento LGPD para concluir a assinatura.';
         errBox.classList.add('is-visible');
         return;
       }
@@ -1957,7 +1928,7 @@ Atenciosamente,
 
         const pageUrl = 'https://data2comms.com.br/cabotegravir/';
         const waMsg = encodeURIComponent(
-          'Acabei de assinar a petição pela PrEP injetável (cabotegravir) no SUS. A Conitec virou o voto para 10 a 3, mas a portaria final ainda não saiu. Leia os dados e assine também: ' + pageUrl
+          'Acabei de assinar a petição pela PrEP injetável (cabotegravir) no SUS. A Conitec votou 10 a 3 contra, mas a portaria final ainda não saiu. Leia e assine também: ' + pageUrl
         );
         shareWaBtn.href = 'https://wa.me/?text=' + waMsg;
 

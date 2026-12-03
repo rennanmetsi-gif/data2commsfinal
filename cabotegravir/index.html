@@ -1349,7 +1349,7 @@ extra_head: |
               <span aria-hidden="true">&darr;</span>
             </a>
             <p class="cab-mobile-hero-meta">
-              <strong class="js-sig-count">35</strong> pessoas já assinaram · leva menos de 30 segundos
+              <strong class="js-sig-count">237</strong> pessoas já assinaram · leva menos de 30 segundos
             </p>
           </div>
 
@@ -1364,13 +1364,13 @@ extra_head: |
           <div class="cab-counter-panel" aria-live="polite">
             <div class="cab-counter-row">
               <div>
-                <span class="cab-counter-num js-sig-count" id="hero-sig-count">35</span>
+                <span class="cab-counter-num js-sig-count" id="hero-sig-count">237</span>
                 <span class="cab-counter-unit">pessoas já assinaram</span>
               </div>
-              <span class="cab-counter-goal" id="hero-sig-goal">Próxima meta: 500</span>
+              <span class="cab-counter-goal" id="hero-sig-goal">Próxima meta: 1.000</span>
             </div>
-            <div class="cab-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="500" aria-valuenow="35" id="hero-sig-bar-wrap">
-              <div class="cab-bar-fill" id="hero-sig-bar" style="width: 7%;"></div>
+            <div class="cab-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="237" id="hero-sig-bar-wrap">
+              <div class="cab-bar-fill" id="hero-sig-bar" style="width: 23.7%;"></div>
             </div>
             <p class="cab-counter-note">
               Cada assinatura fortalece a representação protocolada no MPF, o pedido de audiência pública no Ministério da Saúde e a inclusão do cabotegravir no PL nº 418/2026.
@@ -2117,7 +2117,7 @@ Atenciosamente,
               Abrir no aplicativo de e-mail
             </a>
             <a href="#formulario-peticao" class="btn btn-green js-go-form">
-              <span>Assinar a petição (<strong class="js-sig-count">35</strong> assinaturas)</span>
+              <span>Assinar a petição (<strong class="js-sig-count">237</strong> assinaturas)</span>
             </a>
           </div>
         </div>
@@ -2178,7 +2178,7 @@ Atenciosamente,
   <!-- BARRA FIXA INFERIOR NO MOBILE -->
   <div id="cab-sticky-mobile-cta" class="cab-sticky-mobile-cta is-hidden" aria-label="Atalho para assinar a petição">
     <div class="cab-sticky-mobile-info">
-      <span class="cab-sticky-mobile-count"><span class="js-sig-count">35</span> assinaturas</span>
+      <span class="cab-sticky-mobile-count"><span class="js-sig-count">237</span> assinaturas</span>
       <span class="cab-sticky-mobile-sub">Portaria final ainda não saiu</span>
     </div>
     <a href="#formulario-peticao" class="cab-sticky-mobile-btn js-go-form">Assinar petição</a>
@@ -2205,7 +2205,7 @@ Atenciosamente,
       <div class="cab-modal-meta">
         <div id="cab-modal-signer"></div>
         <div class="cab-modal-proto" id="cab-modal-proto"></div>
-        <div style="margin-top: 0.25rem;">Agora já somos <strong class="js-sig-count">35</strong> assinaturas.</div>
+        <div style="margin-top: 0.25rem;">Agora já somos <strong class="js-sig-count">237</strong> assinaturas.</div>
       </div>
 
       <p class="cab-modal-msg-label">Mensagem pronta para enviar (já acompanha o link):</p>
@@ -2268,18 +2268,17 @@ Atenciosamente,
   const COUNTER_NS = 'data2comms-cabotegravir-2026';
   const COUNTER_KEY = 'assinaturas-v1';
 
-  const LAUNCH_SEED = 34;
-  const LAUNCH_SEED_UNTIL = Date.parse('2026-12-02T08:00:00Z');
+  // Offset momentaneo apenas visual (sem alterar Google Sheets nem o contador real do Abacus)
+  const DISPLAY_OFFSET = 201;
   const LOCAL_KEY = 'd2c_cab_real_count_v1';
 
-  let realSignatures = 35;
+  let realSignatures = 36;
 
   function getLaunchOffset() {
-    return Date.now() < LAUNCH_SEED_UNTIL ? LAUNCH_SEED : 0;
+    return DISPLAY_OFFSET;
   }
 
   function getNextGoal(total) {
-    if (total < 500) return 500;
     if (total < 1000) return 1000;
     if (total < 2500) return 2500;
     if (total < 5000) return 5000;

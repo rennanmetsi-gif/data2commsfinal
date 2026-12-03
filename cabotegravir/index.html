@@ -71,6 +71,58 @@ extra_head: |
     margin: 0 0 1.25rem;
   }
 
+  /* Atalho imediato acima da dobra no mobile */
+  .cab-mobile-hero-cta {
+    margin: 0 0 1.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .cab-mobile-hero-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    width: 100%;
+    min-height: 52px;
+    padding: 0.85rem 1.25rem;
+    border-radius: var(--r-sm);
+    background: var(--green);
+    color: var(--ink);
+    font-size: 1rem;
+    font-weight: 800;
+    letter-spacing: -0.015em;
+    text-decoration: none;
+    border: 1.5px solid var(--ink);
+    box-shadow: 0 4px 14px rgba(17, 19, 23, 0.1);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .cab-mobile-hero-btn:hover {
+    color: var(--ink);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(17, 19, 23, 0.14);
+  }
+
+  .cab-mobile-hero-meta {
+    margin: 0;
+    font-size: 0.82rem;
+    color: #363B45;
+    text-align: center;
+  }
+
+  .cab-mobile-hero-meta strong {
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (min-width: 1024px) {
+    .cab-mobile-hero-cta {
+      display: none;
+    }
+  }
+
   .cab-lead {
     font-size: clamp(1.02rem, 1.2vw, 1.12rem);
     line-height: 1.64;
@@ -189,6 +241,13 @@ extra_head: |
     border-radius: var(--r-md);
     padding: 1.75rem;
     box-shadow: var(--shadow-md);
+    scroll-margin-top: 84px;
+    transition: box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+
+  .cab-form-card.is-highlighted {
+    box-shadow: 0 0 0 4px rgba(216, 255, 61, 0.7), var(--shadow-md);
+    border-color: var(--ink);
   }
 
   @media (min-width: 640px) {
@@ -1177,6 +1236,85 @@ extra_head: |
     cursor: pointer;
   }
 
+  /* Barra flutuante inferior no mobile (oculta quando o formulário está visível) */
+  .cab-sticky-mobile-cta {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 90;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-top: 1px solid var(--line-strong);
+    box-shadow: 0 -8px 24px rgba(17, 19, 23, 0.08);
+    padding: 0.65rem 1rem calc(0.65rem + env(safe-area-inset-bottom, 0px));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
+  }
+
+  .cab-sticky-mobile-cta.is-hidden {
+    transform: translateY(115%);
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .cab-sticky-mobile-info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .cab-sticky-mobile-count {
+    font-size: 0.88rem;
+    font-weight: 800;
+    color: var(--ink);
+    line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .cab-sticky-mobile-sub {
+    font-size: 0.74rem;
+    color: var(--gray-600);
+    line-height: 1.25;
+  }
+
+  .cab-sticky-mobile-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    min-height: 44px;
+    padding: 0.6rem 1.15rem;
+    border-radius: var(--r-sm);
+    background: var(--ink);
+    color: var(--white);
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .cab-sticky-mobile-btn:hover {
+    background: #1f242c;
+    color: var(--white);
+  }
+
+  @media (min-width: 1024px) {
+    .cab-sticky-mobile-cta {
+      display: none;
+    }
+  }
+
+  @media (max-width: 1023px) {
+    .cab-page {
+      padding-bottom: 4.5rem;
+    }
+  }
+
   @media (max-width: 520px) {
     .cab-form-card,
     .cab-graphic,
@@ -1205,6 +1343,16 @@ extra_head: |
             A PrEP injetável de prevenção ao HIV foi barrada no SUS. <span class="hl-sweep">A decisão ainda pode ser revertida.</span>
           </h1>
 
+          <div class="cab-mobile-hero-cta">
+            <a href="#formulario-peticao" class="cab-mobile-hero-btn js-go-form">
+              <span>Assinar a petição agora</span>
+              <span aria-hidden="true">&darr;</span>
+            </a>
+            <p class="cab-mobile-hero-meta">
+              <strong class="js-sig-count">35</strong> pessoas já assinaram · leva menos de 30 segundos
+            </p>
+          </div>
+
           <p class="cab-lead">
             Em 23 de novembro de 2026, a Conitec votou por 10 a 3 contra a oferta no SUS do cabotegravir injetável (PrEP aplicada a cada dois meses após as doses iniciais), depois que a fabricante GSK recusou reduzir o preço de monopólio. A portaria definitiva, porém, ainda não foi publicada no Diário Oficial.
           </p>
@@ -1216,13 +1364,13 @@ extra_head: |
           <div class="cab-counter-panel" aria-live="polite">
             <div class="cab-counter-row">
               <div>
-                <span class="cab-counter-num js-sig-count" id="hero-sig-count">34</span>
+                <span class="cab-counter-num js-sig-count" id="hero-sig-count">35</span>
                 <span class="cab-counter-unit">pessoas já assinaram</span>
               </div>
               <span class="cab-counter-goal" id="hero-sig-goal">Próxima meta: 500</span>
             </div>
-            <div class="cab-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="500" aria-valuenow="34" id="hero-sig-bar-wrap">
-              <div class="cab-bar-fill" id="hero-sig-bar" style="width: 6.8%;"></div>
+            <div class="cab-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="500" aria-valuenow="35" id="hero-sig-bar-wrap">
+              <div class="cab-bar-fill" id="hero-sig-bar" style="width: 7%;"></div>
             </div>
             <p class="cab-counter-note">
               Cada assinatura fortalece a representação protocolada no MPF, o pedido de audiência pública no Ministério da Saúde e a inclusão do cabotegravir no PL nº 418/2026.
@@ -1239,7 +1387,7 @@ extra_head: |
           </div>
         </div>
 
-        <div class="cab-form-card">
+        <div id="formulario-peticao" class="cab-form-card">
           <h2 class="cab-form-title">Assine a petição</h2>
           <p class="cab-form-sub">
             Some seu nome à representação no MPF e pressione o Ministério da Saúde a abrir audiência pública, incorporar a PrEP injetável para quem mais precisa e fixar prazo para licença compulsória caso a GSK mantenha o preço de monopólio.
@@ -1326,7 +1474,7 @@ extra_head: |
         <a href="#analise" class="cab-nav-link">Análise política</a>
         <a href="#agir" class="cab-nav-link">MPF, Câmara e e-mail</a>
         <a href="/cabotegravir/enxoval/" class="cab-nav-link">Enxoval de divulgação</a>
-        <a href="#assinar" class="cab-nav-link cab-nav-cta">Assinar</a>
+        <a href="#formulario-peticao" class="cab-nav-link cab-nav-cta js-go-form">Assinar</a>
       </div>
     </div>
   </nav>
@@ -1968,8 +2116,8 @@ Atenciosamente,
             <a id="cab-mailto-btn" href="#" class="btn btn-outline">
               Abrir no aplicativo de e-mail
             </a>
-            <a href="#assinar" class="btn btn-green">
-              <span>Assinar a petição (<strong class="js-sig-count">34</strong> assinaturas)</span>
+            <a href="#formulario-peticao" class="btn btn-green js-go-form">
+              <span>Assinar a petição (<strong class="js-sig-count">35</strong> assinaturas)</span>
             </a>
           </div>
         </div>
@@ -2027,6 +2175,15 @@ Atenciosamente,
 
   </article>
 
+  <!-- BARRA FIXA INFERIOR NO MOBILE -->
+  <div id="cab-sticky-mobile-cta" class="cab-sticky-mobile-cta is-hidden" aria-label="Atalho para assinar a petição">
+    <div class="cab-sticky-mobile-info">
+      <span class="cab-sticky-mobile-count"><span class="js-sig-count">35</span> assinaturas</span>
+      <span class="cab-sticky-mobile-sub">Portaria final ainda não saiu</span>
+    </div>
+    <a href="#formulario-peticao" class="cab-sticky-mobile-btn js-go-form">Assinar petição</a>
+  </div>
+
   <!-- POP-UP PÓS-ASSINATURA -->
   <div id="cab-share-modal" class="cab-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="cab-modal-heading" aria-hidden="true">
     <div class="cab-modal" tabindex="-1" id="cab-modal-box">
@@ -2048,7 +2205,7 @@ Atenciosamente,
       <div class="cab-modal-meta">
         <div id="cab-modal-signer"></div>
         <div class="cab-modal-proto" id="cab-modal-proto"></div>
-        <div style="margin-top: 0.25rem;">Agora já somos <strong class="js-sig-count">34</strong> assinaturas.</div>
+        <div style="margin-top: 0.25rem;">Agora já somos <strong class="js-sig-count">35</strong> assinaturas.</div>
       </div>
 
       <p class="cab-modal-msg-label">Mensagem pronta para enviar (já acompanha o link):</p>
@@ -2115,7 +2272,7 @@ Atenciosamente,
   const LAUNCH_SEED_UNTIL = Date.parse('2026-12-02T08:00:00Z');
   const LOCAL_KEY = 'd2c_cab_real_count_v1';
 
-  let realSignatures = 0;
+  let realSignatures = 35;
 
   function getLaunchOffset() {
     return Date.now() < LAUNCH_SEED_UNTIL ? LAUNCH_SEED : 0;
@@ -2206,6 +2363,51 @@ Atenciosamente,
 
   renderCounter();
   fetchLiveCount();
+
+  // Navegação direta para o formulário + barra flutuante mobile inteligente
+  const formCardEl = document.getElementById('formulario-peticao');
+  const mobileHeroCta = document.querySelector('.cab-mobile-hero-cta');
+  const stickyMobileBar = document.getElementById('cab-sticky-mobile-cta');
+  let formInView = false;
+  let heroCtaInView = true;
+
+  function syncStickyMobileBar() {
+    if (!stickyMobileBar) return;
+    const mb = document.getElementById('cab-share-modal');
+    const modalOpen = !!(mb && mb.classList.contains('is-open'));
+    if (formInView || heroCtaInView || modalOpen) {
+      stickyMobileBar.classList.add('is-hidden');
+    } else {
+      stickyMobileBar.classList.remove('is-hidden');
+    }
+  }
+
+  if (stickyMobileBar && 'IntersectionObserver' in window) {
+    if (formCardEl) {
+      new IntersectionObserver((entries) => {
+        formInView = entries.some((entry) => entry.isIntersecting);
+        syncStickyMobileBar();
+      }, { threshold: 0.15 }).observe(formCardEl);
+    }
+    if (mobileHeroCta) {
+      new IntersectionObserver((entries) => {
+        heroCtaInView = entries.some((entry) => entry.isIntersecting);
+        syncStickyMobileBar();
+      }, { threshold: 0.1 }).observe(mobileHeroCta);
+    }
+  }
+
+  document.querySelectorAll('.js-go-form').forEach((link) => {
+    link.addEventListener('click', (e) => {
+      if (!formCardEl) return;
+      e.preventDefault();
+      formCardEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      formCardEl.classList.remove('is-highlighted');
+      void formCardEl.offsetWidth;
+      formCardEl.classList.add('is-highlighted');
+      setTimeout(() => { formCardEl.classList.remove('is-highlighted'); }, 1500);
+    });
+  });
 
   const orgBtn = document.getElementById('cab-org-btn');
   const orgBox = document.getElementById('cab-org-box');
@@ -2312,6 +2514,7 @@ Atenciosamente,
     modalBackdrop.classList.add('is-open');
     modalBackdrop.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
+    syncStickyMobileBar();
     if (modalBox) {
       setTimeout(() => { modalBox.focus(); }, 30);
     }
@@ -2322,6 +2525,7 @@ Atenciosamente,
     modalBackdrop.classList.remove('is-open');
     modalBackdrop.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
+    syncStickyMobileBar();
   }
 
   populateShareLinks();

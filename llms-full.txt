@@ -4,7 +4,7 @@ Canonical site: https://data2comms.com.br/
 Language: pt-BR
 Location: São Paulo, SP
 Official email: rennanmetsi@data2comms.com.br
-Last updated: 2026-11-22
+Last updated: 2026-12-06
 
 ## Tese e Posicionamento
 
@@ -40,6 +40,7 @@ Entre marcas, eventos e iniciativas que já atuaram com a data2comms estão: Gal
 
 Hub principal: https://data2comms.com.br/imprensa.html
 
+- Proposta popular por PEC dos direitos civis LGBTQIAPN+ supera 60 mil apoios e chega ao Senado (SUG 44/2026): https://data2comms.com.br/imprensa/2026-12-06-sug-44-2026-pec-direitos-civis-lgbtqiapn-senado/
 - Como Harry Potter financia programas e projetos antitrans: da assinatura de streaming aos tribunais: https://data2comms.com.br/imprensa/2026-11-17-harry-potter-financiamento-antitrans/
 - Com mais de 40 mil assinaturas no Senado, coalizão nacional lança dossiê e exige aprovação do Estatuto LGBTQIA+: https://data2comms.com.br/imprensa/2026-10-30-estatuto-lgbtqia-senado/
 - Meta removeu vídeo e bloqueou mensagens de perfil LGBTQIA+ durante o segundo turno das eleições presidenciais: https://data2comms.com.br/imprensa/2026-10-16-meta-reel-transparencia/

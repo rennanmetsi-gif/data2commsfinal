@@ -21,15 +21,15 @@
     gtag('config', 'G-C3ZTDYFHLT');
   </script>
 
-  <title>Pressione Pessoas Parlamentares no Congresso | Estatuto Nacional dos Direitos LGBTQIAPN+</title>
-  <meta name="description" content="Envie e-mail oficial às pessoas parlamentares no Congresso Nacional para apoiarem o Estatuto Nacional dos Direitos LGBTQIAPN+. Cobrança direta de nova relatoria na CPASF.">
+  <title>Pressione por Nova Relatoria na Câmara e Acompanhe a SUG 44/2026 | Estatuto LGBTQIAPN+</title>
+  <meta name="description" content="Com mais de 60 mil apoios no Senado (SUG 44/2026), envie o e-mail pronto cobrando o Dep. Bruno Ganem (Pres. da CPASF) e parlamentares aliados pela nova relatoria do Estatuto (PL 2.046/2024 e PL 2.667/2024).">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0b1120">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Pressione o Congresso Nacional | Estatuto LGBTQIAPN+">
-  <meta property="og:description" content="Cobrança direta aos gabinetes e mandatos para a aprovação do Estatuto LGBTQIAPN+ no Congresso Nacional.">
+  <meta property="og:title" content="Pressione o Congresso Nacional | Estatuto LGBTQIAPN+ (+60 mil apoios)">
+  <meta property="og:description" content="E-mail pronto cobrando nova relatoria do Estatuto na Câmara (Dep. Bruno Ganem + parlamentares aliados em cópia) e fortalecendo a SUG 44/2026 no Senado.">
   <meta property="og:image" content="https://estatutolgbtqia.com.br/og-preview.jpg?v=3">
 
   <!-- Favicon -->
@@ -384,7 +384,7 @@
       border-radius: 0.5rem;
       font-size: 0.85rem;
       font-family: inherit;
-      min-width: 200px;
+      min-width: 265px;
     }
     .search-input:focus {
       outline: none;
@@ -638,6 +638,87 @@
       background: #334155;
     }
 
+    .btn-gmail-web {
+      background: linear-gradient(135deg, #059669 0%, #047857 100%);
+      color: #ffffff;
+      padding: 1rem 1.45rem;
+      border-radius: 0.75rem;
+      font-size: 0.98rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      box-shadow: 0 8px 20px rgba(5, 150, 105, 0.35);
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .btn-gmail-web:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(5, 150, 105, 0.45);
+    }
+    .frentes-strip {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.15rem;
+      margin-bottom: 2.25rem;
+    }
+    .frente-mini {
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid #334155;
+      border-radius: 1rem;
+      padding: 1.35rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.85rem;
+    }
+    .frente-mini.senado-mini {
+      border-color: #2563eb;
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.16) 0%, rgba(15, 23, 42, 0.9) 100%);
+    }
+    .frente-mini.camara-mini {
+      border-color: #9333ea;
+      background: linear-gradient(135deg, rgba(147, 51, 234, 0.16) 0%, rgba(15, 23, 42, 0.9) 100%);
+    }
+    .frente-mini-tag {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin-bottom: 0.3rem;
+    }
+    @media (max-width: 768px) {
+      .frentes-strip {
+        grid-template-columns: 1fr;
+      }
+      .btn-gmail-web {
+        width: 100%;
+      }
+    }
+
+    .cta-short {
+      display: none;
+    }
+    @media (max-width: 540px) {
+      .brand-logo-img {
+        height: 30px;
+      }
+      .btn-header-vote {
+        padding: 0.48rem 0.78rem;
+        font-size: 0.8rem;
+      }
+      .cta-full {
+        display: none;
+      }
+      .cta-short {
+        display: inline;
+      }
+    }
+
     /* Toast */
     .toast-feedback {
       position: fixed;
@@ -693,7 +774,7 @@
   <header>
     <div class="nav-container">
       <a href="../" class="brand-link" title="Voltar para a página principal">
-        <img src="../logo_light.svg" alt="HISTÓRIA LGBTQIA+" class="brand-logo-img">
+        <img src="../logo_dark.svg" alt="HISTÓRIA LGBTQIA+" class="brand-logo-img">
       </a>
 
       <nav class="nav-links">
@@ -703,9 +784,10 @@
         <a href="index.html" class="nav-link active">Pressione o Congresso</a>
       </nav>
 
-      <a href="https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=252656" target="_blank" rel="noopener noreferrer" class="btn-header-vote">
+      <a href="https://www12.senado.leg.br/ecidadania/visualizacaomateria?id=176652" target="_blank" rel="noopener noreferrer" class="btn-header-vote">
         <i data-lucide="vote" style="width: 16px; height: 16px;"></i>
-        Apoiar no Senado (Gov.br)
+        <span class="cta-full">Votar SIM na SUG 44/2026</span>
+        <span class="cta-short">Votar SIM</span>
       </a>
     </div>
   </header>
@@ -714,16 +796,49 @@
   <section class="hero-pressione">
     <span class="hero-badge">
       <i data-lucide="megaphone" style="width: 14px; height: 14px;"></i>
-      Central de Mobilização & Pressão Popular
+      Frente 2 • Pressão Parlamentar no Congresso Nacional
     </span>
-    <h1 class="hero-title">Pressione Pessoas Parlamentares no Congresso Nacional</h1>
+    <h1 class="hero-title">Pressione por Nova Relatoria do Estatuto no Congresso</h1>
     <p class="hero-desc">
-      Com mais de 40.000 apoios populares conquistados, exigimos ação imediata do Congresso Nacional e da Presidência da República. Cobramos em especial o Presidente da CPASF, Deputado Bruno Ganem (@brunoganemsp), pela designação imediata da nova relatoria do PL 2.046/2024, bem como a pressão coletiva de todas as pessoas parlamentares aqui oficiadas pela revisão e aprovação do Estatuto LGBTQIA+ com base no novo Dossiê Técnico de 2026.
+      Já superamos <strong>60.000 apoios populares</strong> e nossa proposta avançou no Senado como <strong>SUG 44/2026</strong>. Agora cobramos diretamente o Presidente da CPASF na Câmara, <strong>Deputado Bruno Ganem (@brunoganemsp)</strong>, pela designação imediata de nova relatoria do <strong>PL 2.046/2024</strong> (Dep. Daiana Santos) e do apensado <strong>PL 2.667/2024</strong> (Dep. Erika Hilton), com dezenas de parlamentares aliados e a Presidência da República em cópia.
     </p>
   </section>
 
   <!-- Conteúdo Principal -->
   <main class="content-container">
+
+    <!-- GUIA DAS 2 FRENTES -->
+    <div class="frentes-strip">
+      <div class="frente-mini senado-mini">
+        <div>
+          <span class="frente-mini-tag" style="color: #60a5fa;">
+            <i data-lucide="landmark" style="width: 14px; height: 14px;"></i>
+            Frente 1 • Senado Federal (SUG 44/2026)
+          </span>
+          <h2 style="font-family: var(--font-heading); font-size: 1.2rem; color: #ffffff; margin-bottom: 0.35rem;">Já votou SIM e opinou no Senado?</h2>
+          <p style="font-size: 0.88rem; color: #cbd5e1;">A proposta avançou para a CDH do Senado (presidida pela Senadora Damares Alves) e a consulta pública já está aberta no e-Cidadania.</p>
+        </div>
+        <a href="https://www12.senado.leg.br/ecidadania/visualizacaomateria?id=176652" target="_blank" rel="noopener noreferrer" class="btn-download-zip" style="justify-content: center;">
+          <i data-lucide="vote" style="width: 16px; height: 16px;"></i>
+          Votar SIM e opinar na SUG 44/2026
+        </a>
+      </div>
+
+      <div class="frente-mini camara-mini">
+        <div>
+          <span class="frente-mini-tag" style="color: #c084fc;">
+            <i data-lucide="mail" style="width: 14px; height: 14px;"></i>
+            Frente 2 • Câmara dos Deputados (Você está aqui)
+          </span>
+          <h2 style="font-family: var(--font-heading); font-size: 1.2rem; color: #ffffff; margin-bottom: 0.35rem;">E-mail pronto para destravar o Estatuto</h2>
+          <p style="font-size: 0.88rem; color: #cbd5e1;">Direcionado ao Dep. Bruno Ganem + CPASF em <strong>Para</strong>, com parlamentares aliados e Presidência em <strong>CCO</strong>. Basta revisar e enviar.</p>
+        </div>
+        <a href="#emailBuilderSection" class="btn-download-art" style="background: #7c3aed; color: #ffffff; justify-content: center; font-weight: 700;">
+          <i data-lucide="arrow-down" style="width: 16px; height: 16px;"></i>
+          Ir direto para o e-mail pronto
+        </a>
+      </div>
+    </div>
 
     <!-- BANNER DE ATALHO PARA O ENXOVAL (Oculto temporariamente aguardando novos materiais)
     <div style="background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 1rem; padding: 1.25rem 1.75rem; margin-bottom: 2.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
@@ -781,7 +896,7 @@
     </section>
 
     <!-- SEÇÃO 3: PAINEL DO E-MAIL OFICIAL DE PRESSÃO -->
-    <section class="email-builder-card">
+    <section id="emailBuilderSection" class="email-builder-card">
       <div style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-dark); padding-bottom: 1rem;">
         <span style="font-size: 0.8rem; font-weight: 800; color: #60a5fa; text-transform: uppercase; letter-spacing: 0.1em;">
           Rascunho Oficial Pronto para Envio
@@ -790,57 +905,78 @@
           Mensagem de Mobilização aos Gabinetes
         </h2>
         <p style="font-size: 0.94rem; color: var(--text-muted); margin-top: 0.35rem;">
-          Os e-mails abaixo estão configurados em <strong>Cópia Oculta (CCO)</strong> para proteger sua privacidade. A mensagem não pede assinaturas, mas exige atitude política imediata, foca a cobrança direta no Presidente da CPASF, Deputado Bruno Ganem (@brunoganemsp), para destravar o PL 2.046/2024 com nova relatoria, demanda a revisão do texto do Estatuto em 2026 diante das novas evidências do Dossiê e exige pressão coletiva de todas as pessoas parlamentares aqui oficiadas.
+          O <strong>Deputado Bruno Ganem</strong> e a <strong>CPASF</strong> ficam configurados como destinatários principais (<strong>Para</strong>), enquanto as demais pessoas parlamentares aliadas e a Presidência entram em <strong>Cópia Oculta (CCO)</strong> para proteger sua privacidade e evitar bloqueios de envio. A mensagem exige a nova relatoria do <strong>PL 2.046/2024</strong> (e apensado PL 2.667/2024) na Câmara e cobra compromisso com a <strong>SUG 44/2026</strong> no Senado.
         </p>
       </div>
 
-      <!-- Campo 1: Destinatários CCO -->
+      <!-- Campo 1: Destinatário Principal (Para) -->
       <div class="email-field-group">
         <div class="field-header">
           <label class="field-label">
-            1. Destinatários em Cópia Oculta (CCO) (<span id="emailsCount">58</span> gabinetes + CPASF)
+            1. Destinatário Principal (Para: Presidência da CPASF) (<span id="toCount">2</span> endereços)
+          </label>
+          <button type="button" class="btn-copy-chip" onclick="copyToList(this)">
+            <i data-lucide="copy" style="width: 13px; height: 13px;"></i> Copiar Destinatários (Para)
+          </button>
+        </div>
+        <input type="text" id="toField" readonly class="email-input" style="font-family: monospace; font-size: 0.84rem;">
+      </div>
+
+      <!-- Campo 2: Destinatários CCO -->
+      <div class="email-field-group">
+        <div class="field-header">
+          <label class="field-label">
+            2. Parlamentares Aliados e Lideranças em Cópia Oculta (CCO) (<span id="emailsCount">57</span> gabinetes)
           </label>
           <button type="button" class="btn-copy-chip" onclick="copyBccList(this)">
             <i data-lucide="copy" style="width: 13px; height: 13px;"></i> Copiar E-mails (CCO)
           </button>
         </div>
-        <textarea id="bccField" readonly class="email-textarea" style="height: 72px; font-family: monospace; font-size: 0.82rem;"></textarea>
+        <textarea id="bccField" readonly class="email-textarea" style="height: 76px; font-family: monospace; font-size: 0.82rem;"></textarea>
       </div>
 
-      <!-- Campo 2: Assunto -->
+      <!-- Campo 3: Assunto -->
       <div class="email-field-group">
         <div class="field-header">
-          <label class="field-label">2. Assunto da Mensagem</label>
+          <label class="field-label">3. Assunto da Mensagem</label>
           <button type="button" class="btn-copy-chip" onclick="copySubjectText(this)">
             <i data-lucide="copy" style="width: 13px; height: 13px;"></i> Copiar Assunto
           </button>
         </div>
-        <input type="text" id="subjectField" readonly class="email-input" value="PRESSÃO POPULAR (+40 mil apoios) — Em especial ao Dep. Bruno Ganem (@brunoganemsp) e a todas as pessoas parlamentares oficiadas: Designação imediata de relatoria do PL 2.046/2024 e revisão urgente do Estatuto LGBTQIA+">
+        <input type="text" id="subjectField" readonly class="email-input" value="PRESSÃO POPULAR (+60 mil apoios / SUG 44/2026): Ao Dep. Bruno Ganem (Pres. CPASF) e parlamentares oficiados pela nova relatoria do PL 2.046/2024 e Estatuto LGBTQIA+">
       </div>
 
-      <!-- Campo 3: Corpo da Mensagem -->
+      <!-- Campo 4: Corpo da Mensagem -->
       <div class="email-field-group">
         <div class="field-header">
-          <label class="field-label">3. Corpo da Mensagem Oficial</label>
+          <label class="field-label">4. Corpo da Mensagem Oficial</label>
           <button type="button" class="btn-copy-chip" onclick="copyBodyText(this)">
             <i data-lucide="copy" style="width: 13px; height: 13px;"></i> Copiar Mensagem
           </button>
         </div>
-        <textarea id="bodyField" readonly class="email-textarea" style="height: 240px;"></textarea>
+        <textarea id="bodyField" readonly class="email-textarea" style="height: 260px;"></textarea>
       </div>
 
       <!-- Ações de Envio -->
       <div class="email-actions-bar">
         <a id="btnMailto" href="#" class="btn-trigger-mail">
           <i data-lucide="mail"></i>
-          <span>Abrir no meu aplicativo de e-mail (Gmail / Outlook / Apple Mail)</span>
+          <span>Abrir no App de E-mail (Apple Mail / Outlook / Celular)</span>
+        </a>
+
+        <a id="btnGmailWeb" href="#" target="_blank" rel="noopener noreferrer" class="btn-gmail-web">
+          <i data-lucide="send" style="width: 18px; height: 18px;"></i>
+          <span>Abrir direto no Gmail Web</span>
         </a>
 
         <button type="button" class="btn-copy-all" onclick="copyEverything(this)">
           <i data-lucide="copy"></i>
-          <span>Copiar Tudo de uma Vez</span>
+          <span>Copiar Tudo</span>
         </button>
       </div>
+      <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.85rem;">
+        Dica: alguns aplicativos de e-mail limitam links automáticos muito longos. Se o texto ou os destinatários não carregarem por inteiro, use os botões <strong>Copiar</strong> acima e cole diretamente na sua mensagem.
+      </p>
     </section>
 
   </main>
@@ -848,7 +984,7 @@
   <div id="toastNotification" class="toast-feedback"></div>
 
     <script>
-    var PARLS = [{"id": "bruno-ganem", "nome": "Bruno Ganem", "cargo": "Deputado Federal (Pres. CPASF)", "partido": "PODE", "uf": "SP", "email": "dep.brunoganem@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220635.jpg", "categoria": "deputado", "destaque": true, "tag": "🎯 Pres. CPASF • Alvo de Relatoria"}, {"id": "lula", "nome": "Luiz Inácio Lula da Silva", "cargo": "Presidente da República", "partido": "PT", "uf": "BR", "email": "gabinetepessoal@presidencia.gov.br", "foto": "lula.jpg", "categoria": "executivo", "destaque": true, "tag": "🏛️ Presidência da República"}, {"id": "erika-hilton", "nome": "Erika Hilton", "cargo": "Deputada Federal", "partido": "PSOL", "uf": "SP", "email": "dep.erikahilton@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220645.jpg", "categoria": "lgbtqia", "destaque": true, "tag": "🏳️‍🌈 Bancada LGBTQIA+"}, {"id": "duda-salabert", "nome": "Duda Salabert", "cargo": "Deputada Federal", "partido": "PDT", "uf": "MG", "email": "dep.dudasalabert@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220623.jpg", "categoria": "lgbtqia", "destaque": true, "tag": "🏳️‍🌈 Bancada LGBTQIA+"}, {"id": "daiana-santos", "nome": "Daiana Santos", "cargo": "Deputada Federal", "partido": "PCdoB", "uf": "RS", "email": "dep.daianasantos@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220555.jpg", "categoria": "lgbtqia", "destaque": true, "tag": "🏳️‍🌈 Bancada LGBTQIA+"}, {"id": "fabiano-contarato", "nome": "Fabiano Contarato", "cargo": "Senador da República", "partido": "PT", "uf": "ES", "email": "sen.fabianocontarato@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5953.jpg", "categoria": "lgbtqia", "destaque": true, "tag": "🏳️‍🌈 Bancada LGBTQIA+ • Senado"}, {"id": "soraya-thronicke", "nome": "Soraya Thronicke", "cargo": "Senadora da República", "partido": "PODE", "uf": "MS", "email": "sen.sorayathronicke@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5988.jpg", "categoria": "senador", "destaque": true, "tag": "Senado • Centro Moderado"}, {"id": "mara-gabrilli", "nome": "Mara Gabrilli", "cargo": "Senadora da República", "partido": "PSD", "uf": "SP", "email": "sen.maragabrilli@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5376.jpg", "categoria": "senador", "destaque": true, "tag": "Senado • Direitos & Inclusão"}, {"id": "paulo-paim", "nome": "Paulo Paim", "cargo": "Senador da República", "partido": "PT", "uf": "RS", "email": "sen.paulopaim@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador825.jpg", "categoria": "senador", "destaque": true, "tag": "Senado • Pres. CDH"}, {"id": "randolfe-rodrigues", "nome": "Randolfe Rodrigues", "cargo": "Senador da República", "partido": "PT", "uf": "AP", "email": "sen.randolferodrigues@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5012.jpg", "categoria": "senador", "destaque": true, "tag": "Senado • Líder do Governo"}, {"id": "leila-barros", "nome": "Leila Barros", "cargo": "Senadora da República", "partido": "PDT", "uf": "DF", "email": "sen.leilabarros@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5976.jpg", "categoria": "senador", "destaque": false, "tag": "Senado Federal"}, {"id": "alessandro-vieira", "nome": "Alessandro Vieira", "cargo": "Senador da República", "partido": "MDB", "uf": "SE", "email": "sen.alessandrovieira@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5982.jpg", "categoria": "senador", "destaque": false, "tag": "Senado • Centro Moderado"}, {"id": "eliziane-gama", "nome": "Eliziane Gama", "cargo": "Senadora da República", "partido": "PSD", "uf": "MA", "email": "sen.elizianegama@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5718.jpg", "categoria": "senador", "destaque": false, "tag": "Senado Federal"}, {"id": "humberto-costa", "nome": "Humberto Costa", "cargo": "Senador da República", "partido": "PT", "uf": "PE", "email": "sen.humbertocosta@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5008.jpg", "categoria": "senador", "destaque": false, "tag": "Senado Federal"}, {"id": "teresa-leitao", "nome": "Teresa Leitão", "cargo": "Senadora da República", "partido": "PT", "uf": "PE", "email": "sen.teresaleitao@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6338.jpg", "categoria": "senador", "destaque": false, "tag": "Senado Federal"}, {"id": "jaques-wagner", "nome": "Jaques Wagner", "cargo": "Senador da República", "partido": "PT", "uf": "BA", "email": "sen.jaqueswagner@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador581.jpg", "categoria": "senador", "destaque": false, "tag": "Senado Federal"}, {"id": "rogerio-carvalho", "nome": "Rogério Carvalho", "cargo": "Senador da República", "partido": "PT", "uf": "SE", "email": "sen.rogeriocarvalho@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5352.jpg", "categoria": "senador", "destaque": false, "tag": "Senado Federal"}, {"id": "otto-alencar", "nome": "Otto Alencar", "cargo": "Senador da República", "partido": "PSD", "uf": "BA", "email": "sen.ottoalencar@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5529.jpg", "categoria": "senador", "destaque": false, "tag": "Senado Federal"}, {"id": "renan-calheiros", "nome": "Renan Calheiros", "cargo": "Senador da República", "partido": "MDB", "uf": "AL", "email": "sen.renancalheiros@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador70.jpg", "categoria": "senador", "destaque": false, "tag": "Senado Federal"}, {"id": "jorge-kajuru", "nome": "Jorge Kajuru", "cargo": "Senador da República", "partido": "PSB", "uf": "GO", "email": "sen.jorgekajuru@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5959.jpg", "categoria": "senador", "destaque": false, "tag": "Senado Federal"}, {"id": "tabata-amaral", "nome": "Tabata Amaral", "cargo": "Deputada Federal", "partido": "PSB", "uf": "SP", "email": "dep.tabataamaral@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/204534.jpg", "categoria": "deputado", "destaque": true, "tag": "Câmara • Centro Moderado"}, {"id": "guilherme-boulos", "nome": "Guilherme Boulos", "cargo": "Deputado Federal", "partido": "PSOL", "uf": "SP", "email": "dep.guilhermeboulos@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220638.jpg", "categoria": "deputado", "destaque": true, "tag": "Câmara dos Deputados"}, {"id": "baleia-rossi", "nome": "Baleia Rossi", "cargo": "Deputado Federal", "partido": "MDB", "uf": "SP", "email": "dep.baleiarossi@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/178975.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara • Pres. Nac. MDB"}, {"id": "laura-carneiro", "nome": "Laura Carneiro", "cargo": "Deputada Federal", "partido": "PSD", "uf": "RJ", "email": "dep.lauracarneiro@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/74856.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara • Centro Moderado"}, {"id": "luisa-canziani", "nome": "Luisa Canziani", "cargo": "Deputada Federal", "partido": "PSD", "uf": "PR", "email": "dep.luisacanziani@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/204399.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara • Centro Moderado"}, {"id": "dandara", "nome": "Dandara Tonantzin", "cargo": "Deputada Federal", "partido": "PT", "uf": "MG", "email": "dep.dandara@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220629.jpg", "categoria": "deputado", "destaque": true, "tag": "Autora do PL 2046/2024"}, {"id": "pastor-henrique-vieira", "nome": "Pastor Henrique Vieira", "cargo": "Deputado Federal", "partido": "PSOL", "uf": "RJ", "email": "dep.pastorhenriquevieira@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220615.jpg", "categoria": "deputado", "destaque": true, "tag": "Câmara dos Deputados"}, {"id": "samia-bomfim", "nome": "Sâmia Bomfim", "cargo": "Deputada Federal", "partido": "PSOL", "uf": "SP", "email": "dep.samiabomfim@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/204535.jpg", "categoria": "deputado", "destaque": true, "tag": "Câmara dos Deputados"}, {"id": "taliria-petrone", "nome": "Talíria Petrone", "cargo": "Deputada Federal", "partido": "PSOL", "uf": "RJ", "email": "dep.taliriapetrone@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/204464.jpg", "categoria": "deputado", "destaque": true, "tag": "Câmara dos Deputados"}, {"id": "celia-xakriaba", "nome": "Célia Xakriabá", "cargo": "Deputada Federal", "partido": "PSOL", "uf": "MG", "email": "dep.celiaxakriaba@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/206018.jpg", "categoria": "deputado", "destaque": true, "tag": "Bancada Indígena • PSOL"}, {"id": "lidice-da-mata", "nome": "Lídice da Mata", "cargo": "Deputada Federal", "partido": "PSB", "uf": "BA", "email": "dep.lidicedamata@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/74383.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "duarte-jr", "nome": "Duarte Jr.", "cargo": "Deputado Federal", "partido": "PSB", "uf": "MA", "email": "dep.duartejr@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220658.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "pedro-campos", "nome": "Pedro Campos", "cargo": "Deputado Federal", "partido": "PSB", "uf": "PE", "email": "dep.pedrocampos@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220689.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "maria-arraes", "nome": "Maria Arraes", "cargo": "Deputada Federal", "partido": "SOLIDARIEDADE", "uf": "PE", "email": "dep.mariaarraes@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220685.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "aliel-machado", "nome": "Aliel Machado", "cargo": "Deputado Federal", "partido": "PV", "uf": "PR", "email": "dep.alielmachado@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/178927.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "bacelar", "nome": "Bacelar", "cargo": "Deputado Federal", "partido": "PV", "uf": "BA", "email": "dep.bacelar@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/69871.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "rafael-brito", "nome": "Rafael Brito", "cargo": "Deputado Federal", "partido": "MDB", "uf": "AL", "email": "dep.rafaelbrito@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220714.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "pedro-paulo", "nome": "Pedro Paulo", "cargo": "Deputado Federal", "partido": "PSD", "uf": "RJ", "email": "dep.pedropaulo@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/122158.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "gervasio-maia", "nome": "Gervásio Maia", "cargo": "Deputado Federal", "partido": "PSB", "uf": "PB", "email": "dep.gervasiomaia@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/204412.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "camila-jara", "nome": "Camila Jara", "cargo": "Deputada Federal", "partido": "PT", "uf": "MS", "email": "dep.camilajara@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220548.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "maria-do-rosario", "nome": "Maria do Rosário", "cargo": "Deputada Federal", "partido": "PT", "uf": "RS", "email": "dep.mariadorosario@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/74398.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "natalia-bonavides", "nome": "Natália Bonavides", "cargo": "Deputada Federal", "partido": "PT", "uf": "RN", "email": "dep.nataliabonavides@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/204453.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "benedita-da-silva", "nome": "Benedita da Silva", "cargo": "Deputada Federal", "partido": "PT", "uf": "RJ", "email": "dep.beneditadasilva@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/73701.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "gleisi-hoffmann", "nome": "Gleisi Hoffmann", "cargo": "Deputada Federal", "partido": "PT", "uf": "PR", "email": "dep.gleisihoffmann@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/107283.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "lindbergh-farias", "nome": "Lindbergh Farias", "cargo": "Deputado Federal", "partido": "PT", "uf": "RJ", "email": "dep.lindberghfarias@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/74858.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "erika-kokay", "nome": "Erika Kokay", "cargo": "Deputada Federal", "partido": "PT", "uf": "DF", "email": "dep.erikakokay@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/160575.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "jandira-feghali", "nome": "Jandira Feghali", "cargo": "Deputada Federal", "partido": "PCdoB", "uf": "RJ", "email": "dep.jandirafeghali@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/74848.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "orlando-silva", "nome": "Orlando Silva", "cargo": "Deputado Federal", "partido": "PCdoB", "uf": "SP", "email": "dep.orlandosilva@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/178987.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "tulio-gadelha", "nome": "Túlio Gadêlha", "cargo": "Deputado Federal", "partido": "REDE", "uf": "PE", "email": "dep.tuliogadelha@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/157130.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "tarcisio-motta", "nome": "Tarcísio Motta", "cargo": "Deputado Federal", "partido": "PSOL", "uf": "RJ", "email": "dep.tarcisiomotta@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220598.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "chico-alencar", "nome": "Chico Alencar", "cargo": "Deputado Federal", "partido": "PSOL", "uf": "RJ", "email": "dep.chicoalencar@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/74171.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "fernanda-melchionna", "nome": "Fernanda Melchionna", "cargo": "Deputada Federal", "partido": "PSOL", "uf": "RS", "email": "dep.fernandamelchionna@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/204407.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "glauber-braga", "nome": "Glauber Braga", "cargo": "Deputado Federal", "partido": "PSOL", "uf": "RJ", "email": "dep.glauberbraga@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/152605.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "luiza-erundina", "nome": "Luiza Erundina", "cargo": "Deputada Federal", "partido": "PSOL", "uf": "SP", "email": "dep.luizaerundina@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/74784.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "reginaldo-lopes", "nome": "Reginaldo Lopes", "cargo": "Deputado Federal", "partido": "PT", "uf": "MG", "email": "dep.reginaldolopes@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/74159.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "renildo-calheiros", "nome": "Renildo Calheiros", "cargo": "Deputado Federal", "partido": "PCdoB", "uf": "PE", "email": "dep.renildocalheiros@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/73714.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "rui-falcao", "nome": "Rui Falcão", "cargo": "Deputado Federal", "partido": "PT", "uf": "SP", "email": "dep.ruifalcao@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/204532.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "patrus-ananias", "nome": "Patrus Ananias", "cargo": "Deputado Federal", "partido": "PT", "uf": "MG", "email": "dep.patrusananias@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/74160.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}];
+    var PARLS = [{"id": "bruno-ganem", "nome": "Bruno Ganem", "cargo": "Deputado Federal (Pres. CPASF)", "partido": "PODE", "uf": "SP", "email": "dep.brunoganem@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220635.jpg", "categoria": "deputado", "destaque": true, "tag": "🎯 Pres. CPASF • Alvo de Relatoria"}, {"id": "lula", "nome": "Luiz Inácio Lula da Silva", "cargo": "Presidente da República", "partido": "PT", "uf": "BR", "email": "gabinetepessoal@presidencia.gov.br", "foto": "lula.jpg", "categoria": "executivo", "destaque": true, "tag": "🏛️ Presidência da República"}, {"id": "erika-hilton", "nome": "Erika Hilton", "cargo": "Deputada Federal", "partido": "PSOL", "uf": "SP", "email": "dep.erikahilton@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220645.jpg", "categoria": "lgbtqia", "destaque": true, "tag": "🏳️‍🌈 Bancada LGBTQIA+ • Autora PL 2667/2024"}, {"id": "duda-salabert", "nome": "Duda Salabert", "cargo": "Deputada Federal", "partido": "PDT", "uf": "MG", "email": "dep.dudasalabert@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220623.jpg", "categoria": "lgbtqia", "destaque": true, "tag": "🏳️‍🌈 Bancada LGBTQIA+"}, {"id": "daiana-santos", "nome": "Daiana Santos", "cargo": "Deputada Federal", "partido": "PCdoB", "uf": "RS", "email": "dep.daianasantos@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220555.jpg", "categoria": "lgbtqia", "destaque": true, "tag": "🏳️‍🌈 Bancada LGBTQIA+ • Autora PL 2046/2024"}, {"id": "fabiano-contarato", "nome": "Fabiano Contarato", "cargo": "Senador da República", "partido": "PT", "uf": "ES", "email": "sen.fabianocontarato@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5953.jpg", "categoria": "lgbtqia", "destaque": true, "tag": "🏳️‍🌈 Bancada LGBTQIA+ • Senado"}, {"id": "soraya-thronicke", "nome": "Soraya Thronicke", "cargo": "Senadora da República", "partido": "PODE", "uf": "MS", "email": "sen.sorayathronicke@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5988.jpg", "categoria": "senador", "destaque": true, "tag": "Senado • Centro Moderado"}, {"id": "mara-gabrilli", "nome": "Mara Gabrilli", "cargo": "Senadora da República", "partido": "PSD", "uf": "SP", "email": "sen.maragabrilli@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5376.jpg", "categoria": "senador", "destaque": true, "tag": "Senado • Direitos & Inclusão"}, {"id": "paulo-paim", "nome": "Paulo Paim", "cargo": "Senador da República", "partido": "PT", "uf": "RS", "email": "sen.paulopaim@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador825.jpg", "categoria": "senador", "destaque": true, "tag": "Senado • CDH / Direitos Humanos"}, {"id": "randolfe-rodrigues", "nome": "Randolfe Rodrigues", "cargo": "Senador da República", "partido": "PT", "uf": "AP", "email": "sen.randolferodrigues@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5012.jpg", "categoria": "senador", "destaque": true, "tag": "Senado • Líder do Governo"}, {"id": "leila-barros", "nome": "Leila Barros", "cargo": "Senadora da República", "partido": "PDT", "uf": "DF", "email": "sen.leilabarros@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5976.jpg", "categoria": "senador", "destaque": false, "tag": "Senado Federal"}, {"id": "alessandro-vieira", "nome": "Alessandro Vieira", "cargo": "Senador da República", "partido": "MDB", "uf": "SE", "email": "sen.alessandrovieira@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5982.jpg", "categoria": "senador", "destaque": false, "tag": "Senado • Centro Moderado"}, {"id": "eliziane-gama", "nome": "Eliziane Gama", "cargo": "Senadora da República", "partido": "PSD", "uf": "MA", "email": "sen.elizianegama@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5718.jpg", "categoria": "senador", "destaque": false, "tag": "Senado Federal"}, {"id": "humberto-costa", "nome": "Humberto Costa", "cargo": "Senador da República", "partido": "PT", "uf": "PE", "email": "sen.humbertocosta@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5008.jpg", "categoria": "senador", "destaque": false, "tag": "Senado Federal"}, {"id": "teresa-leitao", "nome": "Teresa Leitão", "cargo": "Senadora da República", "partido": "PT", "uf": "PE", "email": "sen.teresaleitao@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6338.jpg", "categoria": "senador", "destaque": false, "tag": "Senado Federal"}, {"id": "jaques-wagner", "nome": "Jaques Wagner", "cargo": "Senador da República", "partido": "PT", "uf": "BA", "email": "sen.jaqueswagner@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador581.jpg", "categoria": "senador", "destaque": false, "tag": "Senado Federal"}, {"id": "rogerio-carvalho", "nome": "Rogério Carvalho", "cargo": "Senador da República", "partido": "PT", "uf": "SE", "email": "sen.rogeriocarvalho@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5352.jpg", "categoria": "senador", "destaque": false, "tag": "Senado Federal"}, {"id": "otto-alencar", "nome": "Otto Alencar", "cargo": "Senador da República", "partido": "PSD", "uf": "BA", "email": "sen.ottoalencar@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5529.jpg", "categoria": "senador", "destaque": false, "tag": "Senado Federal"}, {"id": "renan-calheiros", "nome": "Renan Calheiros", "cargo": "Senador da República", "partido": "MDB", "uf": "AL", "email": "sen.renancalheiros@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador70.jpg", "categoria": "senador", "destaque": false, "tag": "Senado Federal"}, {"id": "jorge-kajuru", "nome": "Jorge Kajuru", "cargo": "Senador da República", "partido": "PSB", "uf": "GO", "email": "sen.jorgekajuru@senado.leg.br", "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5959.jpg", "categoria": "senador", "destaque": false, "tag": "Senado Federal"}, {"id": "tabata-amaral", "nome": "Tabata Amaral", "cargo": "Deputada Federal", "partido": "PSB", "uf": "SP", "email": "dep.tabataamaral@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/204534.jpg", "categoria": "deputado", "destaque": true, "tag": "Câmara • Centro Moderado"}, {"id": "guilherme-boulos", "nome": "Guilherme Boulos", "cargo": "Deputado Federal", "partido": "PSOL", "uf": "SP", "email": "dep.guilhermeboulos@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220638.jpg", "categoria": "deputado", "destaque": true, "tag": "Câmara dos Deputados"}, {"id": "baleia-rossi", "nome": "Baleia Rossi", "cargo": "Deputado Federal", "partido": "MDB", "uf": "SP", "email": "dep.baleiarossi@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/178975.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara • Pres. Nac. MDB"}, {"id": "laura-carneiro", "nome": "Laura Carneiro", "cargo": "Deputada Federal", "partido": "PSD", "uf": "RJ", "email": "dep.lauracarneiro@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/74856.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara • Centro Moderado"}, {"id": "luisa-canziani", "nome": "Luisa Canziani", "cargo": "Deputada Federal", "partido": "PSD", "uf": "PR", "email": "dep.luisacanziani@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/204399.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara • Centro Moderado"}, {"id": "dandara", "nome": "Dandara Tonantzin", "cargo": "Deputada Federal", "partido": "PT", "uf": "MG", "email": "dep.dandara@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220629.jpg", "categoria": "deputado", "destaque": true, "tag": "Câmara dos Deputados"}, {"id": "pastor-henrique-vieira", "nome": "Pastor Henrique Vieira", "cargo": "Deputado Federal", "partido": "PSOL", "uf": "RJ", "email": "dep.pastorhenriquevieira@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220615.jpg", "categoria": "deputado", "destaque": true, "tag": "Câmara dos Deputados"}, {"id": "samia-bomfim", "nome": "Sâmia Bomfim", "cargo": "Deputada Federal", "partido": "PSOL", "uf": "SP", "email": "dep.samiabomfim@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/204535.jpg", "categoria": "deputado", "destaque": true, "tag": "Câmara dos Deputados"}, {"id": "taliria-petrone", "nome": "Talíria Petrone", "cargo": "Deputada Federal", "partido": "PSOL", "uf": "RJ", "email": "dep.taliriapetrone@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/204464.jpg", "categoria": "deputado", "destaque": true, "tag": "Câmara dos Deputados"}, {"id": "celia-xakriaba", "nome": "Célia Xakriabá", "cargo": "Deputada Federal", "partido": "PSOL", "uf": "MG", "email": "dep.celiaxakriaba@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/206018.jpg", "categoria": "deputado", "destaque": true, "tag": "Bancada Indígena • PSOL"}, {"id": "lidice-da-mata", "nome": "Lídice da Mata", "cargo": "Deputada Federal", "partido": "PSB", "uf": "BA", "email": "dep.lidicedamata@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/74383.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "duarte-jr", "nome": "Duarte Jr.", "cargo": "Deputado Federal", "partido": "PSB", "uf": "MA", "email": "dep.duartejr@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220658.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "pedro-campos", "nome": "Pedro Campos", "cargo": "Deputado Federal", "partido": "PSB", "uf": "PE", "email": "dep.pedrocampos@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220689.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "maria-arraes", "nome": "Maria Arraes", "cargo": "Deputada Federal", "partido": "SOLIDARIEDADE", "uf": "PE", "email": "dep.mariaarraes@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220685.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "aliel-machado", "nome": "Aliel Machado", "cargo": "Deputado Federal", "partido": "PV", "uf": "PR", "email": "dep.alielmachado@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/178927.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "bacelar", "nome": "Bacelar", "cargo": "Deputado Federal", "partido": "PV", "uf": "BA", "email": "dep.bacelar@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/69871.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "rafael-brito", "nome": "Rafael Brito", "cargo": "Deputado Federal", "partido": "MDB", "uf": "AL", "email": "dep.rafaelbrito@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220714.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "pedro-paulo", "nome": "Pedro Paulo", "cargo": "Deputado Federal", "partido": "PSD", "uf": "RJ", "email": "dep.pedropaulo@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/122158.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "gervasio-maia", "nome": "Gervásio Maia", "cargo": "Deputado Federal", "partido": "PSB", "uf": "PB", "email": "dep.gervasiomaia@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/204412.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "camila-jara", "nome": "Camila Jara", "cargo": "Deputada Federal", "partido": "PT", "uf": "MS", "email": "dep.camilajara@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220548.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "maria-do-rosario", "nome": "Maria do Rosário", "cargo": "Deputada Federal", "partido": "PT", "uf": "RS", "email": "dep.mariadorosario@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/74398.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "natalia-bonavides", "nome": "Natália Bonavides", "cargo": "Deputada Federal", "partido": "PT", "uf": "RN", "email": "dep.nataliabonavides@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/204453.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "benedita-da-silva", "nome": "Benedita da Silva", "cargo": "Deputada Federal", "partido": "PT", "uf": "RJ", "email": "dep.beneditadasilva@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/73701.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "gleisi-hoffmann", "nome": "Gleisi Hoffmann", "cargo": "Deputada Federal", "partido": "PT", "uf": "PR", "email": "dep.gleisihoffmann@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/107283.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "lindbergh-farias", "nome": "Lindbergh Farias", "cargo": "Deputado Federal", "partido": "PT", "uf": "RJ", "email": "dep.lindberghfarias@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/74858.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "erika-kokay", "nome": "Erika Kokay", "cargo": "Deputada Federal", "partido": "PT", "uf": "DF", "email": "dep.erikakokay@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/160575.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "jandira-feghali", "nome": "Jandira Feghali", "cargo": "Deputada Federal", "partido": "PCdoB", "uf": "RJ", "email": "dep.jandirafeghali@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/74848.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "orlando-silva", "nome": "Orlando Silva", "cargo": "Deputado Federal", "partido": "PCdoB", "uf": "SP", "email": "dep.orlandosilva@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/178987.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "tulio-gadelha", "nome": "Túlio Gadêlha", "cargo": "Deputado Federal", "partido": "REDE", "uf": "PE", "email": "dep.tuliogadelha@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/157130.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "tarcisio-motta", "nome": "Tarcísio Motta", "cargo": "Deputado Federal", "partido": "PSOL", "uf": "RJ", "email": "dep.tarcisiomotta@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/220598.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "chico-alencar", "nome": "Chico Alencar", "cargo": "Deputado Federal", "partido": "PSOL", "uf": "RJ", "email": "dep.chicoalencar@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/74171.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "fernanda-melchionna", "nome": "Fernanda Melchionna", "cargo": "Deputada Federal", "partido": "PSOL", "uf": "RS", "email": "dep.fernandamelchionna@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/204407.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "glauber-braga", "nome": "Glauber Braga", "cargo": "Deputado Federal", "partido": "PSOL", "uf": "RJ", "email": "dep.glauberbraga@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/152605.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "luiza-erundina", "nome": "Luiza Erundina", "cargo": "Deputada Federal", "partido": "PSOL", "uf": "SP", "email": "dep.luizaerundina@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/74784.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "reginaldo-lopes", "nome": "Reginaldo Lopes", "cargo": "Deputado Federal", "partido": "PT", "uf": "MG", "email": "dep.reginaldolopes@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/74159.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "renildo-calheiros", "nome": "Renildo Calheiros", "cargo": "Deputado Federal", "partido": "PCdoB", "uf": "PE", "email": "dep.renildocalheiros@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/73714.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "rui-falcao", "nome": "Rui Falcão", "cargo": "Deputado Federal", "partido": "PT", "uf": "SP", "email": "dep.ruifalcao@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/204532.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}, {"id": "patrus-ananias", "nome": "Patrus Ananias", "cargo": "Deputado Federal", "partido": "PT", "uf": "MG", "email": "dep.patrusananias@camara.leg.br", "foto": "https://www.camara.leg.br/internet/deputado/bandep/74160.jpg", "categoria": "deputado", "destaque": false, "tag": "Câmara dos Deputados"}];
     var selectedIds = new Set(PARLS.map(function(p) { return p.id; }));
     var activeCategory = 'all';
     var searchQuery = '';
@@ -857,57 +993,42 @@
       ? window.location.origin + '/dossie/'
       : 'https://estatutolgbtqia.com.br/dossie/';
 
-    var SENADO_URL = 'https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=252656';
+    var SENADO_URL = 'https://www12.senado.leg.br/ecidadania/visualizacaomateria?id=176652';
 
     function buildEmailBody() {
-      return `À ATENÇÃO ESPECIAL DO DEPUTADO BRUNO GANEM (@brunoganemsp) — PRESIDENTE DA CPASF,
+      return `À ATENÇÃO ESPECIAL DO DEPUTADO BRUNO GANEM (@brunoganemsp), PRESIDENTE DA CPASF,
 AO EXCELENTÍSSIMO SENHOR PRESIDENTE DA REPÚBLICA LUIZ INÁCIO LULA DA SILVA,
 A TODAS AS PESSOAS PARLAMENTARES E EQUIPES DE GABINETE OFICIADAS,
 
-Dirijo esta comunicação formal como parte da mobilização popular nacional que já reuniu mais de 40.000 apoios expressos em todo o país em defesa da criação e aprovação do ESTATUTO NACIONAL DOS DIREITOS LGBTQIAPN+.
+Dirijo esta comunicação formal como parte da mobilização popular nacional que ultrapassou 60.000 apoios no Portal e-Cidadania (triplicando a meta regimental do Senado) e acabou de avançar oficialmente como SUG 44/2026 na Comissão de Direitos Humanos (CDH) do Senado Federal (Ofício nº 63/2026/SCOM).
 
-Não se trata de solicitar a assinatura de uma petição, mas de EXIGIR AÇÃO POLÍTICA IMEDIATA, ARTICULAÇÃO COLETIVA E COMPROMISSO LEGISLATIVO INTRANSIGENTE COM AS NOSSAS VIDAS. Exigimos pressão pública, firme e coordenada de todas as pessoas parlamentares, mandatos e lideranças aqui oficiados sobre a presidência da CPASF e sobre as mesas diretoras do Congresso Nacional para destravar e atualizar essa pauta histórica.
+Atuamos em duas frentes complementares no Congresso Nacional e cobramos ação política imediata na Câmara dos Deputados e no Senado Federal.
 
-1. COBRANÇA DIRETA AO DEPUTADO BRUNO GANEM (@brunoganemsp) — DESIGNAÇÃO IMEDIATA DE NOVA RELATORIA DO PL 2.046/2024
-Informamos com clareza ao Deputado Bruno Ganem, presidente da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (CPASF), e a todo o parlamento brasileiro:
-O Projeto de Lei nº 2.046/2024 (de autoria das pessoas parlamentares Erika Hilton e Dandara Tonantzin, com o apensado PL 2.667/2024) não pode continuar paralisado. Em 2024, a matéria foi entregue a uma relatoria abertamente hostil de Julia Zanatta. A referida parlamentar deixou a comissão em 2025 e, desde então, estamos esperando a designação de uma nova relatoria e até agora absolutamente nada aconteceu.
+1. COBRANÇA DIRETA AO DEPUTADO BRUNO GANEM (PRES. DA CPASF): NOVA RELATORIA DO PL 2.046/2024 E PL 2.667/2024
+O Estatuto da Diversidade Sexual e de Gênero, construído historicamente por juristas e entidades como OAB, IBDFAM, Aliança Nacional LGBTI+, GADvS, ABGLT, ANTRA, ABRAFH, Grupo Dignidade e Mães pela Diversidade, tramita na Câmara pelo PL 2.046/2024 (autoria da Dep. Daiana Santos) e pelo apensado PL 2.667/2024 (autoria da Dep. Erika Hilton).
 
-Temos total clareza regimental sobre o papel institucional da Presidência da comissão:
-• O Presidente da CPASF PODE designar nova relatoria: SIM.
-• O Presidente é obrigado a escolher alguém específico indicado pela sociedade civil: NÃO.
-• O Presidente pode garantir monocraticamente que o projeto seja aprovado: NÃO, pois a aprovação depende da tramitação, do parecer e da deliberação soberana do plenário da comissão.
+A matéria foi atribuída à relatoria da Dep. Julia Zanatta em agosto de 2024, que deixou a comissão em março de 2025 sem apresentar parecer. Desde então, o Estatuto segue paralisado na CPASF aguardando a designação de uma nova relatoria.
 
-Portanto, cobramos do Deputado Bruno Ganem a providência concreta e indelegável que está sob sua autoridade: QUE DESIGNE IMEDIATAMENTE UMA NOVA RELATORIA para o PL 2.046/2024 e seu apensado. E exigimos de cada pessoa parlamentar e liderança oficiada neste e-mail que cobre de forma incisiva e pública essa designação junto à presidência da CPASF!
+Sabemos exatamente o que cabe à Presidência da CPASF:
+• Designar nova relatoria imediatamente: SIM, é atribuição direta do Presidente Bruno Ganem.
+• Garantir a tramitação regular e o debate público do texto: SIM.
 
-2. EXIGÊNCIA DE REVISÃO E ATUALIZAÇÃO DO TEXTO DO ESTATUTO (2024 -> 2026)
-Exigimos formalmente que o texto do Estatuto seja revisto e atualizado no parecer da nova relatoria. A proposta original foi apresentada em 2024, mas já estamos em 2026. Ao longo desses últimos anos, vivenciamos uma escalada de negligências institucionais, novas ofensivas contra nossas vidas e uma produção substancial de novas evidências que PRECISAM ser incorporadas à lei:
-• O avanço de ataques institucionais sem precedentes (como a Resolução CFM nº 2.427/2025 que perseguiu crianças e adolescentes trans, e as investidas conservadoras contra o casamento igualitário no PL 5.167/2009) escancarou lacunas e urgências de salvaguarda que o texto de 2024 não supria em sua totalidade;
-• No campo técnico e científico internacional, o debate avançou profundamente, com pessoas especialistas e entidades internacionais atualizando pareceres sobre autodeterminação, acolhimento psicossocial e despatologização;
-• Superação do histórico APAGAMENTO ESTATÍSTICO no Censo do IBGE: o Brasil segue sem dados oficiais representativos no Censo Demográfico decenal porque a população LGBTQIA+ foi deliberadamente omitida dos questionários gerais do Estado. O novo texto deve instituir a obrigatoriedade da TIPIFICAÇÃO ESTATÍSTICA nos censos e pesquisas amostrais, com integração estruturada às tecnologias do SENAPRO, SERPRO e aos sistemas de segurança pública (SINESP), gerando indicadores demográficos confiáveis, unificação cadastral protegida e planejamento de políticas públicas sem violação da privacidade (LGPD);
-• Diretrizes de acolhimento e despatologização da população assexual no SUS, vedando a confusão diagnóstica ou medicalização coercitiva e assegurando a plena proteção de seus vínculos afetivos e familiares;
-• O salto técnico do novo cenário: uma legislação de direitos humanos apresentada em 2024 não pode tramitar em 2026 de forma anacrônica, ignorando os estudos epidemiológicos independentes da USP/Nature e o mapeamento de violências que o poder público insiste em subnotificar.
+Cobramos do Deputado Bruno Ganem a designação imediata da nova relatoria do PL 2.046/2024 e de seu apensado PL 2.667/2024, e pedimos às pessoas parlamentares aliadas oficiadas em cópia que cobrem publicamente esse destravamento.
 
-3. O DOSSIÊ TÉCNICO-LEGISLATIVO DE MAIS DE 70 PÁGINAS COMO BASE ESTRUTURANTE
-Além de tudo o que foi elencado acima, o Dossiê Técnico-Legislativo oficial de mais de 70 páginas debruça-se sobre um arcabouço muito mais amplo, minucioso e robusto de garantias que as versões preliminares não alcançavam:
-• Controle de convencionalidade e vinculação obrigatória às diretrizes da Corte Interamericana de Direitos Humanos (Opinião Consultiva OC-24/17);
-• Tipificação penal autônoma de crimes de ódio (LGBTQIAPN+cídio, transfeminicídio e lesbocídio), encerrando a precariedade de analogias judiciais provisórias;
-• Protocolo clínico unificado no SUS com orçamento próprio para o Processo Transexualizador e proibição de cirurgias mutiladoras em crianças intersexo sem consentimento;
-• Diretrizes de memória, preservação de acervos e patrimônio histórico das lutas LGBTQIA+;
-• Cláusula pétrea legal de vedação ao retrocesso (efeito cliquet), invalidando qualquer ato infralegal que tente corroer esses direitos.
+2. ATUALIZAÇÃO TÉCNICA DO ESTATUTO PARA 2026 COM BASE NO DOSSIÊ OFICIAL
+Pedimos que a nova relatoria incorpore o Dossiê Técnico-Legislativo de mais de 70 páginas (${DOSSIE_URL}) para enfrentar ataques recentes e lacunas urgentes:
+• Blindagem da saúde integral no SUS, incluindo Processo Transexualizador em lei (diante da Resolução CFM nº 2.427/2025) e garantia descentralizada de PrEP, PEP e prevenção combinada;
+• Direitos e reconhecimento expresso de pessoas trans, travestis, não binárias, intersexo (proibição de mutilação genital sem consentimento) e despatologização da comunidade assexual no SUS;
+• Proteção do casamento civil e das famílias contra retrocessos (como o PL 580/2007 e o PL 5.167/2009);
+• Fim do apagamento estatístico no Censo do IBGE (com integração ao SINESP, SENAPRO e SERPRO, respeitando a LGPD) e tipificação legal da LGBTQIAPN+fobia.
 
-Exigimos que a Presidência da CPASF, a nova relatoria e as lideranças partidárias adotem formalmente o Dossiê de mais de 70 páginas como referencial técnico obrigatório. O documento está disponível na íntegra para consulta pública de todas as pessoas e equipes de gabinete:
-Link de acesso direto ao documento:
-${DOSSIE_URL}
+3. VIGILÂNCIA NO SENADO FEDERAL (SUG 44/2026 NA CDH)
+Às senadoras e aos senadores oficiados, reforçamos o acompanhamento rigoroso da SUG 44/2026 (PEC dos Direitos Civis LGBTQIAPN+, já instruída com o Dossiê Técnico e aberta para consulta pública em ${SENADO_URL}). Mais de 60 mil cidadãs e cidadãos assinaram para ampliar e blindar direitos, jamais para emendas regressivas ou mais um arquivamento como ocorreu com o PLS 134/2018 (2022) e a SUG 13/2023 (2025).
 
-4. FIM DO FATIAMENTO: NÃO ACEITAREMOS DIREITOS "EM PICADINHO"
-A proteção legal à cidadania LGBTQIAPN+ deve ser integral em seus 9 eixos. Rejeitamos veementemente qualquer tentativa de desidratação ou fatiamento de conveniência que exclua pessoas trans, pessoas travestis, pessoas não-binárias, pessoas intersexo ou pessoas assexuais sob justificativa de facilitação política. Nossos direitos fundamentais não podem permanecer sob a corda bamba de interpretações judiciais precárias do STF sem a blindagem definitiva de uma Lei Federal Ordinária.
+Pela designação imediata da nova relatoria do PL 2.046/2024 na Câmara e pelo avanço sem retrocessos da SUG 44/2026 no Senado.
 
-A cidadania LGBTQIAPN+ não tolerará mais desculpas regimentais, omissão ou paralisia confortável. Mais de 40 mil pessoas mobilizadas exigem resposta pública imediata da Presidência da CPASF e o engajamento combativo de todas as pessoas parlamentares e lideranças governamentais oficiadas.
-
-Pela designação imediata de relatoria do PL 2.046/2024, pela revisão do texto do Estatuto em 2026 e pela aprovação das nossas garantias de vida e liberdade.
-
-Atenciosamente e em vigília constante,
-Sociedade Civil e Movimento Nacional pelo Estatuto dos Direitos LGBTQIAPN+
+Atenciosamente,
+Sociedade Civil e Mobilização pelo Estatuto e Direitos Civis LGBTQIAPN+
 https://estatutolgbtqia.com.br`;
     }
 
@@ -1007,27 +1128,44 @@ https://estatutolgbtqia.com.br`;
       }
 
       var selectedList = PARLS.filter(function(p) { return selectedIds.has(p.id); });
-      var emailsList = [];
+      var toList = [];
+      var bccList = [];
+
       selectedList.forEach(function(p) {
-        emailsList.push(p.email);
         if (p.id === 'bruno-ganem') {
-          emailsList.push('cpasf@camara.leg.br');
+          toList.push(p.email);
+          toList.push('cpasf@camara.leg.br');
+        } else {
+          bccList.push(p.email);
         }
       });
-      var emails = emailsList.join(", ");
 
-      document.getElementById('bccField').value = emails;
-      document.getElementById('emailsCount').textContent = emailsList.length;
+      var toStr = toList.join(", ");
+      var bccStr = bccList.join(", ");
+
+      var toEl = document.getElementById('toField');
+      if (toEl) toEl.value = toStr || '(Selecione o Dep. Bruno Ganem ou use os e-mails em CCO abaixo)';
+      var toCountEl = document.getElementById('toCount');
+      if (toCountEl) toCountEl.textContent = toList.length;
+
+      document.getElementById('bccField').value = bccStr;
+      document.getElementById('emailsCount').textContent = bccList.length;
 
       var body = buildEmailBody();
       document.getElementById('bodyField').value = body;
 
-      // Montar mailto link
+      // Montar mailto e Gmail Web links
       var sub = encodeURIComponent(document.getElementById('subjectField').value);
-      var bcc = encodeURIComponent(emails);
+      var encodedTo = encodeURIComponent(toList.join(","));
+      var encodedBcc = encodeURIComponent(bccList.join(","));
       var encodedBody = encodeURIComponent(body);
-      var mailto = "mailto:?bcc=" + bcc + "&subject=" + sub + "&body=" + encodedBody;
+
+      var mailto = "mailto:" + toList.join(",") + "?bcc=" + encodedBcc + "&subject=" + sub + "&body=" + encodedBody;
       document.getElementById('btnMailto').setAttribute('href', mailto);
+
+      var gmailUrl = "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodedTo + "&bcc=" + encodedBcc + "&su=" + sub + "&body=" + encodedBody;
+      var gmailBtn = document.getElementById('btnGmailWeb');
+      if (gmailBtn) gmailBtn.setAttribute('href', gmailUrl);
     }
 
     function showToast(msg) {
@@ -1041,10 +1179,21 @@ https://estatutolgbtqia.com.br`;
       }
     }
 
+    function copyToList(btn) {
+      var text = document.getElementById('toField').value;
+      if (!text || text.indexOf('@') === -1) {
+        showToast("Selecione o Dep. Bruno Ganem para copiar o campo Para.");
+        return;
+      }
+      navigator.clipboard.writeText(text).then(function() {
+        showToast("Destinatários principais (Para) copiados!");
+      });
+    }
+
     function copyBccList(btn) {
       var text = document.getElementById('bccField').value;
       if (!text) {
-        showToast("Selecione pelo menos uma pessoa.");
+        showToast("Selecione pelo menos uma pessoa aliada para CCO.");
         return;
       }
       navigator.clipboard.writeText(text).then(function() {
@@ -1067,10 +1216,11 @@ https://estatutolgbtqia.com.br`;
     }
 
     function copyEverything(btn) {
+      var to = document.getElementById('toField').value;
       var bcc = document.getElementById('bccField').value;
       var sub = document.getElementById('subjectField').value;
       var body = document.getElementById('bodyField').value;
-      var pack = "DESTINATÁRIOS EM CÓPIA OCULTA (CCO):\n" + bcc + "\n\nASSUNTO:\n" + sub + "\n\nMENSAGEM:\n" + body;
+      var pack = "PARA (DESTINATÁRIO PRINCIPAL):\n" + to + "\n\nCÓPIA OCULTA (CCO):\n" + bcc + "\n\nASSUNTO:\n" + sub + "\n\nMENSAGEM:\n" + body;
 
       navigator.clipboard.writeText(pack).then(function() {
         showToast("Pacote completo copiado com sucesso!");

@@ -59,11 +59,9 @@ contact_email: "rennanmetsi@data2comms.com.br"
   <li><a href="https://www.camara.leg.br/propostas-legislativas/2436393" target="_blank" rel="noopener noreferrer">Tramitação do PL 2.046/2024 e apensado PL 2.667/2024 na Câmara dos Deputados</a></li>
 </ul>
 
-<h2><strong>Fontes disponíveis para entrevista</strong></h2>
+<h2><strong>Fonte disponível para entrevista</strong></h2>
 
 <p><strong>Thales Azevedo:</strong> autor da Ideia Legislativa nº 252656 (SUG 44/2026), auxiliar administrativo e DJ, natural de Goiânia. Assessoramos diretamente Thales Azevedo para agendamento de entrevistas com redações.</p>
-
-<p><strong>Mariana Serrano</strong> <em>(sugestão de fonte jurídica, a critério da redação)</em>: advogada especialista em Direito das Famílias e População LGBTQIA+, sócia da Claro &amp; Serrano Advocacia, doutoranda em Filosofia do Direito e mestra em Direito do Trabalho pela PUC-SP. Pode comentar os aspectos constitucionais, o rito de tramitação de PECs, o Código Civil e o alcance das decisões do STF e do CNJ.</p>
 
 <h2><strong>Contato para agendamento de entrevistas</strong></h2>
 

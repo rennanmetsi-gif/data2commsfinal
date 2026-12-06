@@ -113,7 +113,7 @@ Site: <a href="https://data2comms.com.br/">https://data2comms.com.br/</a></p>
 
 <h2><strong>Fontes disponíveis para entrevistas (ao vivo e gravadas)</strong></h2>
 
-<p><strong>Mariana Serrano:</strong> Doutoranda em Filosofia do Direito pela PUC-SP, Mestra em Direito do Trabalho pela PUC-SP, advogada e pesquisadora especializada em Direito das Famílias, das Mulheres e da População LGBTQIA+, sócia da Claro & Serrano Advocacia — <em>(Pautas: Código Civil, PL 5.167/2009, ADO 26, STF e constitucionalidade da proposta)</em></p>
+<p><strong>Thales Azevedo:</strong> autor da Ideia Legislativa nº 252656 (SUG 44/2026), auxiliar administrativo e DJ, natural de Goiânia (GO). Atendimento direto para redações pela assessoria Data2Comms.</p>
 
 <p><strong>Rennan Metsi:</strong> Graduado em Comunicação Social pela PUC-Campinas, pós-graduado em Produção e Curadoria de Conteúdo pela Belas Artes, editor do Estatuto Nacional dos Direitos da População LGBTQIA+, representante e ativista da Woodhull Freedom Foundation na América Latina — <em>(Pautas: pesquisa e evidências científicas em estudos LGBTQIA+; levantamento demográfico da Nature Scientific Reports [Unesp/USP/Datafolha]; enfrentamento ao apagamento estatístico)</em></p>
 

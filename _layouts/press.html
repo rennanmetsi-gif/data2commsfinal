@@ -10,6 +10,9 @@
   {%- else -%}
     {%- assign og_img_url = site.url | append: raw_img -%}
   {%- endif -%}
+  {%- assign press_cat = page.category | default: 'Comunicado à imprensa' -%}
+  {%- if press_cat == '' -%}{%- assign press_cat = 'Comunicado à imprensa' -%}{%- endif -%}
+  {%- assign press_email = page.contact_email | default: 'rennanmetsi@data2comms.com.br' -%}
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ press_seo_title }}</title>
@@ -39,7 +42,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/site.css?v=20261201a">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261206a">
 
   <script type="application/ld+json">
   {
@@ -77,7 +80,7 @@
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://data2comms.com.br/" },
-      { "@type": "ListItem", "position": 2, "name": "Imprensa", "item": "https://data2comms.com.br/imprensa.html" },
+      { "@type": "ListItem", "position": 2, "name": "Sala de imprensa", "item": "https://data2comms.com.br/imprensa.html" },
       { "@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": {{ canonical_url | jsonify }} }
     ]
   }
@@ -91,7 +94,15 @@
     <article>
       <header class="page-hero-light">
         <div class="wrap-reading">
-          <a href="/imprensa.html" class="back-link">← Voltar para imprensa</a>
+          <a href="/imprensa.html" class="back-link">← Voltar para sala de imprensa</a>
+
+          <div class="press-meta-bar">
+            <span class="press-kicker">{{ press_cat }}</span>
+            <span class="press-dateline">
+              {%- if page.location %}{{ page.location }}, {% endif -%}
+              <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d/%m/%Y" }}</time>
+            </span>
+          </div>
 
           <h1 class="t-h1">{{ page.title }}</h1>
 
@@ -99,24 +110,18 @@
           <p class="t-lead mt-3">{{ page.description }}</p>
           {% endif %}
 
-          <p class="t-body mt-2" style="font-size: 0.85rem;">
-            Publicado em <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d/%m/%Y" }}</time>
-          </p>
-
-          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem;">
+          <div class="press-actions">
             {% if page.download_docx %}
-            <a href="{{ page.download_docx }}" download class="btn btn-dark">Baixar em Word (.docx)</a>
+            <a href="{{ page.download_docx }}" download class="btn btn-dark">Baixar release (.docx)</a>
             {% endif %}
-            {% if page.secondary_cta_url %}
-            <a href="{{ page.secondary_cta_url }}"{% if page.secondary_cta_external %} target="_blank" rel="noopener noreferrer"{% endif %} class="btn btn-outline">{{ page.secondary_cta_label | default: 'Material complementar' }}</a>
+            <a href="mailto:{{ press_email }}?subject=Imprensa:%20{{ page.title | uri_escape }}" class="btn btn-outline">Solicitar entrevista / pauta</a>
+            {% if page.attachment_url %}
+            <a href="{{ page.attachment_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">{{ page.attachment_label | default: 'Acessar anexo oficial' }}</a>
             {% endif %}
-            {% unless page.secondary_cta_url contains 'mailto:' %}
-            <a href="mailto:{{ page.contact_email | default: 'rennanmetsi@data2comms.com.br' }}?subject=Pauta%20de%20imprensa:%20{{ page.title | uri_escape }}" class="btn btn-outline">Falar com a redação</a>
-            {% endunless %}
           </div>
 
           {% if page.download_note %}
-          <p class="t-body mt-2" style="font-size: 0.84rem;">{{ page.download_note }}</p>
+          <p class="press-note">{{ page.download_note }}</p>
           {% endif %}
         </div>
       </header>
@@ -133,14 +138,26 @@
             {{ content }}
           </div>
 
-          <aside class="bg-paper" style="border: 1px solid var(--line); border-radius: var(--r-md); padding: 2rem; margin-top: 3.5rem;">
+          <aside id="atendimento-imprensa" class="press-contact-card">
             <h2 class="t-h3 mb-1">Atendimento à imprensa</h2>
-            <p class="t-body mb-3">
-              Atendemos jornalistas, colunistas e produtores com acesso aos dados completos, documentos de referência e indicação de porta-vozes.
+            <p class="t-body">
+              {{ page.press_note | default: 'Atendemos jornalistas, colunistas e produtores com acesso aos documentos de referência, dados completos e agendamento de entrevistas.' }}
             </p>
-            <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
-              <a href="mailto:{{ page.contact_email | default: 'rennanmetsi@data2comms.com.br' }}" class="btn btn-dark">{{ page.contact_email | default: 'rennanmetsi@data2comms.com.br' }}</a>
-              <a href="/imprensa.html" class="btn btn-outline">Todos os comunicados</a>
+
+            <div class="press-contact-meta">
+              <strong>Data2Comms — Assessoria de Imprensa e Relações Públicas</strong><br>
+              Atendimento: Rennan Metsi<br>
+              Telefone / WhatsApp: <a href="https://wa.me/5511976628211" target="_blank" rel="noopener noreferrer">(11) 97662-8211</a><br>
+              E-mail: <a href="mailto:{{ press_email }}">{{ press_email }}</a>
+            </div>
+
+            <div class="press-actions" style="margin-top: 0;">
+              <a href="mailto:{{ press_email }}?subject=Imprensa:%20{{ page.title | uri_escape }}" class="btn btn-dark">Solicitar entrevista / pauta</a>
+              <a href="https://wa.me/5511976628211" target="_blank" rel="noopener noreferrer" class="btn btn-outline">WhatsApp (11) 97662-8211</a>
+              {% if page.download_docx %}
+              <a href="{{ page.download_docx }}" download class="btn btn-outline">Baixar release (.docx)</a>
+              {% endif %}
+              <a href="/imprensa.html" class="btn btn-outline">Todos os releases</a>
             </div>
           </aside>
         </div>

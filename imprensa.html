@@ -3,14 +3,14 @@ permalink: /imprensa.html
 layout: default
 nav_active: imprensa
 seo_title: "Sala de imprensa | data2comms"
-description: "Comunicados oficiais, dossiês técnicos, apurações jornalísticas e atendimento direto a redações pela equipe da data2comms."
+description: "Comunicados oficiais, apurações documentais, releases em Word (.docx) e atendimento direto a redações pela equipe da data2comms."
 ---
 
 <section class="page-hero-light">
   <div class="wrap">
     <h1 class="t-h1 max-860" data-reveal>Sala de imprensa</h1>
     <p class="t-lead mt-3 max-700" data-reveal data-reveal-delay="1">
-      Dossiês técnicos, apurações documentais e comunicados oficiais com fontes verificáveis e arquivos em Word para redações.
+      Comunicados oficiais, apurações documentais com fontes primárias verificáveis e arquivos em Word (.docx) prontos para redações.
     </p>
   </div>
 </section>
@@ -20,22 +20,30 @@ description: "Comunicados oficiais, dossiês técnicos, apurações jornalístic
     <div style="display: flex; flex-direction: column; gap: 1.5rem;">
       {% assign releases = site.imprensa | sort: 'date' | reverse %}
       {% for item in releases %}
+      {% assign item_cat = item.category | default: 'Comunicado à imprensa' %}
+      {% if item_cat == '' %}{% assign item_cat = 'Comunicado à imprensa' %}{% endif %}
       <article class="card-light" style="padding: clamp(1.75rem, 3.5vw, 2.5rem);" data-reveal>
-        <time class="t-body" style="font-size: 0.85rem; font-weight: 500;" datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: "%d/%m/%Y" }}</time>
+        <div class="press-meta-bar" style="margin-top: 0; margin-bottom: 0.75rem;">
+          <span class="press-kicker">{{ item_cat }}</span>
+          <span class="press-dateline">
+            {%- if item.location %}{{ item.location }}, {% endif -%}
+            <time datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: "%d/%m/%Y" }}</time>
+          </span>
+        </div>
 
-        <h2 class="t-h2" style="font-size: clamp(1.45rem, 2.5vw, 2rem);">
+        <h2 class="t-h2" style="font-size: clamp(1.4rem, 2.4vw, 1.95rem);">
           <a href="{{ item.url }}">{{ item.title }}</a>
         </h2>
 
-        <p class="t-body max-860">{{ item.description }}</p>
+        <p class="t-body max-860" style="margin-top: 0.65rem;">{{ item.description }}</p>
 
-        <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.5rem;">
-          <a href="{{ item.url }}" class="btn btn-dark">Ler na íntegra</a>
+        <div class="press-hub-card-actions">
+          <a href="{{ item.url }}" class="btn btn-dark">Ler release</a>
           {% if item.download_docx %}
-          <a href="{{ item.download_docx }}" download class="btn btn-outline">Baixar em Word (.docx)</a>
+          <a href="{{ item.download_docx }}" download class="btn btn-outline">Baixar (.docx)</a>
           {% endif %}
-          {% if item.secondary_cta_url %}
-          <a href="{{ item.secondary_cta_url }}"{% if item.secondary_cta_external %} target="_blank" rel="noopener noreferrer"{% endif %} class="btn btn-outline">{{ item.secondary_cta_label | default: 'Material complementar' }}</a>
+          {% if item.attachment_url %}
+          <a href="{{ item.attachment_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">{{ item.attachment_label | default: 'Acessar anexo oficial' }}</a>
           {% endif %}
         </div>
       </article>
@@ -50,11 +58,12 @@ description: "Comunicados oficiais, dossiês técnicos, apurações jornalístic
       <div>
         <h2 class="t-h2">Precisa de fontes, dados ou entrevistas?</h2>
         <p class="t-body mt-2 max-700" style="color: var(--ink);">
-          Atendemos jornalistas com dados consolidados, porta-vozes temáticos e recortes de pesquisas em regime prioritário.
+          Atendemos jornalistas com documentos verificados, porta-vozes e recortes de apuração em regime prioritário.
         </p>
       </div>
       <div class="hero-actions">
-        <a href="mailto:rennanmetsi@data2comms.com.br" class="btn btn-dark">rennanmetsi@data2comms.com.br</a>
+        <a href="mailto:rennanmetsi@data2comms.com.br?subject=Imprensa:%20Solicita%C3%A7%C3%A3o%20de%20pauta" class="btn btn-dark">Solicitar entrevista / pauta</a>
+        <a href="https://wa.me/5511976628211" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="background: rgba(255,255,255,0.65);">WhatsApp (11) 97662-8211</a>
       </div>
     </div>
   </div>

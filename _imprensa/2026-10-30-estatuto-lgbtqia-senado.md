@@ -106,7 +106,7 @@ contact_email: "rennanmetsi@data2comms.com.br"
 
 <h2>Porta-vozes disponíveis</h2>
 
-<p><strong>Thales Azevedo:</strong> autor da Ideia Legislativa nº 252656 (SUG 44/2026), auxiliar administrativo e DJ, natural de Goiânia (GO). Atendimento direto para redações pela assessoria Data2Comms.</p>
+<p><strong>Thales Azevedo:</strong> autor da Ideia Legislativa nº 252656 (SUG 44/2026), auxiliar administrativo e DJ, natural de Goiânia (GO), com seis anos de atuação no coletivo esportivo e cultural Queermada Gyn.</p>
 
 <p><strong>Rennan Metsi:</strong> graduado em Comunicação Social pela PUC-Campinas, pós-graduado em Produção e Curadoria de Conteúdo pela Belas Artes, editor do Dossiê Técnico e responsável pela Data2Comms (pautas: dados demográficos da Nature Scientific Reports, evidências científicas e monitoramento legislativo).</p>
 

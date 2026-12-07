@@ -13,7 +13,7 @@ download_docx: "/assets/press/2026-12-06-release-sug-44-2026-senado.docx"
 attachment_url: "https://www12.senado.leg.br/ecidadania/visualizacaomateria?id=176652"
 attachment_label: "Consulta pública no Senado"
 download_note: "Arquivo em Word (.docx) pronto para redações, com dados oficiais verificados e links diretos para os documentos do Senado Federal."
-press_note: "Assessoramos diretamente Thales Azevedo, autor da Ideia Legislativa nº 252656 (SUG 44/2026), para agendamento de entrevistas com redações."
+press_note: "Assessoramos diretamente Thales Azevedo para agendamento de entrevistas, envio de documentos oficiais do Senado e atendimento a redações."
 contact_email: "rennanmetsi@data2comms.com.br"
 ---
 
@@ -62,4 +62,4 @@ contact_email: "rennanmetsi@data2comms.com.br"
 
 <h2>Porta-voz disponível</h2>
 
-<p><strong>Thales Azevedo:</strong> autor da Ideia Legislativa nº 252656 (SUG 44/2026), auxiliar administrativo e DJ, natural de Goiânia. Assessorado diretamente pela Data2Comms para agendamento de entrevistas com redações.</p>
+<p><strong>Thales Azevedo:</strong> autor da Ideia Legislativa nº 252656 (SUG 44/2026), 28 anos, auxiliar administrativo e DJ, natural de Goiânia (GO), com seis anos de atuação no coletivo esportivo e cultural Queermada Gyn.</p>

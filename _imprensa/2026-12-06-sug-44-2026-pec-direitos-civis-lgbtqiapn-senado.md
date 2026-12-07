@@ -1,6 +1,6 @@
 ---
 title: "Proposta popular por PEC dos direitos civis LGBTQIAPN+ supera 60 mil apoios e chega ao Senado"
-date: "2026-12-06 13:00:00 -03:00"
+date: "2026-12-07 14:45:00 -03:00"
 category: "Comunicado à imprensa"
 location: "Brasília"
 image: "/assets/press/brasil-lgbt-orgulho.jpg"
@@ -9,7 +9,7 @@ social_title: "Proposta popular por PEC dos direitos civis LGBTQIAPN+ supera 60 
 social_description: "Protocolada como Sugestão Legislativa (SUG 44/2026) após bater a meta de 20 mil apoios no próprio dia da publicação, a matéria já está aberta à consulta pública e aguarda definição de relatoria na Comissão de Direitos Humanos do Senado, presidida pela senadora Damares Alves."
 description: "Protocolada como Sugestão Legislativa (SUG 44/2026) após bater a meta de 20 mil apoios no próprio dia da publicação, a matéria já está aberta à consulta pública e aguarda definição de relatoria na Comissão de Direitos Humanos do Senado, presidida pela senadora Damares Alves."
 excerpt: "Protocolada como Sugestão Legislativa (SUG 44/2026) após bater a meta de 20 mil apoios no próprio dia da publicação, a matéria já está aberta à consulta pública e aguarda definição de relatoria na Comissão de Direitos Humanos do Senado, presidida pela senadora Damares Alves."
-download_docx: "/assets/press/2026-12-06-release-sug-44-2026-senado.docx"
+download_docx: "/assets/press/2026-12-07-release-sug-44-2026-senado.docx"
 attachment_url: "https://www12.senado.leg.br/ecidadania/visualizacaomateria?id=176652"
 attachment_label: "Consulta pública no Senado"
 download_note: "Arquivo em Word (.docx) pronto para redações, com dados oficiais verificados e links diretos para os documentos do Senado Federal."
@@ -19,7 +19,7 @@ contact_email: "rennanmetsi@data2comms.com.br"
 
 <p>Uma proposta de iniciativa popular que pede a inclusão expressa dos direitos civis da população LGBTQIAPN+ na Constituição Federal superou 60 mil apoios no Portal e-Cidadania e começou a tramitar formalmente no Senado. Protocolada em 1º de dezembro como Sugestão Legislativa nº 44/2026 (SUG 44/2026), a matéria já está aberta à consulta pública e aguarda definição de relatoria na Comissão de Direitos Humanos e Legislação Participativa (CDH), presidida pela senadora Damares Alves (Republicanos-DF).</p>
 
-<p>No Senado, uma ideia enviada por qualquer cidadão vira Sugestão Legislativa — e passa a tramitar oficialmente na Casa — assim que alcança pelo menos 20 mil apoios em até quatro meses. A proposta atual (Ideia Legislativa nº 252656) atingiu essa meta no próprio dia em que foi publicada, em 28 de outubro de 2026. Até 6 de dezembro, já somava 60.107 apoios confirmados, mais de três vezes o mínimo exigido. Na consulta pública aberta com o início da tramitação, o texto registrava, na mesma data, 1.388 votos favoráveis e 40 contrários.</p>
+<p>No Senado, uma ideia enviada por qualquer cidadão vira Sugestão Legislativa — e passa a tramitar oficialmente na Casa — assim que alcança pelo menos 20 mil apoios em até quatro meses. A proposta atual (Ideia Legislativa nº 252656) atingiu essa meta no próprio dia em que foi publicada, em 28 de outubro de 2026. Até 7 de dezembro, já somava 60.138 apoios confirmados (301% do mínimo exigido). Na consulta pública aberta com o início da tramitação, o texto registrava, na mesma data, 1.565 votos favoráveis e 40 contrários.</p>
 
 <h2>O que propõe o texto</h2>
 

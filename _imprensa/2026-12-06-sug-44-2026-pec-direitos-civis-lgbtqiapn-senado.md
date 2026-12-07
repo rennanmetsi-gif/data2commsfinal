@@ -13,7 +13,7 @@ download_docx: "/assets/press/2026-12-06-release-sug-44-2026-senado.docx"
 attachment_url: "https://www12.senado.leg.br/ecidadania/visualizacaomateria?id=176652"
 attachment_label: "Consulta pública no Senado"
 download_note: "Arquivo em Word (.docx) pronto para redações, com dados oficiais verificados e links diretos para os documentos do Senado Federal."
-press_note: "Assessoramos diretamente Thales Azevedo para agendamento de entrevistas, envio de documentos oficiais do Senado e atendimento a redações."
+press_note: "Acompanhamos em conjunto com Thales Azevedo as etapas de tramitação da SUG 44/2026 no Senado. Atendemos redações com os documentos oficiais do processo, contexto legislativo e apoio no agendamento de entrevistas."
 contact_email: "rennanmetsi@data2comms.com.br"
 ---
 

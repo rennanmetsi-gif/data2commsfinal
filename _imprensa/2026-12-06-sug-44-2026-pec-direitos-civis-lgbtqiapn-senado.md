@@ -6,9 +6,9 @@ location: "Brasília"
 image: "/assets/press/brasil-lgbt-orgulho.jpg"
 image_alt: "Bandeiras do orgulho LGBTQIAPN+ em mobilização por direitos civis em Brasília"
 social_title: "Proposta popular por PEC dos direitos civis LGBTQIAPN+ supera 60 mil apoios e chega ao Senado"
-social_description: "Protocolada como SUG 44/2026 após bater a meta no dia da publicação, matéria abre consulta pública e aguarda relator na CDH, presidida por Damares Alves."
-description: "Protocolada como SUG 44/2026 após bater a meta no dia da publicação, matéria abre consulta pública e aguarda relator na CDH, presidida por Damares Alves."
-excerpt: "Protocolada como SUG 44/2026 após bater a meta no dia da publicação, matéria abre consulta pública e aguarda relator na CDH, presidida por Damares Alves."
+social_description: "Protocolada como Sugestão Legislativa (SUG 44/2026) após bater a meta de 20 mil apoios no próprio dia da publicação, a matéria já está aberta à consulta pública e aguarda definição de relatoria na Comissão de Direitos Humanos do Senado, presidida pela senadora Damares Alves."
+description: "Protocolada como Sugestão Legislativa (SUG 44/2026) após bater a meta de 20 mil apoios no próprio dia da publicação, a matéria já está aberta à consulta pública e aguarda definição de relatoria na Comissão de Direitos Humanos do Senado, presidida pela senadora Damares Alves."
+excerpt: "Protocolada como Sugestão Legislativa (SUG 44/2026) após bater a meta de 20 mil apoios no próprio dia da publicação, a matéria já está aberta à consulta pública e aguarda definição de relatoria na Comissão de Direitos Humanos do Senado, presidida pela senadora Damares Alves."
 download_docx: "/assets/press/2026-12-06-release-sug-44-2026-senado.docx"
 attachment_url: "https://www12.senado.leg.br/ecidadania/visualizacaomateria?id=176652"
 attachment_label: "Consulta pública no Senado"
@@ -17,17 +17,15 @@ press_note: "Assessoramos diretamente Thales Azevedo para agendamento de entrevi
 contact_email: "rennanmetsi@data2comms.com.br"
 ---
 
-<p>Uma proposta de iniciativa popular que pede a inclusão expressa dos direitos civis da população LGBTQIAPN+ na Constituição Federal superou 60 mil apoios no Portal e-Cidadania e começou a tramitar no Senado. Protocolada em 1º de dezembro como Sugestão Legislativa nº 44/2026, a SUG 44/2026 foi encaminhada à Comissão de Direitos Humanos e Legislação Participativa (CDH), onde aguarda a escolha de um relator.</p>
+<p>Uma proposta de iniciativa popular que pede a inclusão expressa dos direitos civis da população LGBTQIAPN+ na Constituição Federal superou 60 mil apoios no Portal e-Cidadania e começou a tramitar formalmente no Senado. Protocolada em 1º de dezembro como Sugestão Legislativa nº 44/2026 (SUG 44/2026), a matéria já está aberta à consulta pública e aguarda definição de relatoria na Comissão de Direitos Humanos e Legislação Participativa (CDH), presidida pela senadora Damares Alves (Republicanos-DF).</p>
 
-<p>No Senado, a Sugestão Legislativa é o instrumento que transforma uma ideia enviada por cidadãos em proposição oficial assim que ela alcança ao menos 20 mil apoios em até quatro meses. A partir dessa etapa, os senadores da CDH analisam o mérito e decidem se a sugestão será convertida em projeto formal do Senado ou arquivada.</p>
-
-<p>Publicada em 28 de outubro de 2026, a Ideia Legislativa nº 252656 atingiu o mínimo de 20 mil manifestações no mesmo dia. Até 6 de dezembro, somava 60.107 apoios confirmados, mais de três vezes o piso exigido. Aberta com o início da tramitação, a consulta pública da SUG 44/2026 registrava, na mesma data, 1.388 votos favoráveis e 40 contrários.</p>
+<p>No Senado, uma ideia enviada por qualquer cidadão vira Sugestão Legislativa — e passa a tramitar oficialmente na Casa — assim que alcança pelo menos 20 mil apoios em até quatro meses. A proposta atual (Ideia Legislativa nº 252656) atingiu essa meta no próprio dia em que foi publicada, em 28 de outubro de 2026. Até 6 de dezembro, já somava 60.107 apoios confirmados, mais de três vezes o mínimo exigido. Na consulta pública aberta com o início da tramitação, o texto registrava, na mesma data, 1.388 votos favoráveis e 40 contrários.</p>
 
 <h2>O que propõe o texto</h2>
 
-<p>A proposta foi cadastrada por Thales Azevedo, 28 anos, auxiliar administrativo e DJ de Goiânia, que integrou por seis anos o coletivo esportivo e cultural Queermada Gyn. O texto sugere uma Proposta de Emenda à Constituição (PEC) para reconhecer expressamente a igualdade de direitos civis da população LGBTQIAPN+, incluindo casamento civil, união estável e efeitos práticos como herança, previdência, planos de saúde e registro de filiação.</p>
+<p>A proposta foi apresentada por Thales Azevedo, 28 anos, auxiliar administrativo e DJ de Goiânia (GO), que integrou por seis anos o coletivo esportivo e cultural Queermada Gyn. O texto pede a criação de uma Proposta de Emenda à Constituição (PEC) para reconhecer expressamente a igualdade de direitos civis da população LGBTQIAPN+ — incluindo casamento civil, união estável e efeitos práticos do dia a dia, como herança, previdência, planos de saúde e registro de filiação.</p>
 
-<p>No depoimento anexado ao processo e enviado aos senadores pela Secretaria de Comissões do Senado, elaborado com subsídio técnico de organizações da sociedade civil, Azevedo argumenta que as garantias atuais não constam literalmente da Constituição. Segundo o documento, direitos como a união estável entre pessoas do mesmo gênero, o casamento civil em cartórios, a retificação de nome e gênero sem exigência de cirurgia ou laudo médico e o enquadramento da discriminação por orientação sexual e identidade de gênero na Lei do Racismo dependem de decisões do Supremo Tribunal Federal e de normas do Conselho Nacional de Justiça.</p>
+<p>No depoimento anexado ao processo e encaminhado aos senadores pela Secretaria de Comissões do Senado, elaborado com subsídio técnico de organizações da sociedade civil, Azevedo aponta que essas garantias não estão escritas na Constituição. Hoje, direitos como a união estável entre pessoas do mesmo gênero, o casamento civil em cartórios, a retificação de nome e gênero sem exigência de cirurgia ou laudo médico e o enquadramento da discriminação por orientação sexual e identidade de gênero na Lei do Racismo dependem de decisões do Supremo Tribunal Federal (STF) e de normas administrativas do Conselho Nacional de Justiça (CNJ).</p>
 
 <blockquote>
   <p>“Compreendo que a cidadania plena exige que nossas garantias saiam da precariedade e sejam gravadas de forma permanente na Constituição Federal.”</p>
@@ -36,19 +34,17 @@ contact_email: "rennanmetsi@data2comms.com.br"
 
 <h2>Próximos passos no Senado</h2>
 
-<p>A chegada à CDH, presidida no biênio 2025–2026 pela senadora Damares Alves (Republicanos-DF), é apenas a etapa inicial da tramitação. Caberá à presidência da comissão designar um relator para apresentar parecer pelo acolhimento ou pelo arquivamento da SUG 44/2026.</p>
+<p>A entrada na Comissão de Direitos Humanos e Legislação Participativa (CDH), presidida no biênio 2025–2026 pela senadora Damares Alves (Republicanos-DF), marca a etapa inicial da tramitação. Caberá à presidência da comissão escolher um relator, que apresentará parecer recomendando que a SUG 44/2026 seja acolhida ou arquivada.</p>
 
-<p>Mesmo se o colegiado acolher a sugestão, ela ainda não passa a tramitar automaticamente como PEC. Pelo artigo 60 da Constituição, o protocolo formal de uma emenda constitucional exige assinaturas de pelo menos um terço dos senadores, o que equivale a 27 parlamentares. A aprovação depende de três quintos dos votos em dois turnos no Senado, com 49 votos favoráveis, e na Câmara dos Deputados, com 308 votos.</p>
+<p>Mesmo que a comissão acolha a sugestão, ela não vira PEC automaticamente. Pela Constituição (artigo 60), o protocolo formal de uma emenda constitucional no Senado exige a assinatura de pelo menos um terço dos senadores (27 parlamentares). Depois disso, para ser aprovada, uma PEC precisa passar por dois turnos de votação no Senado (com ao menos 49 votos favoráveis) e dois turnos na Câmara dos Deputados (com ao menos 308 votos).</p>
 
 <h2>Situação no Congresso</h2>
 
-<p>Nos últimos anos, propostas semelhantes no Senado não chegaram à votação final. O PLS 612/2011, da então senadora Marta Suplicy, sobre união estável e casamento civil, foi arquivado ao fim da legislatura de 2018. Em dezembro de 2022, o mesmo ocorreu com a SUG 5/2016 e o PLS 515/2017, sobre criminalização da LGBTfobia, e com o PLS 134/2018, que propunha o Estatuto da Diversidade Sexual e de Gênero. Em novembro de 2025, a própria CDH rejeitou e arquivou, sob relatoria de Damares Alves, a SUG 13/2023, sobre fornecimento pelo SUS de vestuário adaptado para a saúde de mulheres trans.</p>
+<p>Nos últimos anos, propostas semelhantes no Senado não chegaram à votação final. O PLS 612/2011, da então senadora Marta Suplicy, sobre união estável e casamento civil, foi arquivado ao fim da legislatura de 2018. Em dezembro de 2022, o mesmo ocorreu com a SUG 5/2016 e o PLS 515/2017, voltados à criminalização da LGBTfobia, e com o PLS 134/2018, que propunha o Estatuto da Diversidade Sexual e de Gênero. Mais recentemente, em novembro de 2025, a própria CDH rejeitou e arquivou, sob relatoria de Damares Alves, a SUG 13/2023, que tratava do fornecimento pelo SUS de vestuário adaptado para a saúde de mulheres trans.</p>
 
-<p>Na Câmara dos Deputados, o debate sobre uma lei federal abrangente também está parado. Tramitam em conjunto o Projeto de Lei 2.046/2024, da deputada Daiana Santos (PCdoB-RS), e o apensado Projeto de Lei 2.667/2024, da deputada Erika Hilton (PSOL-SP), que institui o Estatuto da Diversidade Sexual e de Gênero.</p>
+<p>Na Câmara dos Deputados, a discussão sobre uma lei federal abrangente também segue travada. Tramitam juntos o Projeto de Lei 2.046/2024, da deputada Daiana Santos (PCdoB-RS), e o apensado Projeto de Lei 2.667/2024, da deputada Erika Hilton (PSOL-SP), que propõem o Estatuto da Diversidade Sexual e de Gênero. Os dois projetos aguardam novo relator na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família desde março de 2025, quando a deputada Julia Zanatta (PL-SC) deixou o colegiado sem apresentar parecer — a indicação cabe ao atual presidente da comissão, deputado Bruno Ganem (Podemos-SP).</p>
 
-<p>Os projetos aguardam novo relator na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família desde março de 2025, quando a deputada Julia Zanatta (PL-SC) deixou o colegiado sem apresentar parecer. A designação cabe agora ao atual presidente da comissão, deputado Bruno Ganem (Podemos-SP).</p>
-
-<p>Paralelamente, segue em tramitação na Câmara o Projeto de Lei 580/2007, que pretende alterar o Código Civil para vedar o casamento civil entre pessoas do mesmo gênero. Sem avanço dessas matérias na Câmara, a SUG 44/2026 leva a discussão de volta ao Senado, ainda sem prazo definido para escolha de relator.</p>
+<p>Paralelamente, segue em tramitação na Câmara o Projeto de Lei 580/2007, que pretende alterar o Código Civil para proibir o casamento civil entre pessoas do mesmo gênero. Com essas pautas paralisadas ou em disputa na Câmara, a SUG 44/2026 recoloca o tema em debate no Senado, ainda sem prazo definido para a escolha do relator.</p>
 
 <h2>Fontes e referências</h2>
 

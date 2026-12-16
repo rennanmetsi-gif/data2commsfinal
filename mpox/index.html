@@ -4,10 +4,10 @@ layout: default
 nav_active: mpox
 reading_progress: true
 og_type: article
-date: 2026-11-26 16:25:00 -0300
-seo_title: "Dossiê Mpox (2022 a 2026): Transparência, Ciência e Planejamento no SUS | História LGBTI+ e data2comms"
-social_title: "Dossiê Mpox: subsídio coletivo ao MPF, MS/CNS e ONU"
-description: "Dossiê técnico-jurídico aprofundado da História LGBTI+ junto à data2comms, organizações da sociedade civil, pesquisadores e cidadãos sobre a resposta à mpox no Brasil (2022 a 2026), com assinatura aberta e canal de revisão colaborativa."
+date: 2026-12-16 20:42:00 -0300
+seo_title: "Dossiê Mpox (2022–2026) · Atualização 16/12: Auditoria, LAI, DOU e MPF | História LGBTI+ e data2comms"
+social_title: "Dossiê Mpox — Atualização 16/12/2026: 5 Frentes na LAI, DOU e MPF"
+description: "Auditoria documental independente do História LGBTI+ e data2comms atualizada em 16/12/2026 (20h42 BRT): análise do pronunciamento oficial do MS, 5 frentes protocoladas via LAI, Portaria 12.683/2026 (Sala de Situação), subsídios no IC do MPF (04/12) e referências oficiais."
 extra_head: |
   <style>
     .mpox-presenters {
@@ -392,6 +392,76 @@ extra_head: |
     }
     .mpox-ref-list li { margin-bottom: 0.6rem; }
     .mpox-ref-list strong { color: var(--ink); }
+    .mpox-update-banner {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem 0.85rem;
+      background: #17191C;
+      color: #F4F2EC;
+      padding: 0.55rem 1rem;
+      border-radius: var(--r-sm);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 1.15rem;
+      border-left: 5px solid var(--green);
+    }
+    .mpox-update-banner .u-tag {
+      background: var(--green);
+      color: #17191C;
+      padding: 0.16rem 0.5rem;
+      border-radius: 4px;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      font-size: 0.74rem;
+    }
+    .mpox-doc-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.15rem;
+      margin: 1.75rem 0;
+    }
+    @media (min-width: 820px) {
+      .mpox-doc-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    .mpox-doc-figure {
+      margin: 0;
+      background: var(--white);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--r-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-xs);
+    }
+    .mpox-doc-figure a { display: block; }
+    .mpox-doc-figure img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      border-bottom: 1px solid var(--line);
+    }
+    .mpox-doc-figure figcaption {
+      padding: 0.85rem 1rem;
+      font-size: 0.81rem;
+      line-height: 1.48;
+      color: var(--gray-600);
+    }
+    .mpox-doc-figure figcaption strong { color: var(--ink); display: block; margin-bottom: 0.2rem; }
+    .mpox-status-badge {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 0.2rem 0.55rem;
+      border-radius: 4px;
+      margin-bottom: 0.5rem;
+    }
+    .mpox-badge-lai { background: #17191C; color: var(--green); }
+    .mpox-badge-ativa { background: #E0F2FE; color: #075985; border: 1px solid #7DD3FC; }
+    .mpox-badge-mpf { background: #FEF3C7; color: #92400E; border: 1px solid #FCD34D; }
     .hidden-fields { display: none; }
     @media print {
       .site-header, .site-footer, .mpox-subnav, .reading-progress, #assinar, #sugerir-edicao, .no-print { display: none !important; }
@@ -404,46 +474,54 @@ extra_head: |
 
 <section class="page-hero-light">
   <div class="wrap">
+    <div class="mpox-update-banner" data-reveal>
+      <span class="u-tag">Atualização 16/12/2026 · 20h42 (BRT)</span>
+      <span>Versão 2.0 · Auditoria pós-pronunciamento oficial do MS + 5 frentes protocoladas via LAI (prazo 20–30 dias) + subsídios protocolados no MPF (04/12)</span>
+    </div>
+
     <p class="mpox-presenters" data-reveal>
-      <strong>História LGBTI+</strong> junto à <strong>data2comms</strong>, organizações da sociedade civil, pesquisadores e cidadãos apresentam este dossiê técnico-jurídico aberto para corroboração e revisão colaborativa.
+      <strong>o História LGBTI+</strong> junto à <strong>data2comms</strong>, organizações da sociedade civil, pesquisadores e cidadãos apresentam e mantêm atualizado este dossiê técnico-jurídico aberto para auditoria cidadã, corroboração e revisão colaborativa.
     </p>
 
     <h1 class="t-h1 max-860" data-reveal data-reveal-delay="1">
-      Mpox no Brasil (2022 a 2026): evidências, responsabilidades e pedidos formais por um <span class="hl-sweep">plano transparente</span> de 2027 em diante.
+      Mpox no Brasil (2022 a 2026): auditoria documental, <span class="hl-sweep">5 frentes na LAI</span>, DOU e subsídios ao MPF.
     </h1>
 
     <p class="t-lead mt-3 max-860" data-reveal data-reveal-delay="2">
-      Análise interdisciplinar construída a partir de cinco anos de séries epidemiológicas, portarias federais, resoluções da Anvisa, dados do Painel PrEP, estudos de efetividade vacinal, economia política do monopólio farmacêutico e normas de direitos humanos. O documento fundamenta o envio de subsídios ao <strong>Inquérito Civil em curso no Ministério Público Federal (MPF)</strong> e à <strong>PFDC</strong>, pedidos de acesso à informação via <strong>LAI ao Ministério da Saúde</strong>, requerimento de pauta ao <strong>CNS</strong> e à <strong>CNAIDS</strong>, ofício à <strong>DPU</strong> e comunicação formal às <strong>Relatorias Especiais da ONU (ACNUDH)</strong>.
+      Monitoramento independente contínuo construído a partir de séries epidemiológicas, portarias do Diário Oficial da União, notas técnicas do PNI, resoluções da Anvisa, dados do Painel PrEP, diretrizes da OMS/OPAS e normas do SUS e da LAI. Em <strong>04 de dezembro de 2026</strong>, protocolamos subsídios formais no <strong>Inquérito Civil nº 1.10.000.001360/2026-74 (MPF)</strong>; em <strong>16 de dezembro de 2026</strong>, após o pronunciamento em vídeo do ministro da Saúde <strong>Alexandre Padilha</strong>, formalizamos <strong>pedidos objetivos via Lei de Acesso à Informação (LAI) por órgão competente</strong> e cobranças em transparência ativa.
     </p>
 
     <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem;" class="no-print" data-reveal data-reveal-delay="3">
-      <a href="#assinar" class="btn btn-dark">Assinar e corroborar o dossiê</a>
-      <a href="#sugerir-edicao" class="btn btn-outline">Sugerir edição ou revisão técnica</a>
-      <button type="button" onclick="window.print()" class="btn btn-outline">Imprimir ou salvar em PDF</button>
+      <a href="#atualizacao-16dez" class="btn btn-dark">Ver auditoria e pedidos LAI (16/12)</a>
+      <a href="#referencias" class="btn btn-outline">Ir direto às referências oficiais</a>
+      <a href="#assinar" class="btn btn-outline">Assinar e corroborar</a>
+      <a href="#sugerir-edicao" class="btn btn-outline">Sugerir correção técnica</a>
+      <button type="button" onclick="window.print()" class="btn btn-outline">Salvar em PDF</button>
     </div>
 
     <div class="mpox-meta-bar" data-reveal data-reveal-delay="3">
-      <span><strong>Versão:</strong> 1.0 (em consulta e revisão aberta antes do protocolo final)</span>
-      <span><strong>Atualização:</strong> 26 de novembro de 2026</span>
-      <span><strong>Escopo:</strong> Subsídio MPF, LAI/MS, CNS/CNAIDS, DPU e Procedimentos Especiais da ONU</span>
+      <span><strong>Versão:</strong> 2.0 (pós-protocolo MPF 04/12 e protocolos LAI 16/12)</span>
+      <span><strong>Última atualização:</strong> 16 de dezembro de 2026, às 20h42 (horário de Brasília)</span>
+      <span><strong>Prazo legal LAI (art. 11):</strong> 20 dias, prorrogáveis por mais 10 dias</span>
+      <span><strong>Inquérito Civil MPF:</strong> IC nº 1.10.000.001360/2026-74</span>
     </div>
 
     <div class="mpox-kpi-grid" data-reveal data-reveal-delay="3">
       <div class="mpox-kpi">
-        <div class="mpox-kpi-val"><mark>15x</mark></div>
-        <p class="mpox-kpi-label">Mais doses por habitante aplicadas na Inglaterra (~290/100 mil) frente ao Brasil (~19/100 mil).</p>
+        <div class="mpox-kpi-val"><mark>5 frentes</mark></div>
+        <p class="mpox-kpi-label">Pedidos objetivos protocolados via LAI em 16/12/2026 junto a MS, Anvisa, Finep, MCTI, UFMG e Fiocruz (prazo 20–30 dias).</p>
       </div>
       <div class="mpox-kpi">
-        <div class="mpox-kpi-val">+39%</div>
-        <p class="mpox-kpi-label">Variação positiva preliminar de casos no Brasil em 2026 (&gt;1.500 registros até novembro) frente a 2025.</p>
+        <div class="mpox-kpi-val">10/12/26</div>
+        <p class="mpox-kpi-label">Portaria GM/MS nº 12.683 (DOU Edição Extra 232-C) cria Sala de Situação Nacional — estrutura mais leve que um COE.</p>
       </div>
       <div class="mpox-kpi">
-        <div class="mpox-kpi-val">166 mil+</div>
-        <p class="mpox-kpi-label">Usuários ativos de PrEP no SUS (sem contar PVHA imunossuprimidas) diante de lotes pontuais de 25 mil doses.</p>
+        <div class="mpox-kpi-val">04/12/26</div>
+        <p class="mpox-kpi-label">Subsídios técnicos protocolados pelo História LGBTI+ nos autos do Inquérito Civil nº 1.10.000.001360/2026-74 no MPF.</p>
       </div>
       <div class="mpox-kpi">
-        <div class="mpox-kpi-val">~30,8 mil</div>
-        <p class="mpox-kpi-label">Diferença ainda sem balanço público aberto entre 72 mil doses compradas (2023 a 2024) e ~41,2 mil aplicadas até nov/2026.</p>
+        <div class="mpox-kpi-val">Sem painel</div>
+        <p class="mpox-kpi-label">Portais oficiais do MS ainda não trazem painel aberto com desagregação completa por dose, categoria prioritária e estado (2023–2026).</p>
       </div>
     </div>
   </div>
@@ -452,6 +530,8 @@ extra_head: |
 <nav class="mpox-subnav no-print" aria-label="Navegação do dossiê">
   <div class="wrap">
     <div class="mpox-subnav-inner">
+      <a href="#atualizacao-16dez" class="mpox-pill mpox-pill-cta">Atualização 16/12 (LAI + Vídeo)</a>
+      <a href="#provas-oficiais" class="mpox-pill">Provas DOU &amp; NT 403</a>
       <a href="#escopo" class="mpox-pill">Premissas e método</a>
       <a href="#epidemiologia" class="mpox-pill">Epidemiologia e genômica</a>
       <a href="#desigualdade" class="mpox-pill">Norte-Sul e monopólio</a>
@@ -459,13 +539,177 @@ extra_head: |
       <a href="#prevencao" class="mpox-pill">Prevenção combinada e noite</a>
       <a href="#governanca" class="mpox-pill">Governança e vacina nacional</a>
       <a href="#contrapontos" class="mpox-pill">Blindagem e contrapontos</a>
-      <a href="#pedidos" class="mpox-pill">Pedidos formais</a>
+      <a href="#pedidos" class="mpox-pill">Encaminhamentos</a>
       <a href="#referencias" class="mpox-pill">Referências</a>
       <a href="#sugerir-edicao" class="mpox-pill">Sugerir edição</a>
-      <a href="#assinar" class="mpox-pill mpox-pill-cta">Assinar agora</a>
+      <a href="#assinar" class="mpox-pill">Assinar</a>
     </div>
   </div>
 </nav>
+
+<!-- 0A. ATUALIZAÇÃO DE 16 DE DEZEMBRO DE 2026 — PRONUNCIAMENTO OFICIAL, 5 FRENTES LAI E DOU -->
+<section id="atualizacao-16dez" class="mpox-section bg-paper">
+  <div class="wrap">
+    <div class="max-860">
+      <span class="mpox-status-badge mpox-badge-lai">Atualização Oficial · 16 dez. 2026 · 20h42 (BRT)</span>
+      <h2 class="t-h2">Auditoria do pronunciamento de 16/12/2026 e as 5 frentes protocoladas via LAI</h2>
+      <p class="t-lead mt-2">
+        Parabenizamos o <strong>Ministério da Saúde</strong> e o ministro <strong>Alexandre Padilha</strong> por se manifestarem rapidamente sobre a mpox. Defender o SUS também se faz reconhecendo os avanços concretos da reconstrução da saúde pública no governo do presidente Lula — como a retomada da vacinação, o Mais Médicos e o combate à desinformação. Justamente por defender o SUS e respeitar o peso institucional de uma fala oficial, conduzimos este monitoramento desde novembro e formalizamos hoje (<strong>16/12/2026</strong>) pedidos objetivos via <strong>Lei de Acesso à Informação (LAI — Lei nº 12.527/2011)</strong> por órgão competente, separando rigorosamente o que é pedido de documentos existentes (LAI) do que cobramos como transparência ativa contínua.
+      </p>
+    </div>
+
+    <!-- Linha do tempo de atualização Nov–Dez 2026 -->
+    <div class="mpox-table-wrap" style="margin-top: 2rem;">
+      <table class="mpox-data-table">
+        <thead>
+          <tr>
+            <th>Data</th>
+            <th>Marco documental / institucional</th>
+            <th>Status / Relevância</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>05/11/2026</strong></td>
+            <td>Publicação da <strong>Nota Técnica Conjunta nº 403/2026-DPNI/SVSA/MS</strong> (critérios clínicos, escalonamento por CD4 e via intradérmica 0,1 mL vs. subcutânea 0,5 mL).</td>
+            <td>Ato operacional vigente — distinto de notas técnicas de demanda e compra.</td>
+          </tr>
+          <tr>
+            <td><strong>26/11/2026</strong></td>
+            <td>Publicação da <strong>Versão 1.0</strong> deste dossiê aberto do História LGBTI+ e data2comms.</td>
+            <td>Base histórica consolidada (mantida integralmente abaixo com notas de atualização).</td>
+          </tr>
+          <tr>
+            <td><strong>04/12/2026</strong></td>
+            <td><strong>Protocolo de subsídios técnicos pelo História LGBTI+</strong> nos autos do <strong>Inquérito Civil nº 1.10.000.001360/2026-74 (MPF)</strong>.</td>
+            <td><span class="mpox-status-badge mpox-badge-mpf" style="margin:0;">Protocolado no MPF</span></td>
+          </tr>
+          <tr>
+            <td><strong>10/12/2026</strong></td>
+            <td>Publicação em <strong>Edição Extra do DOU (nº 232-C, págs. 10–11)</strong> da <strong>Portaria GM/MS nº 12.683/2026</strong>, criando a <strong>Sala de Situação Nacional para Mpox</strong> na SVSA.</td>
+            <td>Medida positiva de monitoramento temporário — não equivale à reativação de um COE.</td>
+          </tr>
+          <tr>
+            <td><strong>16/12/2026 (manhã)</strong></td>
+            <td>Pronunciamento em vídeo do ministro <strong>Alexandre Padilha</strong> (<code>@padilhando</code>) sobre compras via OPAS desde 2023, tratativas com fabricante do Japão e vacina nacional UFMG/Fiocruz.</td>
+            <td>Fala oficial que gerou a verificação documental ponto a ponto abaixo.</td>
+          </tr>
+          <tr>
+            <td><strong>16/12/2026 (20h42 BRT)</strong></td>
+            <td><strong>Protocolo das 5 frentes de pedidos via LAI</strong> (Fala.BR) junto a MS, Anvisa, Finep, MCTI, UFMG e Fiocruz + publicação desta <strong>Versão 2.0</strong>.</td>
+            <td><span class="mpox-status-badge mpox-badge-lai" style="margin:0;">Prazo legal: 20 a 30 dias</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- As 5 Frentes da Auditoria e Pedidos LAI (16/12/2026) -->
+    <div class="mpox-grid-2">
+      <div class="mpox-req-card">
+        <span class="mpox-status-badge mpox-badge-lai">Frente 1 · Pedido LAI · SVSA / DPNI / DLOG-SE</span>
+        <h3>Aquisições MVA-BN via OPAS (2023–2026), compra direta e sigilo legal</h3>
+        <p>O ministro afirmou que o Brasil comprou todas as doses disponibilizadas todos os anos desde 2023 — referência à <strong>MVA-BN</strong>, hoje a única vacina não replicante pré-qualificada pela OMS (set/2024) e segura para pessoas imunossuprimidas, adquirida via Fundo Rotatório da OPAS fora do fluxo de rotina.</p>
+        <ul>
+          <li><strong>O que pedimos via LAI:</strong> registros internos concluídos ano a ano de <strong>2023 a 2026</strong> — incluindo <strong>2025, ano em que não localizamos registro público de nova aquisição</strong> —, além de checar se houve <strong>tratativas de compra direta com a fabricante ou de doação internacional</strong>.</li>
+          <li><strong>Distinção documental:</strong> conhecemos as notas técnicas operacionais já publicadas (como a NT Conjunta nº 403/2026); o pedido foca nos registros de demanda e compra no MS (<code>SVSA</code>, <code>DPNI</code> e <code>DLOG/SE</code>): notas técnicas de demanda, ofícios à OPAS, registros de limite de oferta, termos de cooperação e execução financeira.</li>
+          <li><strong>Rigor jurídico (LAI arts. 7º § 2º, 22 e 23, II):</strong> reconhecemos que a LAI resguarda <strong>hipóteses legais de sigilo e negociações ainda em curso</strong>. Onde houver sigilo legal aplicável, pedimos <strong>acesso parcial tarjado e indicação expressa da base legal</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="mpox-req-card">
+        <span class="mpox-status-badge mpox-badge-lai">Frente 2 · DOU · LAI + Transparência Ativa</span>
+        <h3>COE-Mpox (desativado em jun/2025) × Sala de Situação (10/12/2026)</h3>
+        <p>No Diário Oficial da União, o <strong>COE-Mpox</strong> (criado pela Portaria nº 5.192, em 15/08/2024) foi <strong>desativado pela Portaria GM/MS nº 7.264, em 23/06/2025</strong>, sem publicação de critérios técnicos. Em <strong>10/12/2026</strong>, a <strong>Portaria GM/MS nº 12.683</strong> (DOU Edição Extra nº 232-C, págs. 10–11) instituiu a <strong>Sala de Situação Nacional para Mpox</strong> — colegiado temporário na SVSA coordenado pelo <strong>DATHI</strong>, com secretaria-executiva do <strong>DEMSP</strong> e participação consultiva de <strong>Anvisa, Fiocruz, OPAS, CNS, CONASS e CONASEMS</strong>.</p>
+        <ul>
+          <li><strong>Diferença prática:</strong> criar a Sala é positivo, mas não equivale a reativar um <strong>COE</strong> (que opera em resposta de emergência e comando unificado); a <strong>Sala</strong> tem estrutura temporária mais leve de monitoramento.</li>
+          <li><strong>Via LAI (documentos existentes):</strong> documentos que embasaram a desativação do COE em junho de 2025 e <strong>atas já concluídas do antigo COE</strong>.</li>
+          <li><strong>Em transparência ativa (cobrança pública):</strong> divulgação periódica das <strong>atas aprovadas da nova Sala de Situação</strong> — a sociedade civil e as organizações estão monitorando.</li>
+        </ul>
+      </div>
+
+      <div class="mpox-req-card">
+        <span class="mpox-status-badge mpox-badge-lai">Frente 3A · Alternativa Internacional · CTAI/MS e Anvisa</span>
+        <h3>Fabricante do Japão: LC16m8 (KM Biologics) e limites clínicos da OMS</h3>
+        <p>A referência ministerial ao fabricante japonês remete à vacina <strong>LC16m8 (KM Biologics)</strong>, com adendo de uso emergencial (EUL) da OMS desde <strong>19 de novembro de 2024</strong>. No nosso levantamento anterior, essas tratativas não eram públicas.</p>
+        <ul>
+          <li><strong>Limites clínicos pelas diretrizes da OMS:</strong> trata-se de vacina <strong>viva atenuada, minimamente replicante</strong>, em dose única com <strong>agulha bifurcada</strong>, que exige cuidado com a lesão vacinal e é <strong>contraindicada para pessoas gestantes, pessoas imunocomprometidas ou com HIV não controlado, e pessoas com dermatite atópica ou dermatoses esfoliativas</strong>.</li>
+          <li><strong>Papel no portfólio:</strong> mesmo como opção complementar para imunocompetentes, <strong>não substitui a MVA-BN para pessoas vivendo com HIV com imunossupressão</strong>.</li>
+          <li><strong>Via LAI (respeitando art. 7º, § 3º — documento preparatório):</strong> acesso às avaliações já encerradas e confirmação do estágio atual na <strong>CTAI/DPNI/MS</strong> e na <strong>Anvisa</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="mpox-req-card">
+        <span class="mpox-status-badge mpox-badge-lai">Frente 3B · Ciência Nacional · Finep, MS, MCTI, UFMG, Fiocruz e Anvisa</span>
+        <h3>Vacina brasileira MVA (CTVacinas/UFMG + Bio-Manguinhos/Fiocruz)</h3>
+        <p>Apoiamos integralmente o projeto nacional da plataforma MVA, que obteve resultados pré-clínicos iniciais positivos, mas ainda cumpre etapas regulatórias e de escalonamento em Boas Práticas de Fabricação (BPF) antes da submissão à Anvisa — sem previsão realista de oferta no SUS em 2027. Reafirmamos: <strong>precisamos respeitar o tempo da ciência no desenvolvimento de imunizantes</strong>.</p>
+        <ul>
+          <li><strong>Estrutura integrada:</strong> a pesquisa divide estrutura no <strong>Centro Nacional de Vacinas (CNVacinas)</strong> com recursos públicos integrados via <strong>Finep, Ministério da Saúde e MCTI</strong>.</li>
+          <li><strong>Pedidos via LAI por órgão competente:</strong> sem exigir rateios contábeis inexistentes e respeitando a autonomia técnica da Anvisa, protocolamos pedidos junto a <strong>Finep, Ministério da Saúde, MCTI, UFMG, Fiocruz e Anvisa</strong> solicitando os <strong>planos de trabalho públicos, valores globais executados e marcos de submissão clínica</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="mpox-req-card">
+        <span class="mpox-status-badge mpox-badge-ativa">Frente 4 · Dados Abertos · LAI + Transparência Ativa + LGPD</span>
+        <h3>Grupos prioritários, ausência de painel desagregado e proteção de dados</h3>
+        <p>Deixamos registrado de forma cristalina: <strong>nunca pedimos e nunca pediremos vacinação em massa</strong>, pois essa não é recomendação da OMS. Nosso foco são exclusivamente os <strong>grupos prioritários</strong> estabelecidos pelo Ministério da Saúde e pela OMS.</p>
+        <ul>
+          <li><strong>Lacuna constatada:</strong> os portais oficiais do Ministério da Saúde ainda não trazem um <strong>painel aberto com a desagregação completa das vacinas de mpox aplicadas por dose, categoria e estado</strong>.</li>
+          <li><strong>Via LAI (consolidado 2023–2026 já produzido):</strong> doses distribuídas, 1ª dose, 2ª dose, esquema completo de duas doses, doses em pós-exposição, dados agregados por UF e país, e recorte de qual grupo prioritário teve acesso ao imunizante — sempre em <strong>dados agregados</strong>, respeitando integralmente a <strong>LGPD (Lei nº 13.709/2018)</strong> e a <strong>Lei nº 14.289/2022</strong> (sigilo sobre PVHIV).</li>
+          <li><strong>Em caráter de transparência ativa:</strong> cobrança pela viabilidade de <strong>boletins epidemiológicos regulares de mpox</strong> com clados circulantes, internações e óbitos.</li>
+        </ul>
+      </div>
+
+      <div class="mpox-req-card">
+        <span class="mpox-status-badge mpox-badge-lai">Frente 5 · SCTIE / CONITEC · Art. 19-T da Lei do SUS</span>
+        <h3>Incorporação (180 dias), demanda interna mesmo sem registro na Anvisa e Orçamento 2027</h3>
+        <p>Junto à <strong>Secretaria de Ciência, Tecnologia e Inovação em Saúde (SCTIE — Decreto nº 12.708/2025)</strong> e à <strong>CONITEC</strong>: hoje a MVA-BN entra por compras excepcionais via OPAS, sem incorporação formal. Sabemos que incorporar aciona o prazo legal de <strong>180 dias</strong> para oferta no SUS (<strong>Decreto nº 7.646/2011, art. 25</strong>), exigindo cautela diante de um monopólio global restrito.</p>
+        <ul>
+          <li><strong>Base legal para consulta (mesmo sem registro na Anvisa):</strong> ainda que o registro definitivo também dependa de pedido da fabricante (Lei nº 6.360/1976, art. 12), o <strong>art. 19-T, parágrafo único, inciso II, da Lei nº 8.080/1990</strong> (redação da Lei nº 14.313/2022) combinado com o <strong>art. 8º, § 5º, da Lei nº 9.782/1999</strong> prevê avaliação pela CONITEC, <strong>mesmo sem registro na Anvisa</strong>, para compras via organismo multilateral por <strong>demanda interna</strong>.</li>
+          <li><strong>Via LAI:</strong> acesso aos eventuais estudos ou pareceres já concluídos sobre essa via ou sobre manter o modelo atual no <strong>orçamento de 2027 e na programação vigente</strong>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Provas Documentais Oficiais Assinadas (DOU + NT 403) -->
+    <div id="provas-oficiais" style="margin-top: 2.5rem; scroll-margin-top: 138px;">
+      <h3 class="t-h3">Provas documentais oficiais consultadas (clique para ampliar)</h3>
+      <p class="t-body mt-1">Reproduções diretas dos atos oficiais publicados no Diário Oficial da União e pelo Departamento do Programa Nacional de Imunizações (DPNI/SVSA/MS).</p>
+      <div class="mpox-doc-grid">
+        <figure class="mpox-doc-figure">
+          <a href="assets/print_dou_12683_p10.jpg" target="_blank" rel="noopener">
+            <img src="assets/print_dou_12683_p10.jpg" alt="Diário Oficial da União, Edição Extra nº 232-C, 10 de dezembro de 2026, página 10 — Portaria GM/MS nº 12.683/2026 instituindo a Sala de Situação Nacional para Mpox">
+          </a>
+          <figcaption>
+            <strong>DOU 10/12/2026 · Edição Extra 232-C (pág. 10)</strong>
+            Portaria GM/MS nº 12.683/2026 — institui a Sala de Situação Nacional para Mpox no âmbito da SVSA/MS.
+          </figcaption>
+        </figure>
+        <figure class="mpox-doc-figure">
+          <a href="assets/print_dou_12683_p11.jpg" target="_blank" rel="noopener">
+            <img src="assets/print_dou_12683_p11.jpg" alt="Diário Oficial da União, Edição Extra nº 232-C, 10 de dezembro de 2026, página 11 — Composição da Sala de Situação (DATHI, DEMSP, SCTIE e órgãos consultivos)">
+          </a>
+          <figcaption>
+            <strong>DOU 10/12/2026 · Edição Extra 232-C (pág. 11)</strong>
+            Art. 2º: coordenação DATHI, secretaria-executiva DEMSP, presença da SCTIE e órgãos consultivos (Anvisa, Fiocruz, OPAS, CNS, CONASS e CONASEMS).
+          </figcaption>
+        </figure>
+        <figure class="mpox-doc-figure">
+          <a href="assets/print_nt403_p1.jpg" target="_blank" rel="noopener">
+            <img src="assets/print_nt403_p1.jpg" alt="Nota Técnica Conjunta nº 403/2026-DPNI/SVSA/MS, de 05 de novembro de 2026">
+          </a>
+          <figcaption>
+            <strong>Nota Técnica Conjunta nº 403/2026 (05/11/2026)</strong>
+            Documento operacional publicado pelo DPNI/SVSA/MS com regras clínicas de vacinação — distinto das NTs internas de demanda e compra solicitadas via LAI.
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="mpox-callout mpox-callout-accent" style="margin-top: 1.5rem;">
+      <strong>Transparência e compromisso de atualização contínua:</strong> todos os pedidos LAI protocolados em <strong>16/12/2026</strong> têm prazo legal de resposta de <strong>20 dias, prorrogáveis por mais 10 dias</strong> (art. 11 da Lei nº 12.527/2011). Assim que cada órgão responder — ou apresentar eventuais negativas sujeitas a recurso —, publicaremos as respostas integrais e os protocolos nesta página. Encontrou alguma brecha técnica ou tem documentação complementar? Utilize o <a href="#sugerir-edicao" style="text-decoration: underline; color: var(--ink); font-weight: 700;">canal de revisão colaborativa abaixo</a>.
+    </div>
+  </div>
+</section>
 
 <!-- 0. PREMISSAS, POSICIONAMENTO E METODOLOGIA -->
 <section id="escopo" class="mpox-section bg-white">
@@ -480,7 +724,7 @@ extra_head: |
         Não estamos prescrevendo uma rota tecnológica única, tampouco defendendo vacinação universal em massa da população brasileira ou o atropelamento de protocolos clínicos da Anvisa. A tese central deste dossiê é objetiva: passados quase cinco anos desde a emergência global de 2022, a mpox consolidou <strong>transmissão autóctone contínua no Brasil</strong>, com períodos recorrentes de aceleração. Mesmo diante da concentração produtiva internacional, o Estado brasileiro deve à população e às comunidades mais afetadas <strong>transparência ativa de dados</strong>, <strong>avaliação formal de rotina focalizada na CONITEC</strong>, <strong>planejamento plurianual para 2027 em diante</strong>, <strong>comunicação pública territorial livre de estigma</strong> e <strong>governança participativa permanente</strong>.
       </p>
       <p>
-        <strong>Nota sobre metodologia e abertura à revisão por pares:</strong> todos os dados, normas jurídicas e indicadores financeiros aqui apresentados foram checados diretamente em fontes primárias oficiais até <strong>26 de novembro de 2026</strong> (SVSA/MS, DPNI, DATHI, SES-SP, SES-RJ, SESA-CE, Instituto Adolfo Lutz, Diário Oficial da União/Conass, Anvisa, MPF, OMS, OPAS, CDC, UKHSA/NHS, IBGE, ONS e literatura indexada em periódicos científicos). Por tratar-se de uma <strong>Versão 1.0 em consulta pública</strong> antes do protocolo definitivo, mantemos ao final desta página um <a href="#sugerir-edicao">canal aberto de revisão colaborativa</a> para que epidemiologistas, profissionais de sala de vacina, juristas, gestores e movimentos territoriais possam enviar correções, atualizações ou dados locais.
+        <strong>Nota sobre metodologia, histórico de versões e abertura à revisão por pares:</strong> a base histórica original deste dossiê foi checada em fontes primárias oficiais até <strong>26 de novembro de 2026 (Versão 1.0)</strong> e <strong>atualizada integralmente em 16 de dezembro de 2026, às 20h42 BRT (Versão 2.0)</strong>, incorporando o protocolo formal de subsídios no Inquérito Civil do MPF (04/12/2026), a Portaria GM/MS nº 12.683/2026 (10/12/2026), a verificação documental do pronunciamento do ministro da Saúde (16/12/2026) e as cinco frentes protocoladas via LAI (16/12/2026). Mantemos ao final desta página um <a href="#sugerir-edicao">canal aberto de revisão colaborativa</a> para que epidemiologistas, profissionais de sala de vacina, juristas, gestores e movimentos territoriais possam enviar correções, atualizações ou dados locais.
       </p>
     </div>
   </div>
@@ -658,7 +902,7 @@ extra_head: |
           <tr>
             <th>Norma / Ato</th>
             <th>Período</th>
-            <th>Status jurídico atual (Nov/2026)</th>
+            <th>Status jurídico atual (Dez/2026)</th>
             <th>Alcance prático</th>
           </tr>
         </thead>
@@ -683,9 +927,15 @@ extra_head: |
           </tr>
           <tr>
             <td><strong>Nota Técnica Conjunta nº 403/2026-DPNI/SVSA/MS</strong></td>
-            <td>Nov/2026</td>
+            <td>05/11/2026</td>
             <td><strong>Vigente</strong> (ato orientador)</td>
             <td>Autoriza via <strong>intradérmica (0,1 mL, até 5 doses/frasco)</strong> para PrEP e técnicos de lab imunocompetentes; mantém <strong>subcutânea (0,5 mL)</strong> para PVHA imunossuprimidas.</td>
+          </tr>
+          <tr>
+            <td><strong>Lei nº 8.080/1990 (art. 19-T, § único, II)</strong></td>
+            <td>Permanente (redação Lei 14.313/2022)</td>
+            <td><strong>Vigente</strong></td>
+            <td>Prevê avaliação pela CONITEC, <strong>mesmo sem registro na Anvisa</strong>, para produtos adquiridos via organismos multilaterais (OPAS) em programas do MS, por demanda interna.</td>
           </tr>
         </tbody>
       </table>
@@ -703,7 +953,7 @@ extra_head: |
     </div>
 
     <div class="mpox-callout mpox-callout-accent">
-      <strong>O Inquérito Civil do Ministério Público Federal (novembro de 2026):</strong> em decorrência de relatos de desabastecimento e da suspensão temporária da vacinação no Distrito Federal em <strong>3 de novembro de 2026</strong> por falta de doses, a Procuradoria da República no Acre (procurador da República <strong>Lucas Costa Almeida Dias</strong>) instaurou <strong>Inquérito Civil no MPF</strong> para apurar possível omissão na aquisição e distribuição de vacinas contra mpox aos estados e ao DF. O MPF expediu ofícios à SVSA exigindo detalhamento de doses adquiridas, distribuídas, aplicadas, em estoque, prazos de validade e critérios técnicos de repartição federativa. Este dossiê foi desenhado para <strong>corroborar e ampliar tecnicamente</strong> esse procedimento com evidência nacional, jurídica e comunitária.
+      <strong>O Inquérito Civil do Ministério Público Federal (IC nº 1.10.000.001360/2026-74 — subsídios protocolados em 04/12/2026):</strong> em decorrência de relatos de desabastecimento e da suspensão temporária da vacinação no Distrito Federal em <strong>3 de novembro de 2026</strong> por falta de doses, a Procuradoria da República no Acre instaurou o <strong>Inquérito Civil nº 1.10.000.001360/2026-74</strong> para apurar possível omissão na aquisição e distribuição de vacinas contra mpox aos estados e ao DF. Em <strong>04 de dezembro de 2026</strong>, <strong>o História LGBTI+ protocolou formalmente subsídios técnicos nos autos</strong> ampliando os pedidos de transparência, ação concreta e planejamento contínuo. Em <strong>16 de dezembro de 2026</strong>, complementamos essa frente com os pedidos objetivos protocolados via LAI descritos na <a href="#atualizacao-16dez" style="text-decoration:underline; color:var(--ink); font-weight:700;">Atualização de 16/12</a>.
     </div>
   </div>
 </section>
@@ -745,12 +995,12 @@ extra_head: |
     <h2 class="t-h2">Governança participativa, vacina nacional e estratégia em três horizontes (2027+)</h2>
 
     <div class="prose mt-3">
-      <h3>Limites estruturais do COE-Mpox frente ao controle social do SUS</h3>
+      <h3>Evolução da governança no DOU: do COE-Mpox (2024–2025) à Sala de Situação Nacional (10/12/2026)</h3>
       <p>
-        A <strong>Portaria GM/MS nº 5.192, de 14 de agosto de 2024</strong>, instituiu o Centro de Operações de Emergências em Saúde Pública para Mpox (<strong>COE-Mpox</strong>) com <strong>25 membros titulares</strong> (Art. 2º, incisos I a XV): <strong>18 representantes internos do Ministério da Saúde</strong> (Secretaria-Executiva, ASCOM, 8 departamentos da SVSA, 2 SAPS, 2 SAES, SESAI, SECTICS, SGTES e SEIDIGI) e <strong>7 representantes externos</strong> (1 Anvisa, 2 Fiocruz, 1 Conass, 1 Conasems, 1 OPAS e apenas <strong>1 vaga do Conselho Nacional de Saúde — inciso XII</strong>).
+        A <strong>Portaria GM/MS nº 5.192, de 14 de agosto de 2024</strong> (DOU 15/08/2024, p. 48), instituiu o Centro de Operações de Emergências em Saúde Pública para Mpox (<strong>COE-Mpox</strong>) com <strong>25 membros titulares</strong> (Art. 2º, incisos I a XV): <strong>18 representantes internos do Ministério da Saúde</strong> (incluindo a então SECTICS — hoje denominada <strong>SCTIE</strong>, Secretaria de Ciência, Tecnologia e Inovação em Saúde, nos termos do <strong>Decreto nº 12.708/2025</strong>) e <strong>7 representantes externos</strong> (Anvisa, Fiocruz, Conass, Conasems, OPAS e 1 vaga do CNS). Posteriormente, a <strong>Portaria GM/MS nº 7.264, de 20 de junho de 2025</strong> (DOU 23/06/2025, p. 119), <strong>desativou o COE-Mpox</strong> sem publicar os critérios técnicos da decisão.
       </p>
       <p>
-        Juridicamente, pelo <strong>Art. 4º, § 1º</strong> da portaria, o COE não possui quórum de votação por não ser colegiado deliberativo (é uma sala técnico-operacional de resposta temporária, desativável pela SVSA pelo Art. 1º, parágrafo único). O déficit institucional real não é "falta de voto no COE", mas o fato de que <strong>redes comunitárias LGBTQIA+, movimentos de pessoas vivendo com HIV/PrEP, coletivos periféricos e trabalhadores da ponta não possuem assento permanente</strong> na formulação contínua da política de mpox, entrando apenas como convidados pontuais (§ 5º). Em novembro de 2026, nota pública do <strong>GT Saúde da População LGBTI+ da Abrasco</strong> reforçou essa cobrança, exigindo também o preenchimento obrigatório das variáveis de <strong>orientação sexual e identidade de gênero</strong> nos sistemas de informação do SUS.
+        Em <strong>10 de dezembro de 2026</strong>, edição extra do DOU (nº 232-C, págs. 10–11) publicou a <strong>Portaria GM/MS nº 12.683/2026</strong>, instituindo a <strong>Sala de Situação Nacional para Mpox</strong> na SVSA (coordenação DATHI, secretaria-executiva DEMSP e participação consultiva de Anvisa, Fiocruz, OPAS, CNS, CONASS e CONASEMS). Embora positiva, a Sala tem caráter temporário mais leve de monitoramento e não equivale à reativação de um COE (emergência e comando unificado) — razão pela qual pedimos via LAI os documentos da desativação de 2025 e as atas concluídas do antigo COE, e cobramos em transparência ativa a divulgação periódica das atas aprovadas da nova Sala (<a href="#atualizacao-16dez">veja o detalhamento completo acima</a>). Em paralelo, persiste o desafio estrutural de participação permanente de redes comunitárias LGBTQIA+ e movimentos de PVHIV/PrEP, reforçado pela nota pública do <strong>GT Saúde da População LGBTI+ da Abrasco</strong> (nov/2026), que também cobra o preenchimento obrigatório de <strong>orientação sexual e identidade de gênero</strong> nos sistemas do SUS.
       </p>
     </div>
 
@@ -877,12 +1127,13 @@ extra_head: |
       </div>
 
       <div class="mpox-req-card">
-        <p class="mpox-req-dest">Ministério da Saúde via Fala.BR (Lei nº 12.527/2011 — LAI)</p>
-        <h3>Acesso exclusivo a registros e documentos públicos já existentes</h3>
+        <p class="mpox-req-dest">Fala.BR — Pedidos Protocolados em 16/12/2026 (Lei nº 12.527/2011 — LAI)</p>
+        <h3>Acesso a documentos já produzidos por órgão competente (prazo: 20 a 30 dias)</h3>
         <ul>
-          <li>Planilha consolidada e desagregada por estado e público prioritário com doses adquiridas, distribuídas, aplicadas (D1 e D2), estocadas e descartadas por vencimento ou perda técnica entre 2023 e novembro de 2026.</li>
-          <li>Cópia de ofícios, notas técnicas, estimativas de demanda e processos SEI relativos às compras via Fundo Rotatório da OPAS e eventual previsão orçamentária para mpox na PLOA/LOA 2027 (respeitados sigilos comerciais legais, com acesso às partes públicas na forma do art. 7º, § 2º, da LAI).</li>
-          <li>Cópia dos Termos de Execução Descentralizada (TEDs), contratos e extratos de empenho e liquidação do pacote PDIL (Portaria GM/MS nº 4.473/2024) destinados especificamente à candidata vacinal de mpox (CTVacinas/UFMG e Bio-Manguinhos/Fiocruz), com cronograma físico-financeiro do lote clínico BPF.</li>
+          <li><strong>Ministério da Saúde (SVSA, DPNI e DLOG/SE):</strong> registros concluídos de 2023 a 2026 (incluindo 2025, ano sem registro público localizado de nova aquisição), notas técnicas de demanda, ofícios à OPAS, registros de limite de oferta, termos de cooperação, execução financeira e eventuais tratativas de compra direta ou doação internacional — com acesso parcial tarjado e base legal expressa onde houver sigilo legal (arts. 7º § 2º, 22 e 23, II).</li>
+          <li><strong>Governança (SVSA/DATHI/DEMSP):</strong> documentos técnicos que embasaram a desativação do COE-Mpox (Portaria nº 7.264/2025) e atas concluídas do antigo COE (cobrando-se em transparência ativa a divulgação periódica das atas da nova Sala de Situação).</li>
+          <li><strong>Alternativas e P&amp;D (CTAI/MS, Anvisa, Finep, MCTI, UFMG e Fiocruz):</strong> avaliações encerradas e estágio atual da LC16m8 na CTAI e na Anvisa (respeitando art. 7º, § 3º); planos de trabalho públicos, valores globais executados e marcos de submissão clínica da vacina nacional MVA (sem exigir rateios contábeis inexistentes e respeitando a autonomia da Anvisa).</li>
+          <li><strong>Dados vacinais e SCTIE/CONITEC:</strong> consolidado 2023–2026 já produzido (distribuídas, D1, D2, esquema completo, pós-exposição, UF/País e recorte prioritário, sob LGPD e Lei nº 14.289/2022) + eventuais estudos ou pareceres concluídos sobre avaliação via art. 19-T, § único, II da Lei nº 8.080/1990 ou manutenção do modelo atual no orçamento de 2027 e na programação vigente.</li>
         </ul>
       </div>
 
@@ -1136,6 +1387,18 @@ extra_head: |
 <section id="referencias" class="mpox-section bg-white" style="border-bottom: 0;">
   <div class="wrap-reading">
     <h2 class="t-h2">Referências oficiais, legislação e bibliografia verificada</h2>
+
+    <h3 class="t-h3 mt-4">Atualização de dezembro de 2026 — Atos oficiais, protocolos e pronunciamento</h3>
+    <ol class="mpox-ref-list">
+      <li><strong>Ministério da Saúde / Ministro Alexandre Padilha (<code>@padilhando</code>).</strong> Pronunciamento oficial em vídeo sobre aquisições de vacinas contra mpox via Fundo Rotatório da OPAS (2023–2026), tratativas com fabricante do Japão e projeto da vacina nacional (Fiocruz/UFMG), publicado em 16 dez. 2026.</li>
+      <li><strong>BRASIL. Diário Oficial da União (DOU) — Portaria GM/MS nº 12.683, de 09 dez. 2026.</strong> Seção 1, Edição Extra nº 232-C, 10 dez. 2026, págs. 10–11. Institui a Sala de Situação Nacional para Mpox na SVSA (coordenação DATHI, secretaria-executiva DEMSP, participação da SCTIE e órgãos consultivos: Anvisa, Fiocruz, OPAS, CNS, CONASS e CONASEMS).</li>
+      <li><strong>BRASIL. Diário Oficial da União (DOU) — Portaria GM/MS nº 7.264, de 20 jun. 2025.</strong> Seção 1, 23 jun. 2025, p. 119. Desativa o COE-Mpox instituído pela Portaria GM/MS nº 5.192/2024 (DOU 15 ago. 2024, p. 48).</li>
+      <li><strong>BRASIL. Decreto nº 12.708/2025</strong> (estrutura regimental vigente do Ministério da Saúde — Secretaria de Ciência, Tecnologia e Inovação em Saúde, SCTIE); <strong>Decreto nº 7.646/2011, art. 25</strong> (prazo legal de 180 dias após incorporação no SUS).</li>
+      <li><strong>BRASIL. Lei nº 8.080/1990 (Lei Orgânica do SUS), art. 19-T, parágrafo único, inciso II</strong> (redação dada pela <strong>Lei nº 14.313/2022</strong>) c/c <strong>Lei nº 9.782/1999, art. 8º, § 5º</strong> — previsão de avaliação pela CONITEC, mesmo sem registro sanitário na Anvisa, para compras via organismo multilateral em programas do MS por demanda interna.</li>
+      <li><strong>BRASIL. Lei nº 12.527/2011 (LAI)</strong> — art. 7º, § 2º (acesso parcial tarjado), art. 7º, § 3º (documento preparatório), art. 11, §§ 1º e 2º (prazo legal de 20 + 10 dias), art. 22 e art. 23, II (hipóteses legais de sigilo); <strong>Lei nº 13.709/2018 (LGPD)</strong>; <strong>Lei nº 14.289/2022</strong> (preservação obrigatória do sigilo sobre a condição de PVHIV).</li>
+      <li><strong>Ministério Público Federal (MPF) — Inquérito Civil nº 1.10.000.001360/2026-74.</strong> Subsídios técnicos protocolados pelo <strong>História LGBTI+</strong> em <strong>04 dez. 2026</strong>.</li>
+      <li><strong>Pedidos formais via Fala.BR (LAI — 16 dez. 2026).</strong> Protocolados pelo <strong>História LGBTI+</strong> por órgão competente junto a Ministério da Saúde (SVSA, DPNI, DLOG/SE, DATHI, DEMSP, CTAI e SCTIE/CONITEC), Anvisa, Finep, MCTI, UFMG e Fiocruz.</li>
+    </ol>
 
     <h3 class="t-h3 mt-4">Vigilância epidemiológica, efetividade vacinal e genômica</h3>
     <ol class="mpox-ref-list">

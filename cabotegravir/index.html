@@ -1542,7 +1542,8 @@ extra_head: |
     .cab-alert-box,
     .cab-front-box,
     .cab-email-wrap,
-    .cab-modal {
+    .cab-modal,
+    .cab-embargo-card {
       padding: 1.25rem;
     }
     .cab-h1 {
@@ -1552,9 +1553,228 @@ extra_head: |
       grid-template-columns: 1fr;
     }
   }
+
+  /* Gate de embargo com senha (libera automaticamente em 21/12/2026 às 12h BRT) */
+  html.cab-embargo-locked,
+  html.cab-embargo-locked body {
+    overflow: hidden !important;
+  }
+
+  html.cab-embargo-locked .cab-page > *:not(#cab-embargo-gate) {
+    filter: blur(14px);
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .cab-embargo-gate {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(17, 19, 23, 0.86);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    overflow-y: auto;
+  }
+
+  .cab-embargo-gate.is-unlocked {
+    display: none !important;
+  }
+
+  .cab-embargo-card {
+    width: 100%;
+    max-width: 470px;
+    background: var(--white);
+    border: 1px solid var(--line-strong);
+    border-top: 5px solid var(--ink);
+    border-radius: var(--r-lg);
+    padding: 1.9rem;
+    box-shadow: 0 28px 72px rgba(0, 0, 0, 0.42);
+    color: var(--ink);
+  }
+
+  .cab-embargo-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background: var(--ink);
+    color: var(--green);
+    font-size: 0.74rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 0.28rem 0.65rem;
+    border-radius: 4px;
+    margin-bottom: 0.9rem;
+  }
+
+  .cab-embargo-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+    margin: 0 0 0.6rem;
+  }
+
+  .cab-embargo-desc {
+    font-size: 0.94rem;
+    line-height: 1.58;
+    color: #363B45;
+    margin: 0 0 1.25rem;
+  }
+
+  .cab-embargo-desc strong {
+    color: var(--ink);
+  }
+
+  .cab-embargo-input-row {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+
+  .cab-embargo-input-row .field-input {
+    padding-right: 4.8rem;
+  }
+
+  .cab-embargo-toggle {
+    position: absolute;
+    right: 0.55rem;
+    appearance: none;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 0.28rem 0.55rem;
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  .cab-embargo-toggle:hover {
+    background: var(--gray-100);
+  }
+
+  .cab-embargo-err {
+    display: none;
+    margin: 0.65rem 0 0;
+    padding: 0.6rem 0.8rem;
+    border-radius: var(--r-sm);
+    background: #FEE2E2;
+    border: 1px solid #FECACA;
+    color: #991B1B;
+    font-size: 0.83rem;
+    font-weight: 600;
+    line-height: 1.45;
+  }
+
+  .cab-embargo-err.is-visible {
+    display: block;
+  }
+
+  .cab-embargo-note {
+    margin: 1rem 0 0;
+    padding-top: 0.85rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.79rem;
+    line-height: 1.5;
+    color: var(--gray-600);
+  }
 </style>
 
 <div class="cab-page">
+  <!-- POP-UP DE EMBARGO COM SENHA (ATÉ 21/12/2026 ÀS 12H BRT) -->
+  <div id="cab-embargo-gate" class="cab-embargo-gate" role="dialog" aria-modal="true" aria-labelledby="cab-embargo-heading">
+    <div class="cab-embargo-card">
+      <div class="cab-embargo-badge">Embargo · até 21/12/2026 às 12h (BRT)</div>
+      <h2 id="cab-embargo-heading" class="cab-embargo-title">Conteúdo sob embargo</h2>
+      <p class="cab-embargo-desc">
+        Material em acesso antecipado para <strong>profissionais de saúde</strong>, <strong>profissionais da classe médica</strong> e <strong>profissionais de imprensa</strong>. A publicação aberta será liberada em <strong>21 de dezembro de 2026, às 12h (horário de Brasília)</strong>.
+      </p>
+
+      <form id="cabEmbargoForm" class="form-stack" novalidate>
+        <div>
+          <label for="cab-embargo-pass" class="field-label">Digite a senha fornecida</label>
+          <div class="cab-embargo-input-row">
+            <input id="cab-embargo-pass" name="senha" type="password" required autocomplete="off" autocapitalize="none" spellcheck="false" class="field-input" placeholder="Digite a senha">
+            <button type="button" id="cab-embargo-toggle" class="cab-embargo-toggle" aria-label="Mostrar ou ocultar senha">Mostrar</button>
+          </div>
+          <div id="cab-embargo-err" class="cab-embargo-err" role="alert">
+            Senha incorreta. Confira a senha enviada no convite de embargo e tente novamente.
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-dark btn-full">
+          Liberar acesso
+        </button>
+      </form>
+
+      <p class="cab-embargo-note">
+        Ao acessar este material antes do prazo, concordo em respeitar o embargo até 21/12/2026 às 12h (horário de Brasília).
+      </p>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var EMBARGO_END = Date.parse('2026-12-21T12:00:00-03:00');
+    var STORAGE_KEY = 'd2c_cab_embargo_20261221_v1';
+    var gate = document.getElementById('cab-embargo-gate');
+    if (!gate) return;
+
+    function unlockGate(persist) {
+      gate.classList.add('is-unlocked');
+      gate.setAttribute('aria-hidden', 'true');
+      document.documentElement.classList.remove('cab-embargo-locked');
+      if (persist) {
+        try { localStorage.setItem(STORAGE_KEY, 'ok'); } catch (e) {}
+      }
+      window.dispatchEvent(new Event('cab:embargo-unlocked'));
+    }
+
+    var alreadyUnlocked = false;
+    try { alreadyUnlocked = localStorage.getItem(STORAGE_KEY) === 'ok'; } catch (e) {}
+
+    if (Date.now() >= EMBARGO_END || alreadyUnlocked) {
+      unlockGate(false);
+      return;
+    }
+
+    document.documentElement.classList.add('cab-embargo-locked');
+
+    var form = document.getElementById('cabEmbargoForm');
+    var input = document.getElementById('cab-embargo-pass');
+    var err = document.getElementById('cab-embargo-err');
+    var toggle = document.getElementById('cab-embargo-toggle');
+
+    if (toggle && input) {
+      toggle.addEventListener('click', function () {
+        var showing = input.type === 'text';
+        input.type = showing ? 'password' : 'text';
+        toggle.textContent = showing ? 'Mostrar' : 'Ocultar';
+        input.focus();
+      });
+    }
+
+    if (form && input) {
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var typed = (input.value || '').trim().toLowerCase();
+        if (typed === 'cabotegravir2026') {
+          if (err) err.classList.remove('is-visible');
+          unlockGate(true);
+        } else {
+          if (err) err.classList.add('is-visible');
+          input.focus();
+          input.select();
+        }
+      });
+    }
+  })();
+  </script>
   <!-- HERO + PETIÇÃO -->
   <section id="assinar" class="cab-hero">
     <div class="wrap">
@@ -1654,7 +1874,7 @@ extra_head: |
               </div>
               <div>
                 <label for="c-cargo" class="field-label">Cargo ou vínculo</label>
-                <input id="c-cargo" name="cargo" type="text" class="field-input" placeholder="Ex.: Coordenação, pesquisador(a), diretoria">
+                <input id="c-cargo" name="cargo" type="text" class="field-input" placeholder="Ex.: Coordenação, pesquisa, diretoria">
               </div>
             </div>
 
@@ -1772,7 +1992,7 @@ extra_head: |
         </ul>
 
         <p>
-          Essa transição não pode ser improvisada na última hora. Como o cabotegravir é uma profilaxia injetável de liberação prolongada, encerrar as aplicações sem acompanhamento programado ameaça deixar os usuários sem cobertura protetora justamente quando a concentração do medicamento diminui no organismo após a última injeção. Além disso, grande parte dessas pessoas escolheu a injeção bimestral justamente por enfrentar barreiras concretas para manter a PrEP oral na rotina diária.
+          Essa transição não pode ser improvisada na última hora. Como o cabotegravir é uma profilaxia injetável de liberação prolongada, encerrar as aplicações sem acompanhamento programado ameaça deixar quem utiliza o medicamento sem cobertura protetora justamente quando a concentração do antirretroviral diminui no organismo após a última injeção. Além disso, grande parte dessas pessoas escolheu a injeção bimestral justamente por enfrentar barreiras concretas para manter a PrEP oral na rotina diária.
         </p>
       </div>
 
@@ -1902,7 +2122,7 @@ extra_head: |
                 <td><strong>05 a 08/12/2026</strong></td>
                 <td><strong>Instrução e juntada aos autos principais</strong></td>
                 <td><code>1.16.000.004506/2026-10</code></td>
-                <td>A recomendação segue para instrução em 05/12 e é juntada ao procedimento principal em 07/12. Em 08/12, a Sala de Atendimento ao Cidadão notifica formalmente o manifestante sobre a conversão e o acompanhamento do procedimento.</td>
+                <td>A recomendação segue para instrução em 05/12 e é juntada ao procedimento principal em 07/12. Em 08/12, a Sala de Atendimento ao Cidadão envia notificação formal sobre a conversão e o acompanhamento do procedimento.</td>
               </tr>
               <tr>
                 <td><strong>20/12/2026</strong></td>
@@ -1918,7 +2138,7 @@ extra_head: |
       <div class="cab-col">
         <div class="cab-mpf-callout">
           <p>
-            <strong>Consulta independente no site do MPF:</strong> qualquer jornalista, profissional de saúde ou cidadão pode verificar diretamente a existência e o andamento do Procedimento Preparatório nº <strong>1.16.000.004506/2026-10</strong>, da Digi-Denúncia <strong>PR-DF-00106812/2026</strong> e da <strong>Recomendação nº 34/2026</strong> (<code>PR-DF-00108261/2026</code>) no <a href="https://apps.mpf.mp.br/aptusmpf/portal" target="_blank" rel="noopener">Portal da Transparência do MPF (Aptus)</a>.
+            <strong>Consulta independente no site do MPF:</strong> qualquer profissional de imprensa, profissional de saúde, profissional da classe médica ou pessoa cidadã pode verificar diretamente a existência e o andamento do Procedimento Preparatório nº <strong>1.16.000.004506/2026-10</strong>, da Digi-Denúncia <strong>PR-DF-00106812/2026</strong> e da <strong>Recomendação nº 34/2026</strong> (<code>PR-DF-00108261/2026</code>) no <a href="https://apps.mpf.mp.br/aptusmpf/portal" target="_blank" rel="noopener">Portal da Transparência do MPF (Aptus)</a>.
           </p>
         </div>
       </div>
@@ -2095,7 +2315,7 @@ extra_head: |
         </p>
 
         <p>
-          A Organização Mundial da Saúde recomenda o cabotegravir desde 2022. No Brasil, a Anvisa aprovou o registro do medicamento em 5 de junho de 2023 para adultos e adolescentes a partir de 12 anos com peso corporal mínimo de 35 kg. O pedido submetido pela GSK à Conitec, contudo, limitou a avaliação a homens que fazem sexo com homens (HSH) e mulheres transgênero de 15 a 30 anos.
+          A Organização Mundial da Saúde recomenda o cabotegravir desde 2022. No Brasil, a Anvisa aprovou o registro do medicamento em 5 de junho de 2023 para pessoas adultas e adolescentes a partir de 12 anos com peso corporal mínimo de 35 kg. O pedido submetido pela GSK à Conitec, contudo, limitou a avaliação a homens que fazem sexo com homens (HSH) e mulheres transgênero de 15 a 30 anos.
         </p>
       </div>
 
@@ -2187,7 +2407,7 @@ extra_head: |
         <div class="cab-graphic">
           <h3 class="cab-graphic-title">Cobertura protetora na rotina do SUS: cabotegravir injetável versus PrEP oral</h3>
           <p class="cab-graphic-sub">
-            No estudo da Fiocruz em seis cidades brasileiras com jovens adultos de 18 a 30 anos, quem optou pelo cabotegravir manteve cobertura profilática por mais que o dobro do tempo em comparação à rotina da PrEP oral no SUS.
+            No estudo da Fiocruz em seis cidades brasileiras com pessoas jovens de 18 a 30 anos, quem optou pelo cabotegravir manteve cobertura profilática por mais que o dobro do tempo em comparação à rotina da PrEP oral no SUS.
           </p>
 
           <div class="cab-bars">
@@ -2237,7 +2457,7 @@ extra_head: |
         <h3>Por que a perda de seguimento na PrEP oral é tão alta no SUS</h3>
 
         <p>
-          O salto na cobertura protetora observado pela Fiocruz reflete barreiras estruturais e cotidianas. Mesmo com a oferta gratuita da PrEP oral nas modalidades diária e sob demanda, sustentar a profilaxia em comprimidos exige rotina, privacidade e acesso contínuo aos serviços. Dados do Painel PrEP do próprio Ministério da Saúde (atualizados até 12 de agosto de 2026) mostram que os mais jovens registram as maiores taxas de <strong>perda de seguimento e descontinuidade</strong> e são os menos representados entre os usuários ativos.
+          O salto na cobertura protetora observado pela Fiocruz reflete barreiras estruturais e cotidianas. Mesmo com a oferta gratuita da PrEP oral nas modalidades diária e sob demanda, sustentar a profilaxia em comprimidos exige rotina, privacidade e acesso contínuo aos serviços. Dados do Painel PrEP do próprio Ministério da Saúde (atualizados até 12 de agosto de 2026) mostram que pessoas mais jovens registram as maiores taxas de <strong>perda de seguimento e descontinuidade</strong> e compõem a menor parcela das pessoas em uso ativo da profilaxia.
         </p>
       </div>
 
@@ -2257,7 +2477,7 @@ extra_head: |
               <div class="cab-meter">
                 <div class="cab-meter-fill is-red" style="width: 80%;"></div>
               </div>
-              <p class="cab-bar-hint">Oito em cada dez adolescentes que iniciam a PrEP oral no SUS entram em perda de seguimento; essa faixa responde por apenas 0,1% dos usuários ativos.</p>
+              <p class="cab-bar-hint">Oito em cada dez adolescentes que iniciam a PrEP oral no SUS entram em perda de seguimento; essa faixa responde por apenas 0,1% das pessoas em uso ativo.</p>
             </div>
 
             <div>
@@ -2268,7 +2488,7 @@ extra_head: |
               <div class="cab-meter">
                 <div class="cab-meter-fill" style="width: 56%;"></div>
               </div>
-              <p class="cab-bar-hint">Mais da metade registra perda de seguimento durante o acompanhamento; o grupo representa 8,6% dos usuários ativos.</p>
+              <p class="cab-bar-hint">Mais da metade registra perda de seguimento durante o acompanhamento; o grupo representa 8,6% das pessoas em uso ativo.</p>
             </div>
           </div>
 
@@ -2622,7 +2842,7 @@ extra_head: |
                 Já tramita na Câmara o Projeto de Lei nº 418/2026, apresentado em 9 de fevereiro de 2026 pela deputada federal Duda Salabert (PDT-MG), que declara o lenacapavir (Gilead) de interesse público para licença compulsória.
               </p>
               <p>
-                A proposta dialoga com a campanha <strong>Vida Acima da Patente</strong>, que mobiliza organizações e cidadãos pelo acesso a preço justo às PrEPs de longa duração no SUS.
+                A proposta dialoga com a campanha <strong>Vida Acima da Patente</strong>, que mobiliza organizações e pessoas cidadãs pelo acesso a preço justo às PrEPs de longa duração no SUS.
               </p>
               <ul class="cab-list">
                 <li><strong>Inclusão do cabotegravir:</strong> reivindicamos incluir também o cabotegravir (GSK/ViiV Healthcare) no texto do PL nº 418/2026, já que ele está mais avançado na avaliação regulatória do SUS.</li>
@@ -2655,7 +2875,7 @@ extra_head: |
 
           <pre id="cab-email-text" class="cab-email-pre">Prezadas autoridades do Ministério da Saúde e da Secretaria de Ciência, Tecnologia e Inovação em Saúde (SCTIE/MS),
 
-Escrevo como cidadão(ã) para cobrar o cumprimento integral da Recomendação nº 34/2026 expedida pelo Ministério Público Federal no Procedimento Preparatório nº 1.16.000.004506/2026-10 (PR/DF) e manifestar preocupação com a recomendação de não incorporação do cabotegravir injetável (PrEP de longa duração) aprovada na 32ª Reunião Extraordinária da Conitec, em 23 de novembro de 2026.
+Escrevo como pessoa cidadã para cobrar o cumprimento integral da Recomendação nº 34/2026 expedida pelo Ministério Público Federal no Procedimento Preparatório nº 1.16.000.004506/2026-10 (PR/DF) e manifestar preocupação com a recomendação de não incorporação do cabotegravir injetável (PrEP de longa duração) aprovada na 32ª Reunião Extraordinária da Conitec, em 23 de novembro de 2026.
 
 O medicamento demonstrou superioridade clínica nos ensaios comparativos com a PrEP oral diária, alcançou 90,8% dos dias com cobertura protetora no estudo ImPrEP CAB Brasil (Fiocruz / The Lancet HIV), foi considerado custo-efetivo pelo parecer do NATS (R$ 20.735 por QALY, quase metade do limiar do SUS) e recebeu amplo apoio na Consulta Pública nº 76/2026 (4.226 contribuições válidas).
 
@@ -2938,12 +3158,15 @@ Atenciosamente,
     if (!stickyMobileBar) return;
     const mb = document.getElementById('cab-share-modal');
     const modalOpen = !!(mb && mb.classList.contains('is-open'));
-    if (formInView || heroCtaInView || modalOpen) {
+    const embargoLocked = document.documentElement.classList.contains('cab-embargo-locked');
+    if (formInView || heroCtaInView || modalOpen || embargoLocked) {
       stickyMobileBar.classList.add('is-hidden');
     } else {
       stickyMobileBar.classList.remove('is-hidden');
     }
   }
+
+  window.addEventListener('cab:embargo-unlocked', syncStickyMobileBar);
 
   if (stickyMobileBar && 'IntersectionObserver' in window) {
     if (formCardEl) {

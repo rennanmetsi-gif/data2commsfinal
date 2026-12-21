@@ -463,6 +463,102 @@ extra_head: |
     .mpox-badge-ativa { background: #E0F2FE; color: #075985; border: 1px solid #7DD3FC; }
     .mpox-badge-mpf { background: #FEF3C7; color: #92400E; border: 1px solid #FCD34D; }
     .hidden-fields { display: none; }
+    .mpox-lai-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      margin-top: 0.45rem;
+      padding: 0.28rem 0.65rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--ink);
+      background: var(--green);
+      border: 1px solid #17191C;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+    .mpox-lai-btn:hover { opacity: 0.9; transform: translateY(-1px); }
+    .mpox-lai-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(3px);
+    }
+    .mpox-lai-modal.is-open { display: flex; }
+    .mpox-lai-dialog {
+      width: 100%;
+      max-width: 760px;
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      background: #fff;
+      color: var(--ink);
+      border-radius: 14px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      overflow: hidden;
+    }
+    .mpox-lai-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.15rem 1.35rem;
+      background: #17191C;
+      color: #fff;
+    }
+    .mpox-lai-head h4 {
+      margin: 0.3rem 0 0;
+      font-size: 1.05rem;
+      line-height: 1.35;
+      color: #fff;
+    }
+    .mpox-lai-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem 1rem;
+      padding: 0.75rem 1.35rem;
+      background: #F4F5F2;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.83rem;
+      color: var(--gray-600);
+    }
+    .mpox-lai-close {
+      background: transparent;
+      border: 1px solid rgba(255,255,255,0.28);
+      color: #fff;
+      border-radius: 8px;
+      width: 34px;
+      height: 34px;
+      font-size: 1.25rem;
+      line-height: 1;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .mpox-lai-close:hover { background: rgba(255,255,255,0.12); }
+    .mpox-lai-body {
+      padding: 1.25rem 1.35rem;
+      overflow-y: auto;
+      font-size: 0.94rem;
+      line-height: 1.65;
+      white-space: pre-wrap;
+      color: var(--ink-soft);
+    }
+    .mpox-lai-foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.9rem 1.35rem;
+      border-top: 1px solid var(--line);
+      background: #FAFAF8;
+    }
     @media print {
       .site-header, .site-footer, .mpox-subnav, .reading-progress, #assinar, #sugerir-edicao, .no-print { display: none !important; }
       body { background: #fff !important; color: #000 !important; font-size: 10.5pt; }
@@ -626,49 +722,49 @@ extra_head: |
           </thead>
           <tbody>
             <tr>
-              <td><a href="https://informabr.cgu.gov.br/cidadao/pedido/25072082986202652" target="_blank" rel="noopener"><strong>25072.082986/2026-52</strong></a></td>
+              <td><strong>25072.082986/2026-52</strong><br><button type="button" class="mpox-lai-btn no-print" data-lai-id="lai1">Ler na íntegra</button></td>
               <td><strong>MS</strong> (SVSA / DPNI / DLOG)</td>
               <td>Documento concretizado do pedido de <strong>127.000 doses</strong> + lote de <strong>25.000 doses</strong>; notas técnicas de demanda 2023–2026 (foco em 2025); requisições à OPAS e limites de oferta; compra direta; execução financeira e valor unitário.</td>
               <td>11/01/2027</td>
             </tr>
             <tr>
-              <td><a href="https://informabr.cgu.gov.br/cidadao/pedido/25072082987202605" target="_blank" rel="noopener"><strong>25072.082987/2026-05</strong></a></td>
+              <td><strong>25072.082987/2026-05</strong><br><button type="button" class="mpox-lai-btn no-print" data-lai-id="lai2">Ler na íntegra</button></td>
               <td><strong>MS</strong> (SVSA / DATHI / DEMSP)</td>
               <td>Parecer técnico de desativação do <strong>COE-Mpox</strong> (Portaria nº 7.264/2025), atas e plano de transição para a rotina, hiato de 18 meses no DOU e critérios/atas da <strong>Sala de Situação</strong> (Portaria nº 12.683/2026).</td>
               <td>11/01/2027</td>
             </tr>
             <tr>
-              <td><a href="https://informabr.cgu.gov.br/cidadao/pedido/25072082988202641" target="_blank" rel="noopener"><strong>25072.082988/2026-41</strong></a></td>
+              <td><strong>25072.082988/2026-41</strong><br><button type="button" class="mpox-lai-btn no-print" data-lai-id="lai3">Ler na íntegra</button></td>
               <td><strong>MS</strong> (SVSA / DPNI / CTAI)</td>
               <td>Dados agregados 2023–2026 com datas de envios/disparos/perdas/devoluções por UF/ano (D1, D2, PEP, cobertura — LGPD e Lei nº 14.289/2022); avaliações encerradas da <strong>CTAI</strong> sobre <strong>LC16m8</strong>; memórias técnicas das NTs 403 e 493/2026.</td>
               <td>11/01/2027</td>
             </tr>
             <tr>
-              <td><a href="https://informabr.cgu.gov.br/cidadao/pedido/25072082989202696" target="_blank" rel="noopener"><strong>25072.082989/2026-96</strong></a></td>
+              <td><strong>25072.082989/2026-96</strong><br><button type="button" class="mpox-lai-btn no-print" data-lai-id="lai4">Ler na íntegra</button></td>
               <td><strong>MS</strong> (SCTIE / CONITEC)</td>
               <td>Estudos, demandas internas ou pareceres concluídos sobre viabilidade de submissão da <strong>MVA-BN</strong> à CONITEC (art. 19-T) ou manutenção da compra via OPAS no orçamento de 2027 (Ação 20YE / LOA 2027).</td>
               <td>11/01/2027</td>
             </tr>
             <tr>
-              <td><a href="https://informabr.cgu.gov.br/cidadao/pedido/25072082990202611" target="_blank" rel="noopener"><strong>25072.082990/2026-11</strong></a></td>
+              <td><strong>25072.082990/2026-11</strong><br><button type="button" class="mpox-lai-btn no-print" data-lai-id="lai5">Ler na íntegra</button></td>
               <td><strong>ANVISA</strong></td>
               <td>Pedidos de registro, uso emergencial ou pré-submissão de <strong>MVA-BN</strong> e <strong>LC16m8</strong> (2022–2026); relação de dispensas excepcionais (datas, quantitativos, validade e devoluções); estágio público de eventual submissão clínica nacional.</td>
               <td>11/01/2027</td>
             </tr>
             <tr>
-              <td><a href="https://informabr.cgu.gov.br/cidadao/pedido/25072082991202665" target="_blank" rel="noopener"><strong>25072.082991/2026-65</strong></a></td>
+              <td><strong>25072.082991/2026-65</strong><br><button type="button" class="mpox-lai-btn no-print" data-lai-id="lai6">Ler na íntegra</button></td>
               <td><strong>FIOCRUZ</strong> (Bio-Manguinhos)</td>
               <td>Vacina nacional contra mpox (Bio-Manguinhos + CTVacinas): planos de trabalho públicos, TEDs/convênios, valores globais executados (com datas de repasses/devoluções) e cronograma público de submissão clínica.</td>
               <td>11/01/2027</td>
             </tr>
             <tr>
-              <td><a href="https://informabr.cgu.gov.br/cidadao/pedido/23546177982202611" target="_blank" rel="noopener"><strong>23546.177982/2026-11</strong></a></td>
+              <td><strong>23546.177982/2026-11</strong><br><button type="button" class="mpox-lai-btn no-print" data-lai-id="lai7">Ler na íntegra</button></td>
               <td><strong>UFMG</strong> (CTVacinas)</td>
               <td>Vacina nacional contra mpox (CTVacinas/UFMG + Bio-Manguinhos): planos de trabalho públicos, fomento, valores globais executados (com datas de repasses/devoluções) e estágio/cronograma público clínico.</td>
               <td>11/01/2027</td>
             </tr>
             <tr>
-              <td><a href="https://informabr.cgu.gov.br/cidadao/pedido/01233000497202632" target="_blank" rel="noopener"><strong>01233.000497/2026-32</strong></a></td>
+              <td><strong>01233.000497/2026-32</strong><br><button type="button" class="mpox-lai-btn no-print" data-lai-id="lai8">Ler na íntegra</button></td>
               <td><strong>FINEP</strong> (FNDCT)</td>
               <td>Fomento público à vacina nacional / Centro Nacional de Vacinas (UFMG/Fiocruz): instrumentos públicos, valores contratados/liberados/executados (com datas e devoluções de saldo) e marcos públicos.</td>
               <td>11/01/2027</td>
@@ -1717,5 +1813,83 @@ extra_head: |
       editErr.classList.add('is-visible');
     }
   });
+})();
+</script>
+
+<!-- MODAL / POP-UP COM ÍNTEGRA DOS 8 PEDIDOS LAI -->
+<div id="mpoxLaiModal" class="mpox-lai-modal no-print" role="dialog" aria-modal="true" aria-labelledby="mpoxLaiModalTitle" aria-hidden="true">
+  <div class="mpox-lai-dialog">
+    <div class="mpox-lai-head">
+      <div>
+        <span id="mpoxLaiModalNup" class="mpox-status-badge mpox-badge-lai" style="margin:0;"></span>
+        <h4 id="mpoxLaiModalTitle"></h4>
+      </div>
+      <button type="button" id="mpoxLaiCloseTop" class="mpox-lai-close" aria-label="Fechar pop-up">&times;</button>
+    </div>
+    <div id="mpoxLaiModalMeta" class="mpox-lai-meta"></div>
+    <div id="mpoxLaiModalBody" class="mpox-lai-body"></div>
+    <div class="mpox-lai-foot">
+      <button type="button" id="mpoxLaiCopyBtn" class="btn btn-outline" style="padding:0.45rem 0.9rem;font-size:0.85rem;">Copiar íntegra do pedido</button>
+      <button type="button" id="mpoxLaiCloseBot" class="btn btn-dark" style="padding:0.45rem 1rem;font-size:0.85rem;">Fechar</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  const LAI_RECORDS = {"lai1": {"nup": "25072.082986/2026-52", "orgao": "MS – Ministério da Saúde (SVSA / DPNI / DLOG-SE)", "data": "20/12/2026 · 08h13 (BRT)", "prazo": "11/01/2027", "titulo": "Compras 2023–2026, pedido concretizado de 127.000 doses, lote de 25.000 doses e OPAS", "texto": "Com fundamento na Lei nº 12.527/2011 (Lei de Acesso à Informação — LAI), solicito acesso aos seguintes documentos administrativos já produzidos e concretizados, no período de 1º de janeiro de 2023 a 20 de dezembro de 2026, relativos à aquisição da vacina contra a mpox (MVA-BN / Jynneos / Imvanex) no âmbito da SVSA, do DPNI e do DLOG/SE:\n\n1) Pedido recente de 127.000 doses e lote de 25.000 doses (novembro–dezembro de 2026): cópia dos documentos já formalizados/concretizados referentes à solicitação de aquisição de 127.000 doses adicionais da vacina contra mpox via Fundo Rotatório da OPAS (com previsão de entregas a partir de janeiro de 2027), bem como do lote de 25.000 doses cuja distribuição iniciou-se em 18 de dezembro de 2026 — incluindo ofício/requisição formal encaminhada à OPAS, eventual carta de compra/aceite, documento com a sinalização de disponibilidade da OPAS/fabricante e cronograma de entrega já registrado;\n\n2) Histórico de demanda e compras de 2023 a 2026 (especialmente 2025): relação consolidada e cópia das notas técnicas de demanda (distintas das notas técnicas operacionais de vacinação já publicadas, como as NTs Conjuntas nº 403/2026 e nº 493/2026) que embasaram os pedidos de aquisição ano a ano (2023, 2024, 2025 e 2026);\n\n3) Requisições à OPAS e limites de oferta (2023–2026): cópias dos ofícios, requisições formais, cartas de compra e eventuais instrumentos de cooperação encaminhados ao Fundo Rotatório da OPAS em cada ano — bem como eventuais comunicações formais registradas pela OPAS indicando limites de oferta, cotas ou indisponibilidade de doses, com atenção especial ao exercício de 2025;\n\n4) Outras vias de aquisição: confirmação objetiva sobre a existência de registros concluídos de tentativas de compra direta com a fabricante (Bavarian Nordic) ou de pedidos de doação/realocação internacional no período de 2023 a 2026;\n\n5) Execução financeira (2023–2026): valores empenhados, liquidados e pagos por exercício referentes às aquisições de vacinas contra mpox, bem como o valor unitário efetivamente pago por dose/frasco via Fundo Rotatório da OPAS quando já consolidado.\n\nRessalto que o pedido alcança documentos já produzidos e atos já formalizados. Caso algum documento ou trecho específico esteja sujeito a restrição temporária (documento preparatório, art. 7º, § 3º) ou a hipótese legal específica de sigilo (arts. 22 e 23 da LAI), solicito expressamente o acesso parcial com tarjamento estrito dos trechos protegidos e a justificativa fundamentada com indicação expressa da base legal para cada recusa parcial ou integral, nos termos do art. 7º, § 2º, e do art. 11, § 4º, da Lei nº 12.527/2011."}, "lai2": {"nup": "25072.082987/2026-05", "orgao": "MS – Ministério da Saúde (SVSA / DATHI / DEMSP)", "data": "20/12/2026 · 08h14 (BRT)", "prazo": "11/01/2027", "titulo": "Desativação do COE-Mpox (Portaria nº 7.264/2025), plano de transição e Sala de Situação", "texto": "Com fundamento na Lei nº 12.527/2011 (LAI), solicito acesso aos seguintes documentos já produzidos no âmbito da Secretaria de Vigilância em Saúde e Ambiente (SVSA/MS — DATHI e DEMSP):\n\n1) Parecer técnico de desativação do COE-Mpox: cópia integral da nota técnica, parecer técnico ou despacho fundamentado que embasou a desativação do Centro de Operações de Emergências em Saúde Pública para Mpox (COE-Mpox), formalizada pela Portaria GM/MS nº 7.264/2025 (junho de 2025), incluindo os critérios epidemiológicos e operacionais utilizados — considerando que a emergência internacional da OMS ainda vigorava à época e que, embora uma estrutura de emergência possa ser encerrada diante da queda da curva quando a rotina sustenta a prevenção, o Painel Mpox registrou circulação contínua em 2025 (~697 casos no 1º semestre e ~430 no 2º semestre, somando 1.127 confirmados e prováveis, sendo 1.081 confirmados);\n\n2) Atas e plano de transição do COE-Mpox: cópias das atas já aprovadas e concluídas das reuniões do COE-Mpox durante sua vigência (agosto de 2024 a junho de 2025), com datas discriminadas de reuniões, envios e aprovações, bem como eventual plano ou documento de transição das ações de vigilância e imunização para a rotina do SUS;\n\n3) Período intermediário (junho de 2025 a 10 de dezembro de 2026) e Sala de Situação Nacional: indicação objetiva sobre eventuais atos normativos, comitês ou instâncias extraordinárias de coordenação dedicadas à mpox no período de 18 meses entre a Portaria nº 7.264/2025 e a Portaria GM/MS nº 12.683/2026 (DOU de 10/12/2026), os critérios técnicos registrados para a opção pelo formato de Sala de Situação em vez da reativação de um COE, e cópias de eventuais atas ou deliberações já aprovadas pela nova Sala até a data deste protocolo.\n\nRessalto que este pedido alcança documentos já produzidos e atos já formalizados, solicitando sempre as datas discriminadas de envios, protocolos, disparos, respostas e eventuais devoluções ou cancelamentos, quando houver. Caso algum documento ou trecho específico esteja sujeito a restrição temporária (documento preparatório, art. 7º, § 3º) ou a hipótese legal específica de sigilo (arts. 22 e 23 da Lei nº 12.527/2011), solicito expressamente o acesso parcial com tarjamento estrito dos trechos protegidos e a justificativa fundamentada com indicação expressa da base legal para cada recusa parcial ou integral, nos termos do art. 7º, § 2º, e do art. 11, § 4º, da Lei nº 12.527/2011."}, "lai3": {"nup": "25072.082988/2026-41", "orgao": "MS – Ministério da Saúde (SVSA / DPNI / DATHI / CTAI)", "data": "20/12/2026 · 08h16 (BRT)", "prazo": "11/01/2027", "titulo": "Dados agregados 2023–2026 (envios/disparos/devoluções/perdas), CTAI sobre LC16m8 e NTs 403/493", "texto": "Com fundamento na Lei nº 12.527/2011 (LAI), solicito acesso às seguintes informações e levantamentos já produzidos no âmbito da SVSA, do DPNI, do DATHI e da Câmara Técnica de Assessoramento em Imunização (CTAI/MS), referentes ao período de 2023 a 20 de dezembro de 2026:\n\n1) Dados agregados de distribuição, aplicação, perdas e devoluções (2023–2026): relatórios ou planilhas já consolidados (em formato aberto, como CSV/XLSX ou PDF) contendo, em números estritamente agregados e anonimizados por unidade da federação e ano, com datas discriminadas de envios/disparos às UFs e eventuais devoluções, remanejamentos ou perdas técnicas por vencimento: total de doses distribuídas, doses aplicadas como 1ª dose (D1), esquema completo (D2) e profilaxia pós-exposição (PEP), bem como eventuais estimativas já produzidas da população prioritária elegível e taxa de cobertura por categoria — sem qualquer dado individualizado, em integral respeito à LGPD (Lei nº 13.709/2018) e à Lei nº 14.289/2022;\n\n2) Avaliações sobre a vacina japonesa LC16m8 (KM Biologics): cópias de eventuais pareceres, notas técnicas, atas ou avaliações já encerradas no âmbito da CTAI/MS ou do DPNI sobre essa alternativa (com datas de protocolo, análise e eventuais devoluções/arquivamentos), bem como confirmação objetiva sobre o estágio atual de avaliação técnica;\n\n3) Notas Técnicas Conjuntas nº 403/2026 e nº 493/2026: cópia de eventuais estudos ou memórias técnicas já concluídas que embasaram os critérios de escalonamento e a regra dos 15 dias pós-descongelamento.\n\nRessalto que este pedido alcança documentos já produzidos e atos já formalizados, solicitando sempre as datas discriminadas de envios, protocolos, disparos, respostas e eventuais devoluções ou cancelamentos, quando houver. Caso algum documento ou trecho específico esteja sujeito a restrição temporária (documento preparatório, art. 7º, § 3º) ou a hipótese legal específica de sigilo (arts. 22 e 23 da Lei nº 12.527/2011), solicito expressamente o acesso parcial com tarjamento estrito dos trechos protegidos e a justificativa fundamentada com indicação expressa da base legal para cada recusa parcial ou integral, nos termos do art. 7º, § 2º, e do art. 11, § 4º, da Lei nº 12.527/2011."}, "lai4": {"nup": "25072.082989/2026-96", "orgao": "MS – Ministério da Saúde (SCTIE / DGITS / CONITEC)", "data": "20/12/2026 · 08h16 (BRT)", "prazo": "11/01/2027", "titulo": "Estudos concluídos na SCTIE/CONITEC sobre incorporação ou compra contínua em 2027", "texto": "Com fundamento na Lei nº 12.527/2011 (LAI), solicito à Secretaria de Ciência, Tecnologia e Inovação em Saúde (SCTIE/MS) e à Secretaria-Executiva da CONITEC (DGITS/SCTIE):\n\n1) Confirmação objetiva sobre a existência ou inexistência, entre 2023 e 20 de dezembro de 2026, de demanda interna, nota técnica, estudo técnico, análise de impacto orçamentário ou parecer já concluído avaliando a viabilidade técnica, econômica e jurídica de submeter a vacina contra mpox (MVA-BN) à CONITEC — considerando a ausência de registro comercial na Anvisa (art. 19-T da Lei nº 8.080/1990), o regime de compra excepcional via organismos multilaterais (art. 8º, § 5º, da Lei nº 9.782/1999) e o prazo legal de 180 dias previsto no art. 25 do Decreto nº 7.646/2011;\n\n2) Caso exista nota técnica, parecer ou estudo já concluído — seja recomendando avaliação na CONITEC ou concluindo pela manutenção do modelo atual de aquisição excepcional via Fundo Rotatório da OPAS no orçamento de 2027 (Ação 20YE / LOA 2027) —, solicito cópia do respectivo documento, com datas discriminadas de protocolo, tramitação, despachos e eventuais devoluções ou arquivamentos.\n\nRessalto que este pedido alcança documentos já produzidos e atos já formalizados, solicitando sempre as datas discriminadas de envios, protocolos, disparos, respostas e eventuais devoluções ou cancelamentos, quando houver. Caso algum documento ou trecho específico esteja sujeito a restrição temporária (documento preparatório, art. 7º, § 3º) ou a hipótese legal específica de sigilo (arts. 22 e 23 da Lei nº 12.527/2011), solicito expressamente o acesso parcial com tarjamento estrito dos trechos protegidos e a justificativa fundamentada com indicação expressa da base legal para cada recusa parcial ou integral, nos termos do art. 7º, § 2º, e do art. 11, § 4º, da Lei nº 12.527/2011."}, "lai5": {"nup": "25072.082990/2026-11", "orgao": "ANVISA – Agência Nacional de Vigilância Sanitária", "data": "20/12/2026 · 08h16 (BRT)", "prazo": "11/01/2027", "titulo": "Registro sanitário, dispensas excepcionais (2022–2026) e submissão clínica da vacina nacional", "texto": "Com fundamento na Lei nº 12.527/2011 (LAI), solicito à Agência Nacional de Vigilância Sanitária (Anvisa) as seguintes informações objetivas já consolidadas:\n\n1) Pedidos de registro, uso emergencial ou pré-submissão (2022 a 20 de dezembro de 2026): confirmação sobre a existência ou inexistência de pedido de registro sanitário definitivo, autorização temporária de uso emergencial ou reunião de pré-submissão para: (a) a vacina MVA-BN (Bavarian Nordic); e (b) a vacina LC16m8 (KM Biologics), com datas discriminadas de protocolo, exigências, eventuais devoluções/desistências ou decisões concluídas;\n\n2) Dispensas e autorizações excepcionais de importação (2022–2026): relação consolidada das autorizações/dispensas excepcionais concedidas ao Ministério da Saúde para importação de vacinas contra mpox no período, contendo número do processo/ato, data do pedido, data da autorização, quantitativo autorizado, validade remanescente quando registrada e eventuais devoluções ou cancelamentos;\n\n3) Vacina nacional contra mpox (UFMG / Fiocruz): confirmação objetiva sobre o estágio público atual (caso já haja protocolo formal) de submissão de dossiê de desenvolvimento clínico (DDCM) ou autorização para estudos clínicos em humanos, respeitando integralmente a confidencialidade de dados proprietários e industriais (art. 22 da LAI).\n\nRessalto que este pedido alcança documentos já produzidos e atos já formalizados, solicitando sempre as datas discriminadas de envios, protocolos, disparos, respostas e eventuais devoluções ou cancelamentos, quando houver. Caso algum documento ou trecho específico esteja sujeito a restrição temporária (documento preparatório, art. 7º, § 3º) ou a hipótese legal específica de sigilo (arts. 22 e 23 da Lei nº 12.527/2011), solicito expressamente o acesso parcial com tarjamento estrito dos trechos protegidos e a justificativa fundamentada com indicação expressa da base legal para cada recusa parcial ou integral, nos termos do art. 7º, § 2º, e do art. 11, § 4º, da Lei nº 12.527/2011."}, "lai6": {"nup": "25072.082991/2026-65", "orgao": "FIOCRUZ – Fundação Oswaldo Cruz (Bio-Manguinhos)", "data": "20/12/2026 · 08h16 (BRT)", "prazo": "11/01/2027", "titulo": "Vacina nacional contra mpox (Bio-Manguinhos): planos públicos, execução e marcos clínicos", "texto": "Com fundamento na Lei nº 12.527/2011 (LAI), solicito à Fundação Oswaldo Cruz (Fiocruz / Bio-Manguinhos) informações públicas já consolidadas sobre o projeto de desenvolvimento da vacina nacional contra a mpox (parceria Bio-Manguinhos/Fiocruz e CTVacinas/UFMG), sem exigir recortes contábeis inexistentes quando a estrutura ou os repasses forem compartilhados com outras pesquisas:\n\n1) Cópias ou links oficiais dos planos de trabalho públicos, termos de execução descentralizada (TEDs), convênios ou instrumentos de fomento vigentes vinculados ao projeto;\n\n2) Valores globais previstos e efetivamente executados/repassados até 20 de dezembro de 2026 (com datas discriminadas de celebração, repasses, execuções e eventuais devoluções de saldo, indicando o recorte disponível);\n\n3) Estágio público atual do desenvolvimento (escalonamento em boas práticas de fabricação / fase pré-clínica) e eventual cronograma público previsto para submissão de pedido de estudos clínicos em humanos à Anvisa, resguardados eventuais segredos industriais ou dados sob propriedade intelectual (art. 22 da LAI).\n\nRessalto que este pedido alcança documentos já produzidos e atos já formalizados, solicitando sempre as datas discriminadas de envios, protocolos, disparos, respostas e eventuais devoluções ou cancelamentos, quando houver. Caso algum documento ou trecho específico esteja sujeito a restrição temporária (documento preparatório, art. 7º, § 3º) ou a hipótese legal específica de sigilo (arts. 22 e 23 da Lei nº 12.527/2011), solicito expressamente o acesso parcial com tarjamento estrito dos trechos protegidos e a justificativa fundamentada com indicação expressa da base legal para cada recusa parcial ou integral, nos termos do art. 7º, § 2º, e do art. 11, § 4º, da Lei nº 12.527/2011."}, "lai7": {"nup": "23546.177982/2026-11", "orgao": "UFMG – Universidade Federal de Minas Gerais (CTVacinas)", "data": "20/12/2026 · 08h18 (BRT)", "prazo": "11/01/2027", "titulo": "Vacina nacional contra mpox (CTVacinas): planos públicos, execução e marcos clínicos", "texto": "Com fundamento na Lei nº 12.527/2011 (LAI), solicito à Universidade Federal de Minas Gerais (UFMG / CTVacinas) informações públicas já consolidadas sobre o projeto de desenvolvimento da vacina nacional contra a mpox (parceria CTVacinas/UFMG e Bio-Manguinhos/Fiocruz), sem exigir recortes contábeis inexistentes quando a estrutura ou os repasses forem compartilhados com outras pesquisas:\n\n1) Cópias ou links oficiais dos planos de trabalho públicos, termos de execução descentralizada (TEDs), convênios ou instrumentos de fomento vigentes vinculados ao projeto;\n\n2) Valores globais previstos e efetivamente executados/repassados até 20 de dezembro de 2026 (com datas discriminadas de celebração, repasses, execuções e eventuais devoluções de saldo, indicando o recorte disponível);\n\n3) Estágio público atual do desenvolvimento (escalonamento em boas práticas de fabricação / fase pré-clínica) e eventual cronograma público previsto para submissão de pedido de estudos clínicos em humanos à Anvisa, resguardados eventuais segredos industriais ou dados sob propriedade intelectual (art. 22 da LAI).\n\nRessalto que este pedido alcança documentos já produzidos e atos já formalizados, solicitando sempre as datas discriminadas de envios, protocolos, disparos, respostas e eventuais devoluções ou cancelamentos, quando houver. Caso algum documento ou trecho específico esteja sujeito a restrição temporária (documento preparatório, art. 7º, § 3º) ou a hipótese legal específica de sigilo (arts. 22 e 23 da Lei nº 12.527/2011), solicito expressamente o acesso parcial com tarjamento estrito dos trechos protegidos e a justificativa fundamentada com indicação expressa da base legal para cada recusa parcial ou integral, nos termos do art. 7º, § 2º, e do art. 11, § 4º, da Lei nº 12.527/2011."}, "lai8": {"nup": "01233.000497/2026-32", "orgao": "FINEP – Financiadora de Estudos e Projetos (FNDCT)", "data": "20/12/2026 · 08h17 (BRT)", "prazo": "11/01/2027", "titulo": "Fomento público (FNDCT) à vacina nacional contra mpox e Centro Nacional de Vacinas", "texto": "Com fundamento na Lei nº 12.527/2011 (LAI), solicito à Financiadora de Estudos e Projetos (Finep — Secretaria-Executiva do FNDCT) informações públicas já consolidadas sobre o fomento público ao projeto ou plataforma que inclui a vacina nacional contra a mpox (parceria CTVacinas/UFMG e Bio-Manguinhos/Fiocruz), sem exigir recortes contábeis inexistentes quando os recursos integrarem plataformas compartilhadas:\n\n1) Cópias ou links oficiais dos instrumentos de fomento, convênios ou planos de trabalho públicos vigentes que contemplem a vacina nacional contra mpox ou a plataforma do Centro Nacional de Vacinas;\n\n2) Valores globais contratados, liberados e executados até 20 de dezembro de 2026, com datas discriminadas de assinatura, liberações/repasses, prestações de contas e eventuais devoluções de saldo;\n\n3) Marcos públicos de entrega registrados no acompanhamento dos instrumentos, resguardados eventuais segredos industriais ou dados protegidos por propriedade intelectual (art. 22 da LAI).\n\nRessalto que este pedido alcança documentos já produzidos e atos já formalizados, solicitando sempre as datas discriminadas de envios, protocolos, disparos, respostas e eventuais devoluções ou cancelamentos, quando houver. Caso algum documento ou trecho específico esteja sujeito a restrição temporária (documento preparatório, art. 7º, § 3º) ou a hipótese legal específica de sigilo (arts. 22 e 23 da Lei nº 12.527/2011), solicito expressamente o acesso parcial com tarjamento estrito dos trechos protegidos e a justificativa fundamentada com indicação expressa da base legal para cada recusa parcial ou integral, nos termos do art. 7º, § 2º, e do art. 11, § 4º, da Lei nº 12.527/2011."}};
+  const modal = document.getElementById('mpoxLaiModal');
+  const elNup = document.getElementById('mpoxLaiModalNup');
+  const elTitle = document.getElementById('mpoxLaiModalTitle');
+  const elMeta = document.getElementById('mpoxLaiModalMeta');
+  const elBody = document.getElementById('mpoxLaiModalBody');
+  const btnCopy = document.getElementById('mpoxLaiCopyBtn');
+  const btnCloseTop = document.getElementById('mpoxLaiCloseTop');
+  const btnCloseBot = document.getElementById('mpoxLaiCloseBot');
+  let currentText = '';
+
+  function openLai(id) {
+    const rec = LAI_RECORDS[id];
+    if (!rec || !modal) return;
+    elNup.textContent = 'NUP ' + rec.nup;
+    elTitle.textContent = rec.titulo;
+    elMeta.innerHTML = '<span><strong>Órgão:</strong> ' + rec.orgao + '</span><span><strong>Protocolado em:</strong> ' + rec.data + '</span><span><strong>Prazo legal:</strong> ' + rec.prazo + '</span>';
+    elBody.textContent = rec.texto;
+    currentText = 'PROTOCOLO LAI (Informa.BR/CGU): ' + rec.nup + '\nÓRGÃO: ' + rec.orgao + '\nDATA: ' + rec.data + '\nPRAZO LEGAL: ' + rec.prazo + '\n\n' + rec.texto;
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLai() {
+    if (!modal) return;
+    modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('[data-lai-id]').forEach(btn => {
+    btn.addEventListener('click', () => openLai(btn.getAttribute('data-lai-id')));
+  });
+  if (btnCloseTop) btnCloseTop.addEventListener('click', closeLai);
+  if (btnCloseBot) btnCloseBot.addEventListener('click', closeLai);
+  if (modal) {
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeLai();
+    });
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && modal && modal.classList.contains('is-open')) closeLai();
+  });
+  if (btnCopy) {
+    btnCopy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(currentText);
+        btnCopy.textContent = 'Íntegra copiada!';
+        setTimeout(() => { btnCopy.textContent = 'Copiar íntegra do pedido'; }, 2400);
+      } catch (_) {}
+    });
+  }
 })();
 </script>

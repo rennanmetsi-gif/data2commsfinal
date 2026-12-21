@@ -1,18 +1,59 @@
-# Leitores de prévia de links do Instagram, Facebook e Messenger
+# Bloqueio temporário durante embargo de /cabotegravir/ (até 22/12/2026 às 12h BRT)
+User-agent: GPTBot
+Disallow: /cabotegravir/
+
+User-agent: OAI-SearchBot
+Disallow: /cabotegravir/
+
+User-agent: ChatGPT-User
+Disallow: /cabotegravir/
+
+User-agent: ClaudeBot
+Disallow: /cabotegravir/
+
+User-agent: Claude-Web
+Disallow: /cabotegravir/
+
+User-agent: anthropic-ai
+Disallow: /cabotegravir/
+
+User-agent: PerplexityBot
+Disallow: /cabotegravir/
+
+User-agent: Google-Extended
+Disallow: /cabotegravir/
+
+User-agent: CCBot
+Disallow: /cabotegravir/
+
+User-agent: Bytespider
+Disallow: /cabotegravir/
+
+User-agent: Applebot-Extended
+Disallow: /cabotegravir/
+
+User-agent: Amazonbot
+Disallow: /cabotegravir/
+
 User-agent: facebookexternalhit
+Disallow: /cabotegravir/
 Allow: /
 
 User-agent: Facebot
+Disallow: /cabotegravir/
 Allow: /
 
 User-agent: meta-externalagent
+Disallow: /cabotegravir/
 Allow: /
 
 User-agent: Meta-ExternalFetcher
+Disallow: /cabotegravir/
 Allow: /
 
 User-agent: *
 Allow: /
 Disallow: /admin/
+Disallow: /cabotegravir/
 
 Sitemap: https://data2comms.com.br/sitemap.xml

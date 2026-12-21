@@ -4,130 +4,110 @@ layout: default
 nav_active: mpox
 reading_progress: true
 og_type: article
-date: 2026-12-20 10:55:00 -0300
-seo_title: "Dossiê Mpox (2022–2026) · Atualização 20/12: 8 Protocolos LAI, NT 493/2026, Bavarian Nordic e MPF | História LGBTI+ e data2comms"
-social_title: "Dossiê Mpox — Atualização 20/12/2026: 8 NUPs na LAI, 127 mil doses, NT 493 e MPF"
-description: "Auditoria documental independente do História LGBTI+ e data2comms atualizada em 20/12/2026 (10h55 BRT): 8 pedidos oficiais protocolados no Informa.BR/CGU (prazo 11/01/2027), 2ª atualização no IC do MPF, NT Conjunta nº 493/2026, 127 mil doses via OPAS, nota pública da Bavarian Nordic e impactos socioeconômicos."
+date: 2026-12-21 09:40:00 -0300
+seo_title: "Vacinas contra mpox no Brasil (2022–2026): investigação documental, pedidos na LAI e MPF | História LGBTI+ e data2comms"
+social_title: "Vacinas contra mpox no Brasil: o que falta explicar de 2023 a 2026"
+description: "Reportagem e dossiê documental do História LGBTI+ e data2comms sobre compras, estoques, governança e impactos sociais da mpox no Brasil (2022–2026), com íntegra dos pedidos na LAI e acompanhamento no MPF."
 extra_head: |
   <style>
-    .mpox-presenters {
-      font-size: 0.96rem;
-      font-weight: 500;
-      color: var(--gray-600);
-      margin: 0 0 1rem;
-      max-width: 860px;
-      line-height: 1.55;
-    }
-    .mpox-presenters strong { color: var(--ink); }
-    .mpox-meta-bar {
+    .mpox-kicker {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.5rem 1.25rem;
+      align-items: center;
+      gap: 0.5rem 1rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--gray-600);
+      margin-bottom: 1rem;
+    }
+    .mpox-kicker .dot { color: var(--gray-400); }
+    .mpox-byline {
       margin-top: 1.5rem;
-      padding-top: 1.25rem;
+      padding-top: 1.15rem;
       border-top: 1px solid var(--line);
-      font-size: 0.84rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem 1.5rem;
+      font-size: 0.9rem;
       color: var(--gray-600);
     }
-    .mpox-meta-bar strong { color: var(--ink); }
-    .mpox-kpi-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1rem;
-      margin-top: 2.25rem;
-    }
-    @media (min-width: 640px) {
-      .mpox-kpi-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (min-width: 1024px) {
-      .mpox-kpi-grid { grid-template-columns: repeat(4, 1fr); }
-    }
-    .mpox-kpi {
-      background: var(--white);
-      border: 1px solid var(--line);
-      border-radius: var(--r-md);
-      padding: 1.35rem 1.4rem;
-      box-shadow: var(--shadow-xs);
-    }
-    .mpox-kpi-val {
-      font-size: clamp(1.75rem, 2.5vw, 2.2rem);
-      font-weight: 800;
-      letter-spacing: -0.04em;
-      line-height: 1.05;
-      color: var(--ink);
-      margin-bottom: 0.45rem;
-    }
-    .mpox-kpi-val mark {
-      background: var(--green);
-      color: var(--ink);
-      padding: 0 0.22rem;
-      border-radius: 4px;
-    }
-    .mpox-kpi-label {
-      font-size: 0.84rem;
-      line-height: 1.48;
-      color: var(--gray-600);
-      margin: 0;
-    }
+    .mpox-byline strong { color: var(--ink); }
     .mpox-subnav {
       position: sticky;
-      top: 76px;
-      z-index: 95;
+      top: 72px;
+      z-index: 30;
       background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(8px);
+      border-top: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
     }
     .mpox-subnav-inner {
       display: flex;
-      align-items: center;
-      gap: 0.4rem;
+      gap: 0.25rem;
       overflow-x: auto;
       padding: 0.7rem 0;
       scrollbar-width: none;
     }
     .mpox-subnav-inner::-webkit-scrollbar { display: none; }
-    .mpox-pill {
-      display: inline-flex;
-      align-items: center;
-      white-space: nowrap;
-      padding: 0.46rem 0.82rem;
-      border-radius: var(--r-sm);
-      border: 1px solid var(--line);
-      background: var(--paper);
-      font-size: 0.81rem;
-      font-weight: 500;
-      color: var(--gray-600);
-      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
-    }
-    .mpox-pill:hover {
-      background: var(--gray-100);
-      color: var(--ink);
-      border-color: var(--line-strong);
-    }
-    .mpox-pill-cta {
-      background: var(--green);
-      border-color: var(--ink);
-      color: var(--ink);
+    .mpox-nav-link {
+      flex-shrink: 0;
+      padding: 0.35rem 0.75rem;
+      font-size: 0.84rem;
       font-weight: 600;
+      color: var(--gray-600);
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.15s ease, color 0.15s ease;
     }
-    .mpox-pill-cta:hover {
-      background: var(--ink);
-      color: var(--white);
-    }
-    .mpox-section {
-      padding: 4.25rem 0;
+    .mpox-nav-link:hover { background: #F1F2EE; color: var(--ink); }
+    .mpox-nav-link.is-primary { background: #17191C; color: #fff; }
+    .mpox-article-section {
+      padding: 3.5rem 0;
       border-bottom: 1px solid var(--line);
-      scroll-margin-top: 138px;
+      scroll-margin-top: 132px;
     }
-    .mpox-chart-card {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: var(--r-md);
-      padding: 1.5rem;
+    .mpox-article-section h2 {
+      font-size: clamp(1.55rem, 2.6vw, 2.05rem);
+      line-height: 1.22;
+      letter-spacing: -0.02em;
+      margin: 0 0 1.25rem;
+      color: var(--ink);
+    }
+    .mpox-article-section h3 {
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 2.1rem 0 0.75rem;
+      color: var(--ink);
+    }
+    .mpox-article-section p {
+      font-size: 1.04rem;
+      line-height: 1.75;
+      color: var(--ink-soft);
+      margin: 0 0 1.2rem;
+    }
+    .mpox-article-section ul,
+    .mpox-article-section ol {
+      margin: 0 0 1.35rem 1.25rem;
+      padding: 0;
+    }
+    .mpox-article-section li {
+      font-size: 1.01rem;
+      line-height: 1.68;
+      color: var(--ink-soft);
+      margin-bottom: 0.65rem;
+    }
+    .mpox-figure {
       margin: 2rem 0;
+      padding: 1.4rem 1.5rem;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 10px;
     }
-    .mpox-chart-head {
+    .mpox-figure-head {
       display: flex;
       flex-wrap: wrap;
       align-items: baseline;
@@ -135,340 +115,136 @@ extra_head: |
       gap: 0.5rem 1rem;
       margin-bottom: 1rem;
     }
-    .mpox-chart-title {
-      font-size: 1rem;
+    .mpox-figure-title {
+      font-size: 0.98rem;
       font-weight: 700;
       color: var(--ink);
       margin: 0;
     }
-    .mpox-chart-badge {
-      font-size: 0.8rem;
-      font-weight: 600;
-      padding: 0.25rem 0.6rem;
-      border-radius: 6px;
-      background: var(--green);
-      color: var(--ink);
-    }
-    .mpox-chart-foot {
-      font-size: 0.81rem;
+    .mpox-figure-note {
+      font-size: 0.82rem;
       color: var(--gray-600);
-      margin: 0.9rem 0 0;
-      line-height: 1.55;
+      margin: 0.85rem 0 0;
+      line-height: 1.5;
     }
-    .mpox-callout {
-      background: var(--paper);
-      border-left: 4px solid var(--ink);
-      border-radius: 0 var(--r-sm) var(--r-sm) 0;
-      padding: 1.3rem 1.45rem;
-      margin: 1.75rem 0;
-      font-size: 0.95rem;
-      line-height: 1.68;
-      color: #202328;
-    }
-    .mpox-callout-accent {
-      background: #F6FDE2;
-      border-left: 4px solid var(--ink);
-    }
-    .mpox-callout strong { color: var(--ink); }
     .mpox-table-wrap {
-      overflow-x: auto;
       margin: 1.75rem 0;
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #fff;
     }
     .mpox-data-table {
       width: 100%;
       border-collapse: collapse;
       font-size: 0.9rem;
-      border-top: 2px solid var(--ink);
-      background: var(--white);
-    }
-    .mpox-data-table th, .mpox-data-table td {
-      text-align: left;
-      padding: 0.85rem 1rem 0.85rem 0.5rem;
-      border-bottom: 1px solid var(--line);
-      vertical-align: top;
-      color: var(--gray-600);
-      line-height: 1.55;
     }
     .mpox-data-table th {
-      font-size: 0.82rem;
-      font-weight: 600;
+      text-align: left;
+      padding: 0.8rem 1rem;
+      background: #F4F5F2;
       color: var(--ink);
-      background: var(--paper);
-    }
-    .mpox-data-table td strong { color: var(--ink); }
-    .mpox-dots-grid {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-      align-items: center;
-      margin: 1rem 0;
-    }
-    .mpox-dot {
-      width: 18px;
-      height: 18px;
-      border-radius: 50%;
-      display: inline-block;
-    }
-    .mpox-dot-ms { background: var(--ink); }
-    .mpox-dot-ext { background: #64748B; }
-    .mpox-dot-cns { background: var(--green); border: 2px solid var(--ink); }
-    .mpox-dot-zero { background: transparent; border: 2px dashed var(--ink); }
-    .mpox-legend {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem 1.25rem;
-      font-size: 0.82rem;
-      color: var(--gray-600);
-      margin-top: 0.75rem;
-    }
-    .mpox-legend-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-    }
-    .mpox-grid-2 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1.25rem;
-      margin-top: 1.75rem;
-    }
-    @media (min-width: 860px) {
-      .mpox-grid-2 { grid-template-columns: repeat(2, 1fr); }
-    }
-    .mpox-grid-3 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1.25rem;
-      margin-top: 1.75rem;
-    }
-    @media (min-width: 860px) {
-      .mpox-grid-3 { grid-template-columns: repeat(3, 1fr); }
-    }
-    .mpox-req-card {
-      background: var(--white);
-      border: 1px solid var(--line);
-      border-radius: var(--r-md);
-      padding: 1.65rem;
-      box-shadow: var(--shadow-xs);
-    }
-    .mpox-req-dest {
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--gray-600);
-      margin: 0 0 0.45rem;
-    }
-    .mpox-req-card h3 {
-      font-size: 1.12rem;
-      margin-bottom: 0.75rem;
-      line-height: 1.3;
-    }
-    .mpox-req-card p {
-      font-size: 0.91rem;
-      line-height: 1.62;
-      color: var(--gray-600);
-      margin: 0 0 0.75rem;
-    }
-    .mpox-req-card p:last-child { margin-bottom: 0; }
-    .mpox-req-card ul {
-      margin: 0;
-      padding-left: 1.15rem;
-      font-size: 0.91rem;
-      color: var(--gray-600);
-    }
-    .mpox-req-card li { margin-bottom: 0.55rem; line-height: 1.58; }
-    .mpox-rebuttal-q {
-      font-size: 0.95rem;
       font-weight: 700;
-      color: var(--ink);
-      margin: 0 0 0.6rem;
-      line-height: 1.4;
+      border-bottom: 1px solid var(--line);
+      white-space: nowrap;
     }
-    .mpox-rebuttal-a {
-      font-size: 0.91rem;
-      line-height: 1.65;
-      color: var(--gray-600);
+    .mpox-data-table td {
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+      line-height: 1.55;
+      color: var(--ink-soft);
+    }
+    .mpox-data-table tr:last-child td { border-bottom: 0; }
+    .mpox-doc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.15rem;
+      margin: 1.75rem 0;
+    }
+    .mpox-doc-figure {
       margin: 0;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
     }
-    .mpox-rebuttal-a strong { color: var(--ink); }
+    .mpox-doc-figure img {
+      display: block;
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      object-position: top;
+      border-bottom: 1px solid var(--line);
+    }
+    .mpox-doc-figure figcaption {
+      padding: 0.75rem 0.9rem;
+      font-size: 0.82rem;
+      line-height: 1.45;
+      color: var(--gray-600);
+    }
+    .mpox-doc-figure figcaption strong {
+      display: block;
+      color: var(--ink);
+      margin-bottom: 0.2rem;
+    }
+    .mpox-pullquote {
+      margin: 2rem 0;
+      padding: 1.15rem 1.4rem;
+      border-left: 3px solid #17191C;
+      background: #F7F8F5;
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--ink);
+    }
     .mpox-details {
-      margin-top: 1.75rem;
-      background: var(--white);
-      border: 1px solid var(--line-strong);
-      border-radius: var(--r-md);
-      padding: 1.25rem 1.5rem;
+      margin: 1.75rem 0;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #fff;
     }
     .mpox-details summary {
-      font-weight: 600;
-      font-size: 0.96rem;
+      padding: 0.95rem 1.15rem;
+      font-weight: 700;
+      font-size: 0.94rem;
       cursor: pointer;
       color: var(--ink);
     }
     .mpox-details-body {
-      margin-top: 1rem;
-      padding-top: 1rem;
+      padding: 0 1.15rem 1.15rem;
       border-top: 1px solid var(--line);
-      font-size: 0.91rem;
-      line-height: 1.68;
-      color: var(--gray-600);
+      padding-top: 1rem;
     }
-    .mpox-details-body p { margin: 0 0 1rem; }
-    .mpox-details-body p:last-child { margin-bottom: 0; }
-    /* Signature & Review Forms */
-    .sign-tabs {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0.5rem;
-      background: var(--paper);
-      padding: 0.35rem;
-      border-radius: var(--r-sm);
-      border: 1px solid var(--line);
-      margin-bottom: 1.35rem;
-    }
-    .sign-tab {
-      border: 0;
-      background: transparent;
-      padding: 0.7rem 0.75rem;
-      border-radius: 6px;
-      font-size: 0.86rem;
-      font-weight: 600;
-      color: var(--gray-600);
-      cursor: pointer;
-      transition: background-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
-    }
-    .sign-tab.is-active {
-      background: var(--ink);
-      color: var(--white);
-      box-shadow: var(--shadow-xs);
-    }
-    .sign-check-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 0.65rem;
-      font-size: 0.84rem;
-      line-height: 1.52;
-      color: var(--gray-600);
-      cursor: pointer;
-    }
-    .sign-check-row input[type="checkbox"] {
-      width: 18px;
-      height: 18px;
-      margin-top: 2px;
-      flex-shrink: 0;
-      accent-color: var(--ink);
-    }
-    .sign-receipt {
-      display: none;
-      background: #F4FDE0;
-      border: 1.5px solid var(--ink);
-      border-radius: var(--r-md);
-      padding: 1.5rem;
-      margin-top: 1rem;
-    }
-    .sign-receipt.is-visible { display: block; }
-    .sign-receipt-code {
-      display: inline-block;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.84rem;
-      font-weight: 700;
-      background: var(--white);
-      border: 1px solid var(--line-strong);
-      padding: 0.3rem 0.65rem;
-      border-radius: 6px;
-      margin: 0.5rem 0 0.85rem;
-    }
-    .sign-share-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      margin-top: 1rem;
+    .mpox-details-body p {
+      font-size: 0.92rem;
+      line-height: 1.65;
     }
     .mpox-ref-list {
-      list-style: decimal;
-      padding-left: 1.35rem;
-      margin: 0.75rem 0 1.85rem;
-      font-size: 0.9rem;
-      line-height: 1.65;
+      margin: 0.75rem 0 1.5rem 1.25rem;
+      padding: 0;
+    }
+    .mpox-ref-list li {
+      font-size: 0.88rem;
+      line-height: 1.6;
       color: var(--gray-600);
+      margin-bottom: 0.55rem;
     }
-    .mpox-ref-list li { margin-bottom: 0.6rem; }
-    .mpox-ref-list strong { color: var(--ink); }
-    .mpox-update-banner {
-      display: inline-flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.5rem 0.85rem;
-      background: #17191C;
-      color: #F4F2EC;
-      padding: 0.55rem 1rem;
-      border-radius: var(--r-sm);
-      font-size: 0.82rem;
-      font-weight: 600;
-      margin-bottom: 1.15rem;
-      border-left: 5px solid var(--green);
-    }
-    .mpox-update-banner .u-tag {
-      background: var(--green);
-      color: #17191C;
-      padding: 0.16rem 0.5rem;
-      border-radius: 4px;
-      font-weight: 800;
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
-      font-size: 0.74rem;
-    }
-    .mpox-doc-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1.15rem;
-      margin: 1.75rem 0;
-    }
-    @media (min-width: 820px) {
-      .mpox-doc-grid { grid-template-columns: repeat(3, 1fr); }
-    }
-    .mpox-doc-figure {
-      margin: 0;
-      background: var(--white);
-      border: 1px solid var(--line-strong);
-      border-radius: var(--r-md);
-      overflow: hidden;
-      box-shadow: var(--shadow-xs);
-    }
-    .mpox-doc-figure a { display: block; }
-    .mpox-doc-figure img {
-      width: 100%;
-      height: 240px;
-      object-fit: cover;
-      object-position: top center;
-      display: block;
-      border-bottom: 1px solid var(--line);
-    }
-    .mpox-doc-figure figcaption {
-      padding: 0.85rem 1rem;
-      font-size: 0.81rem;
-      line-height: 1.48;
-      color: var(--gray-600);
-    }
-    .mpox-doc-figure figcaption strong { color: var(--ink); display: block; margin-bottom: 0.2rem; }
     .mpox-status-badge {
       display: inline-block;
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       font-weight: 700;
       letter-spacing: 0.04em;
       text-transform: uppercase;
       padding: 0.2rem 0.55rem;
       border-radius: 4px;
-      margin-bottom: 0.5rem;
     }
     .mpox-badge-lai { background: #17191C; color: var(--green); }
-    .mpox-badge-ativa { background: #E0F2FE; color: #075985; border: 1px solid #7DD3FC; }
-    .mpox-badge-mpf { background: #FEF3C7; color: #92400E; border: 1px solid #FCD34D; }
-    .hidden-fields { display: none; }
     .mpox-lai-btn {
       display: inline-flex;
       align-items: center;
       gap: 0.3rem;
       margin-top: 0.45rem;
-      padding: 0.28rem 0.65rem;
+      padding: 0.3rem 0.65rem;
       font-size: 0.78rem;
       font-weight: 700;
       color: var(--ink);
@@ -476,9 +252,8 @@ extra_head: |
       border: 1px solid #17191C;
       border-radius: 6px;
       cursor: pointer;
-      transition: transform 0.12s ease, opacity 0.15s ease;
     }
-    .mpox-lai-btn:hover { opacity: 0.9; transform: translateY(-1px); }
+    .mpox-lai-btn:hover { opacity: 0.88; }
     .mpox-lai-modal {
       position: fixed;
       inset: 0;
@@ -499,7 +274,7 @@ extra_head: |
       flex-direction: column;
       background: #fff;
       color: var(--ink);
-      border-radius: 14px;
+      border-radius: 12px;
       box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
       overflow: hidden;
     }
@@ -513,8 +288,8 @@ extra_head: |
       color: #fff;
     }
     .mpox-lai-head h4 {
-      margin: 0.3rem 0 0;
-      font-size: 1.05rem;
+      margin: 0.35rem 0 0;
+      font-size: 1.02rem;
       line-height: 1.35;
       color: #fff;
     }
@@ -540,7 +315,6 @@ extra_head: |
       cursor: pointer;
       flex-shrink: 0;
     }
-    .mpox-lai-close:hover { background: rgba(255,255,255,0.12); }
     .mpox-lai-body {
       padding: 1.25rem 1.35rem;
       overflow-y: auto;
@@ -559,837 +333,503 @@ extra_head: |
       border-top: 1px solid var(--line);
       background: #FAFAF8;
     }
+    .sign-toggle {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    .sign-toggle-btn {
+      padding: 0.65rem 0.9rem;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      color: var(--gray-600);
+    }
+    .sign-toggle-btn.is-active {
+      background: #17191C;
+      color: #fff;
+      border-color: #17191C;
+    }
+    .sign-check-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      font-size: 0.86rem;
+      line-height: 1.5;
+      color: var(--gray-600);
+      cursor: pointer;
+    }
+    .sign-check-row input { margin-top: 0.25rem; }
+    .sign-receipt {
+      display: none;
+      margin-top: 1rem;
+      padding: 1rem 1.15rem;
+      border: 1px solid #17191C;
+      border-radius: 10px;
+      background: #F7F8F5;
+    }
+    .sign-receipt.is-visible { display: block; }
+    .sign-receipt-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin: 0.5rem 0;
+      color: var(--ink);
+    }
+    .sign-share-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.85rem;
+    }
+    .hidden-fields { display: none; }
     @media print {
       .site-header, .site-footer, .mpox-subnav, .reading-progress, #assinar, #sugerir-edicao, .no-print { display: none !important; }
       body { background: #fff !important; color: #000 !important; font-size: 10.5pt; }
-      .page-hero-light, .mpox-section { padding: 1.15rem 0 !important; border-color: #ccc !important; }
-      .mpox-chart-card, .mpox-req-card, .mpox-kpi, .mpox-callout { box-shadow: none !important; break-inside: avoid; }
+      .page-hero-light, .mpox-article-section { padding: 1.15rem 0 !important; border-color: #ccc !important; }
     }
   </style>
 ---
 
-<section class="page-hero-light">
-  <div class="wrap">
-    <div class="mpox-update-banner" data-reveal>
-      <span class="u-tag">Reportagem &amp; Dossiê · 20/12/2026 · 11h15 (BRT)</span>
-      <span>Versão 4.0 · Texto integralmente atualizado até 20/12/2026 · 8 protocolos oficiais (NUPs) no Informa.BR/CGU + 2ª atualização no MPF</span>
+<header class="page-hero-light" style="padding-bottom: 2.25rem;">
+  <div class="wrap-reading">
+    <div class="mpox-kicker">
+      <span>Investigação documental</span>
+      <span class="dot">•</span>
+      <span>Saúde pública e transparência</span>
+      <span class="dot">•</span>
+      <span>Atualizado em 20 de dezembro de 2026</span>
     </div>
 
-    <p class="mpox-presenters" data-reveal>
-      <strong>o História LGBTI+</strong> junto à <strong>data2comms</strong>, organizações da sociedade civil, pesquisadores e cidadãos apresentam esta investigação documental contínua, aberta para auditoria cidadã, corroboração e revisão colaborativa.
-    </p>
-
-    <h1 class="t-h1 max-860" data-reveal data-reveal-delay="1">
-      Vacinas contra mpox no Brasil (2022–2026): a auditoria documental de <span class="hl-sweep">8 protocolos na LAI</span>, o impasse MS × Bavarian Nordic e quem paga a conta na ponta.
+    <h1 class="t-h1" style="font-size: clamp(2rem, 4vw, 2.85rem); line-height: 1.15; margin-bottom: 1.15rem;">
+      Vacinas contra mpox no Brasil: o que falta explicar sobre compras, estoques e planejamento de 2023 a 2026
     </h1>
 
-    <p class="t-lead mt-3 max-860" data-reveal data-reveal-delay="2">
-      Em 2026, o Brasil ultrapassou <strong>3.000 casos confirmados de mpox e 5 óbitos noticiados</strong> — quase o triplo do total de 2025. Entre a desativação sem parecer público do COE-Mpox em junho de 2025, um hiato de 18 meses no Diário Oficial até a criação da Sala de Situação em 10 de dezembro, a <strong>Nota Técnica Conjunta nº 493/2026</strong> (17/12), o início da distribuição emergencial de <strong>25 mil doses</strong> e o novo pedido de <strong>127 mil doses via OPAS</strong> (18–19/12), e a nota pública da fabricante <strong>Bavarian Nordic</strong> afirmando não impor teto ao Brasil, protocolamos em <strong>20 de dezembro de 2026</strong> <strong>8 pedidos oficiais na LAI (Informa.BR/CGU)</strong> e a <strong>2ª atualização técnica no Inquérito Civil nº 1.10.000.001360/2026-74 (MPF)</strong>.
+    <p class="t-lead" style="font-size: 1.15rem; line-height: 1.6; color: var(--ink-soft);">
+      Em 2026, o Brasil passou de 3.000 casos confirmados de mpox e registrou 5 mortes noticiadas, quase o triplo do ano anterior. Diante de versões opostas entre o Ministério da Saúde e a fabricante Bavarian Nordic, o História LGBTI+ protocolou pedidos formais pela Lei de Acesso à Informação e atualizou os subsídios no inquérito civil do Ministério Público Federal para auditar o que foi pedido, ofertado e entregue nos últimos quatro anos.
     </p>
 
-    <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem;" class="no-print" data-reveal data-reveal-delay="3">
-      <a href="#atualizacao-16dez" class="btn btn-dark">Ler a investigação completa</a>
-      <a href="#protocolos-lai" class="btn btn-outline">Ver os 8 protocolos (NUPs) na LAI</a>
-      <a href="#assinar" class="btn btn-outline">Assinar e corroborar</a>
-      <a href="#referencias" class="btn btn-outline">Referências oficiais</a>
-      <button type="button" onclick="window.print()" class="btn btn-outline">Salvar em PDF</button>
-    </div>
-
-    <div class="mpox-meta-bar" data-reveal data-reveal-delay="3">
-      <span><strong>Versão:</strong> 4.0 (edição integral em formato de reportagem longa · 20/12/2026)</span>
-      <span><strong>Última atualização:</strong> 20 de dezembro de 2026, às 11h15 (horário de Brasília)</span>
-      <span><strong>Prazo legal LAI (art. 11):</strong> 11/01/2027 (20 dias, prorrogáveis por +10)</span>
-      <span><strong>Inquérito Civil MPF:</strong> IC nº 1.10.000.001360/2026-74 (PR/AC — Dr. Lucas Dias)</span>
+    <div class="mpox-byline">
+      <div>
+        Por <strong>História LGBTI+</strong> e <strong>data2comms</strong> · IC MPF nº <code>1.10.000.001360/2026-74</code>
+      </div>
+      <div class="no-print" style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+        <a href="#protocolos-lai" class="btn btn-dark" style="padding: 0.45rem 0.9rem; font-size: 0.85rem;">Ler os pedidos na LAI</a>
+        <a href="#assinar" class="btn btn-outline" style="padding: 0.45rem 0.9rem; font-size: 0.85rem;">Assinar e apoiar</a>
+        <button type="button" onclick="window.print()" class="btn btn-outline" style="padding: 0.45rem 0.9rem; font-size: 0.85rem;">Salvar PDF</button>
+      </div>
     </div>
   </div>
-</section>
+</header>
 
-<nav class="mpox-subnav no-print" aria-label="Navegação do dossiê">
-  <div class="wrap">
+<nav class="mpox-subnav no-print" aria-label="Navegação da reportagem">
+  <div class="wrap-reading">
     <div class="mpox-subnav-inner">
-      <a href="#atualizacao-16dez" class="mpox-pill mpox-pill-cta">Atualização 20/12 (8 NUPs LAI)</a>
-      <a href="#provas-oficiais" class="mpox-pill">Provas DOU &amp; NTs 403/493</a>
-      <a href="#escopo" class="mpox-pill">Premissas e método</a>
-      <a href="#epidemiologia" class="mpox-pill">Epidemiologia e genômica</a>
-      <a href="#desigualdade" class="mpox-pill">Norte-Sul e monopólio</a>
-      <a href="#sus-logistica" class="mpox-pill">Anvisa, estoque e MPF</a>
-      <a href="#prevencao" class="mpox-pill">Prevenção combinada e noite</a>
-      <a href="#governanca" class="mpox-pill">Governança e vacina nacional</a>
-      <a href="#contrapontos" class="mpox-pill">Blindagem e contrapontos</a>
-      <a href="#pedidos" class="mpox-pill">Encaminhamentos</a>
-      <a href="#referencias" class="mpox-pill">Referências</a>
-      <a href="#sugerir-edicao" class="mpox-pill">Sugerir edição</a>
-      <a href="#assinar" class="mpox-pill">Assinar</a>
+      <a href="#epidemiologia" class="mpox-nav-link">1. Os números (2022–2026)</a>
+      <a href="#impasse" class="mpox-nav-link">2. Governo × Fabricante</a>
+      <a href="#governanca" class="mpox-nav-link">3. COE e Diário Oficial</a>
+      <a href="#impacto-social" class="mpox-nav-link">4. Quem paga a conta</a>
+      <a href="#protocolos-lai" class="mpox-nav-link is-primary">5. Pedidos na LAI (Íntegra)</a>
+      <a href="#assinar" class="mpox-nav-link">Assinar</a>
+      <a href="#referencias" class="mpox-nav-link">Fontes</a>
     </div>
   </div>
 </nav>
 
-<!-- 0A. ATUALIZAÇÃO DE 20 DE DEZEMBRO DE 2026 — 8 PROTOCOLOS LAI (INFORMA.BR), NT 493/2026, BAVARIAN NORDIC E 2ª ATUALIZAÇÃO MPF -->
-<section id="atualizacao-16dez" class="mpox-section bg-paper">
-  <div id="atualizacao-20dez" class="wrap">
-    <div class="max-860">
-      <span class="mpox-status-badge mpox-badge-lai">Atualização Oficial · 20 dez. 2026 · 11h15 (BRT) · Versão 4.0</span>
-      <h2 class="t-h2">Auditoria documental (2023–2026), divergência MS × Bavarian Nordic e os 8 protocolos oficiais na LAI</h2>
-      <p class="t-lead mt-2">
-        Defendemos o <strong>Sistema Único de Saúde (SUS)</strong>, reconhecemos os avanços recentes — como a criação da Sala de Situação, a atualização operacional da <strong>NT Conjunta nº 493/2026</strong>, o início da distribuição de <strong>25 mil doses</strong> e o novo pedido de <strong>127 mil doses</strong> via OPAS — e <strong>não pedimos vacinação em massa</strong>. Justamente por levar a sério as manifestações públicas do Ministério da Saúde e a nota pública da fabricante <strong>Bavarian Nordic</strong>, protocolamos em <strong>20 de dezembro de 2026</strong> <strong>8 pedidos oficiais na plataforma Informa.BR (CGU)</strong> — com NUPs públicos e prazo legal em <strong>11/01/2027</strong> — e a <strong>2ª atualização de subsídios no Inquérito Civil do MPF</strong>, solicitando documentos já concretizados (com datas discriminadas de envios, disparos e devoluções) e acesso parcial tarjado com base legal expressa onde houver hipótese legal de sigilo.
+<article>
+  <!-- CAPÍTULO 1 -->
+  <section id="epidemiologia" class="mpox-article-section bg-white">
+    <div class="wrap-reading">
+      <h2>1. O surto que o país deixou crescer sem planejamento contínuo</h2>
+
+      <p>
+        Quando a primeira emergência global de mpox perdeu espaço no noticiário depois de 2022, ano em que o Brasil somou 10.821 casos, criou-se a impressão de que o vírus havia desaparecido. Os dados do Painel Mpox do Ministério da Saúde mostram o contrário. A transmissão interna nunca foi interrompida: o país registrou 847 casos confirmados em 2023, 1.989 em 2024 e 1.081 confirmados em 2025 (1.127 somando confirmados e prováveis).
+      </p>
+
+      <p>
+        Em 2026, a curva voltou a subir com força. Quando o Ministério Público Federal no Acre instaurou o Inquérito Civil nº 1.10.000.001360/2026-74, em 4 de novembro, o Brasil contabilizava 665 casos confirmados no ano. Quatro semanas depois, no início de dezembro, já passava de 2.050 registros. Em meados de dezembro, o acumulado ultrapassou 3.000 casos confirmados, com 5 óbitos noticiados pela imprensa nacional.
+      </p>
+
+      <p>
+        São Paulo, Rio de Janeiro e Ceará concentraram mais de 73% dos diagnósticos, refletindo tanto a circulação urbana quanto a presença de redes de testagem molecular. Fora das capitais com laboratórios estruturados, o acesso restrito ao exame PCR e o receio de estigma nos serviços locais aumentam a chance de subnotificação.
+      </p>
+
+      <figure class="mpox-figure">
+        <div class="mpox-figure-head">
+          <h3 class="mpox-figure-title">Casos confirmados de mpox no Brasil (2023 a dezembro de 2026)</h3>
+        </div>
+        <svg viewBox="0 0 640 235" width="100%" role="img" aria-label="Casos confirmados de mpox no Brasil: 847 em 2023, 1.989 em 2024, 1.081 em 2025 e mais de 3.000 em dezembro de 2026">
+          <rect x="0" y="0" width="640" height="235" fill="transparent"/>
+          <text x="20" y="24" font-family="Inter, sans-serif" font-size="11.5" fill="#525760">Pico inicial em 2022: 10.821 casos (fora de escala para preservar a leitura de 2023–2026)</text>
+          <line x1="20" y1="195" x2="620" y2="195" stroke="#17191C" stroke-width="1.5"/>
+
+          <rect x="65" y="157" width="90" height="38" rx="4" fill="#CBD5E1"/>
+          <text x="110" y="149" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#17191C">847</text>
+          <text x="110" y="216" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" fill="#525760">2023</text>
+
+          <rect x="205" y="106" width="90" height="89" rx="4" fill="#94A3B8"/>
+          <text x="250" y="98" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#17191C">1.989</text>
+          <text x="250" y="216" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" fill="#525760">2024</text>
+
+          <rect x="345" y="147" width="90" height="48" rx="4" fill="#94A3B8"/>
+          <text x="390" y="139" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#17191C">1.081</text>
+          <text x="390" y="216" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" fill="#525760">2025</text>
+
+          <rect x="485" y="60" width="90" height="135" rx="4" fill="#17191C"/>
+          <text x="530" y="51" text-anchor="middle" font-family="Inter, sans-serif" font-size="13.5" font-weight="800" fill="#17191C">&gt;3.000</text>
+          <text x="530" y="216" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#17191C">2026 (dez)</text>
+        </svg>
+        <p class="mpox-figure-note">
+          Fonte: Painel Mpox/MS, Agência Brasil (EBC) e secretarias estaduais de saúde. Em 2025, somando casos prováveis, o total foi de 1.127 (~697 no 1º semestre e ~430 no 2º). Em 2026, até meados de dezembro, foram noticiados 5 óbitos.
+        </p>
+      </figure>
+
+      <h3>Por que comprar vacina apenas no pico não contém o surto</h3>
+
+      <p>
+        Estudos observacionais publicados no <em>New England Journal of Medicine</em> (Deputy et al., 2023) e no boletim <em>MMWR</em> do CDC (Dalton et al., 2023) mostram que o esquema completo de duas doses da vacina MVA-BN oferece entre 66% e 86% de efetividade contra doença clinicamente atendida. Com uma única dose, a proteção cai para uma faixa entre 35,8% e 75%.
+      </p>
+
+      <p>
+        Como o intervalo entre a primeira e a segunda aplicação é de 28 dias, somado a cerca de 14 dias para consolidar a resposta imune, uma pessoa leva aproximadamente 42 dias desde a primeira dose para atingir proteção plena. Na profilaxia pós-exposição (PEP vacinal), a janela ideal é ainda menor: até 4 dias após o contato de risco. Quando o estoque seca nos estados, como aconteceu no Distrito Federal em 3 de novembro de 2026, a resposta reativa chega depois que a cadeia de transmissão já avançou.
+      </p>
+
+      <p>
+        Na frente genômica, o Instituto Adolfo Lutz identificou no segundo semestre de 2026 circulação relevante do Clado Ib ao lado do Clado IIb em amostras sequenciadas. Até aqui, os dados clínicos brasileiros indicam gravidade e letalidade semelhantes às do Clado IIb, concentradas em pacientes com imunossupressão grave. O achado não autoriza alarmismo, mas reforça que a mpox deixou de ser um evento pontual.
       </p>
     </div>
+  </section>
 
-    <!-- Linha do tempo de atualização Nov–Dez 2026 -->
-    <div class="mpox-table-wrap" style="margin-top: 2rem;">
-      <table class="mpox-data-table">
-        <thead>
-          <tr>
-            <th>Data</th>
-            <th>Marco documental / institucional</th>
-            <th>Status / Relevância</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>05/11/2026</strong></td>
-            <td>Publicação da <strong>Nota Técnica Conjunta nº 403/2026-DPNI/SVSA/MS</strong> (critérios clínicos, escalonamento por CD4 e via intradérmica 0,1 mL vs. subcutânea 0,5 mL).</td>
-            <td>Ato operacional — distinto de notas técnicas de demanda e compra.</td>
-          </tr>
-          <tr>
-            <td><strong>26/11/2026</strong></td>
-            <td>Publicação da <strong>Versão 1.0</strong> deste dossiê aberto do História LGBTI+ e data2comms.</td>
-            <td>Base histórica consolidada (mantida integralmente abaixo).</td>
-          </tr>
-          <tr>
-            <td><strong>04/12/2026</strong></td>
-            <td><strong>1º protocolo de subsídios técnicos pelo História LGBTI+</strong> nos autos do <strong>Inquérito Civil nº 1.10.000.001360/2026-74 (MPF / PR-AC)</strong>.</td>
-            <td><span class="mpox-status-badge mpox-badge-mpf" style="margin:0;">Protocolado no MPF</span></td>
-          </tr>
-          <tr>
-            <td><strong>10/12/2026</strong></td>
-            <td>Publicação em <strong>Edição Extra do DOU (nº 232-C, págs. 10–11)</strong> da <strong>Portaria GM/MS nº 12.683/2026</strong>, instituindo a <strong>Sala de Situação Nacional para Mpox</strong> após 18 meses sem instância extraordinária no DOU desde o fim do COE-Mpox (jun/2025).</td>
-            <td>Posterior à aceleração acima de 3.000 casos; estrutura mais leve que um COE.</td>
-          </tr>
-          <tr>
-            <td><strong>16/12/2026</strong></td>
-            <td>Pronunciamento em vídeo do ministro <strong>Alexandre Padilha</strong> (<code>@padilhando</code>) afirmando que o Brasil comprou todas as doses disponibilizadas desde 2023 e citando a fabricante japonesa (LC16m8) e a vacina nacional (UFMG/Fiocruz).</td>
-            <td>Fala oficial que originou a auditoria documental ponto a ponto (Versão 2.0).</td>
-          </tr>
-          <tr>
-            <td><strong>Dez/2026</strong></td>
-            <td><strong>Recomendação formal do MPF (Dr. Lucas Dias / PR-AC)</strong> ao Ministério da Saúde (prazo de 15 dias): painel semanal de estoques/validades, garantia de PEP em todas as UFs, campanha antiestigma antes do Carnaval 2027 e planejamento prévio para 2027.</td>
-            <td><span class="mpox-status-badge mpox-badge-mpf" style="margin:0;">Recomendação MPF</span></td>
-          </tr>
-          <tr>
-            <td><strong>17/12/2026</strong></td>
-            <td>Publicação da <strong>Nota Técnica Conjunta nº 493/2026-DPNI/DATHI/SVSA/MS</strong> (atualizando a NT 403): prioridade máxima nos 15 primeiros dias pós-descongelamento para pessoas vivendo com HIV ou aids com CD4 &lt; 200 (subcutânea 0,5 mL); após 15 dias, extensão simultânea aos demais grupos elegíveis (intradérmica 0,1 mL, com intercambiabilidade).</td>
-            <td>Atualização operacional importante para evitar desperdício de doses.</td>
-          </tr>
-          <tr>
-            <td><strong>17–18/12/2026</strong></td>
-            <td><strong>Nota pública da fabricante Bavarian Nordic</strong> à imprensa brasileira (<em>Veja/Abril, Metrópoles, Folha, CNN Brasil</em>) afirmando capacidade fabril anual de até <strong>10 milhões de doses</strong> e ausência de teto máximo de compra ao Brasil, condicionando entregas aos pedidos via OPAS.</td>
-            <td>Divergência factual que torna inadiável a abertura documental de 2023–2026.</td>
-          </tr>
-          <tr>
-            <td><strong>18–19/12/2026</strong></td>
-            <td>Início da distribuição do lote emergencial de <strong>25 mil doses</strong> (13.120 iniciais a 18 UFs — SP/RJ 3 mil cada, CE 1,5 mil, DF 500 frascos em 19/12 — com reserva para 2ª dose) e formalização do pedido de <strong>127 mil doses</strong> via Fundo Rotatório da OPAS (previsão: jan/2027).</td>
-            <td>Avanço emergencial; documento concretizado das 127 mil doses solicitado via LAI.</td>
-          </tr>
-          <tr>
-            <td><strong>20/12/2026</strong></td>
-            <td><strong>Protocolo oficial dos 8 pedidos de LAI no Informa.BR/CGU</strong> (NUPs listados abaixo) + <strong>2ª Atualização de Subsídios ao MPF</strong> + <strong>ofício encaminhado à Representação da OPAS/OMS no Brasil</strong> + publicação desta <strong>Versão 4.0</strong>.</td>
-            <td><span class="mpox-status-badge mpox-badge-lai" style="margin:0;">Prazo legal LAI: 11/01/2027</span></td>
-          </tr>
-        </tbody>
-      </table>
+  <!-- CAPÍTULO 2 -->
+  <section id="impasse" class="mpox-article-section bg-paper">
+    <div class="wrap-reading">
+      <h2>2. Governo, OPAS e Bavarian Nordic: o que está em disputa</h2>
+
+      <p>
+        Em 16 de dezembro de 2026, o ministro da Saúde, Alexandre Padilha, publicou um vídeo afirmando que o Brasil comprou todas as doses da vacina contra mpox disponibilizadas todos os anos desde 2023. Nos dias 17 e 18 de dezembro, porém, a fabricante dinamarquesa Bavarian Nordic enviou nota à imprensa brasileira (<em>Veja</em>, <em>Metrópoles</em>, <em>Folha de S.Paulo</em>, <em>CNN Brasil</em> e <em>Folha de Pernambuco</em>) declarando ter capacidade fabril anual de até 10 milhões de doses e afirmando não impor teto máximo de compra ao Brasil. Segundo a empresa, os volumes dependem dos pedidos formalizados por meio da Organização Pan-Americana da Saúde (OPAS).
+      </p>
+
+      <p>
+        Na mesma semana, o Ministério da Saúde publicou em 17 de dezembro a Nota Técnica Conjunta nº 493/2026 (atualizando a NT nº 403, de novembro), iniciou nos dias 18 e 19 a distribuição de um lote emergencial de 25 mil doses (13.120 enviadas inicialmente a 18 estados, com 3.000 para São Paulo, 3.000 para o Rio de Janeiro, 1.500 para o Ceará e 500 frascos para o DF, guardando o restante para a segunda dose) e confirmou o pedido de mais 127 mil doses via Fundo Rotatório da OPAS, previstas a partir de janeiro de 2027.
+      </p>
+
+      <p>
+        Para entender onde está o gargalo sem cair nem no discurso comercial da indústria nem na falta de lastro documental do Estado, é preciso separar quatro etapas que vêm sendo misturadas no debate público:
+      </p>
+
+      <ol>
+        <li><strong>Capacidade produtiva anual da fábrica:</strong> o potencial de fabricar até 10 milhões de doses ao longo de 12 meses não significa frascos prontos na prateleira para embarque imediato. Cada lote leva meses entre produção, envase e controle de qualidade.</li>
+        <li><strong>Alocação internacional via OPAS:</strong> o que o Fundo Rotatório efetivamente consegue contratar e ofertar em cada janela, levando em conta preço, demanda regional e prazo de entrega.</li>
+        <li><strong>Compra formalizada pelo Brasil:</strong> o que o governo federal efetivamente pediu e empenhou ano a ano. Nos comunicados públicos localizados, há registros de 47 mil doses em 2023, 25 mil em 2024, nenhum registro público localizado de nova compra em 2025, 25 mil doses distribuídas em dezembro de 2026 e o pedido de 127 mil para janeiro de 2027.</li>
+        <li><strong>Estoque físico e aplicação na ponta:</strong> quantas doses chegaram ao CENADI e aos estados, quantas foram aplicadas como D1, D2 e pós-exposição e quantas expiraram (a MVA-BN exige congelamento a -20 °C e dura 28 dias após descongelada).</li>
+      </ol>
+
+      <h3>O monopólio da Bavarian Nordic e a desigualdade Norte-Sul</h3>
+
+      <p>
+        A Bavarian Nordic é parte direta do problema estrutural. Única fabricante da MVA-BN pré-qualificada pela OMS e segura para pessoas imunossuprimidas, a empresa recebeu mais de US$ 2,3 bilhões em financiamento e contratos públicos dos Estados Unidos desde 2003, mas cobrou cerca de US$ 65 por dose da UNICEF para países de renda baixa e média, contra cerca de US$ 55 pagos pelos EUA (levantamentos da Public Citizen e da UNICEF). Além disso, a empresa nunca protocolou pedido de registro sanitário definitivo na Anvisa, mantendo o Brasil dependente de importação excepcional via organismo multilateral (art. 8º, § 5º, da Lei nº 9.782/1999 e RDC nº 203/2017).
+      </p>
+
+      <p>
+        Quebrar patente de forma isolada também não resolve o abastecimento imediato de uma vacina biológica, porque dominar o cultivo viral, a purificação e a validação industrial sem transferência de tecnologia leva anos. O resultado dessa concentração de mercado aparece no abismo de cobertura: enquanto os Estados Unidos aplicaram mais de 1,2 milhão de doses e a Inglaterra passou de 165 mil doses (~290 por 100 mil habitantes, adotando rotina pré-exposição no NHS em agosto de 2025), o Brasil somava cerca de 41,2 mil doses acumuladas desde março de 2023 (~19 por 100 mil habitantes) até novembro de 2026, uma diferença proporcional próxima de 15 vezes.
+      </p>
+
+      <figure class="mpox-figure">
+        <div class="mpox-figure-head">
+          <h3 class="mpox-figure-title">Doses aplicadas de vacina contra mpox por 100 mil habitantes</h3>
+        </div>
+        <svg viewBox="0 0 640 145" width="100%" role="img" aria-label="Inglaterra cerca de 290 doses por 100 mil habitantes versus Brasil cerca de 19 doses por 100 mil habitantes">
+          <text x="10" y="26" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#17191C">Inglaterra (UKHSA / NHS England)</text>
+          <rect x="10" y="36" width="540" height="24" rx="4" fill="#17191C"/>
+          <text x="560" y="53" font-family="Inter, sans-serif" font-size="13" font-weight="800" fill="#17191C">~290</text>
+
+          <text x="10" y="92" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#17191C">Brasil (SUS / RNDS, até nov/2026)</text>
+          <rect x="10" y="102" width="36" height="24" rx="4" fill="#94A3B8"/>
+          <text x="56" y="119" font-family="Inter, sans-serif" font-size="13" font-weight="800" fill="#17191C">~19 (defasagem de ~15x)</text>
+        </svg>
+        <p class="mpox-figure-note">
+          Fonte: UKHSA (&gt;165 mil doses para ~57 milhões de habitantes) e registros públicos do SUS/RNDS (~41,2 mil doses aplicadas até nov/2026 para ~212,6 milhões de habitantes; novos envios iniciados em 18/12/2026 ainda em consolidação).
+        </p>
+      </figure>
+
+      <h3>A nova Nota Técnica nº 493/2026, a vacina japonesa e o corte no PDIL</h3>
+
+      <p>
+        Pela Nota Técnica Conjunta nº 493/2026, de 17 de dezembro, os serviços do SUS mantêm prioridade máxima nos 15 primeiros dias após o descongelamento dos frascos para pessoas vivendo com HIV ou aids com CD4 abaixo de 200 células/mm³ (e outras imunodeficiências), obrigatoriamente por via subcutânea (0,5 mL). Passado esse prazo, para evitar desperdício, a oferta abre simultaneamente às demais pessoas vivendo com HIV ou aids, usuários de PrEP (cerca de 166,1 mil ativos no SUS), profissionais de laboratório e pós-exposição (18 a 49 anos com contato de risco), priorizando a via intradérmica (0,1 mL) com intercambiabilidade para a segunda dose.
+      </p>
+
+      <p>
+        Quanto às duas alternativas mencionadas pelo ministro em 16 de dezembro, há limites concretos. A vacina japonesa LC16m8 (KM Biologics, lista de uso emergencial da OMS desde novembro de 2024) é viva atenuada minimamente replicante, aplicada com agulha bifurcada e contraindicada para pessoas imunocomprometidas, pessoas vivendo com HIV sem controle imunológico, gestantes e portadores de dermatite atópica. Ela não substitui a MVA-BN para o núcleo prioritário imunossuprimido.
+      </p>
+
+      <p>
+        Já a vacina brasileira em desenvolvimento pelo CTVacinas (UFMG) com Bio-Manguinhos (Fiocruz) concluiu resultados pré-clínicos promissores, mas ainda cumpre escalonamento em boas práticas de fabricação e futuras fases clínicas na Anvisa. Além disso, a Nota Informativa nº 5/2026-DECIS/SCTIE/MS (processo SEI 25000.175815/2025-39, de janeiro de 2026) revelou que, entre 54 projetos aprovados no Programa de Desenvolvimento e Inovação Local (PDIL), bloqueios orçamentários de 2025 limitaram o financiamento inicial aos 20 primeiros colocados. O projeto da vacina contra mpox da UFMG ficou em 21º lugar, exatamente uma posição abaixo da linha de corte. Por isso, além de acompanhar os recursos via Finep/CNVacinas, protocolamos pedido específico na LAI para saber se o 21º projeto foi finalmente liberado em 2026 ou segue na fila.
+      </p>
     </div>
+  </section>
 
-    <!-- Blindagem técnica: 4 conceitos separados (MS × OPAS × Bavarian Nordic) -->
-    <div class="mpox-callout" style="margin-top: 1.5rem; background: var(--white);">
-      <strong>Rigor técnico diante da divergência Ministério da Saúde × Bavarian Nordic (4 etapas que não podem ser misturadas):</strong>
-      não acolhemos acriticamente o discurso comercial da fabricante — que opera em monopólio global e <strong>nunca protocolou registro definitivo na Anvisa</strong>, mantendo o Brasil dependente da dispensa via OPAS (art. 8º, § 5º, da Lei nº 9.782/1999) — nem dispensamos o lastro documental do Estado. É obrigatório separar: <strong>(1) capacidade produtiva anual</strong> (potencial em 12 meses, não frascos prontos em prateleira); <strong>(2) disponibilidade e alocação internacional</strong> efetivamente abertas pelo Fundo Rotatório da OPAS; <strong>(3) compra formalizada e empenhada</strong> pelo governo federal; e <strong>(4) estoque físico aplicado na ponta</strong> do SUS. Só os documentos de 2023 a 2026 encerram o impasse.
+  <!-- CAPÍTULO 3 -->
+  <section id="governanca" class="mpox-article-section bg-white">
+    <div class="wrap-reading">
+      <h2>3. Dezoito meses sem COE: a linha do tempo no Diário Oficial</h2>
+
+      <p>
+        O Centro de Operações de Emergências em Saúde Pública para Mpox (COE-Mpox) foi criado em 14 de agosto de 2024 (Portaria GM/MS nº 5.192/2024) com 25 titulares: 18 representantes do próprio Ministério da Saúde, 6 de órgãos técnicos externos e 1 do Conselho Nacional de Saúde, sem assento titular para redes comunitárias LGBTQIA+ ou de pessoas vivendo com HIV ou aids.
+      </p>
+
+      <p>
+        Em 20 de junho de 2025, a Portaria GM/MS nº 7.264/2025 desativou o COE-Mpox enquanto a emergência internacional da OMS ainda vigorava, sem publicar o parecer técnico com os critérios da decisão. Uma estrutura de emergência pode legitimamente ser encerrada diante da queda da curva quando a vigilância e a prevenção de rotina sustentam o controle: em 2025, o Painel Mpox teve cerca de 697 casos no primeiro semestre (~116 por mês) e cerca de 430 no segundo (~72 por mês).
+      </p>
+
+      <p>
+        Durante os 18 meses seguintes, entre junho de 2025 e dezembro de 2026, a vigilância de rotina seguiu na SVSA, mas nenhum ato no Diário Oficial instituiu estrutura extraordinária dedicada à mpox. Somente em 10 de dezembro de 2026 (Edição Extra nº 232-C do DOU, páginas 10 e 11), quando 2026 já havia superado 3.000 casos, saiu a Portaria GM/MS nº 12.683/2026 criando a Sala de Situação Nacional para Mpox, colegiado temporário de monitoramento coordenado pelo DATHI com secretaria executiva do DEMSP e participação consultiva de Anvisa, Fiocruz, OPAS, CNS, CONASS e CONASEMS. Diferentemente de um COE, a Sala não opera com comando unificado de resposta emergencial.
+      </p>
+
+      <div id="provas-oficiais" class="mpox-doc-grid">
+        <figure class="mpox-doc-figure">
+          <a href="assets/print_dou_12683_p10.jpg" target="_blank" rel="noopener">
+            <img src="assets/print_dou_12683_p10.jpg" alt="DOU 10 de dezembro de 2026, pág. 10 — Portaria GM/MS nº 12.683/2026">
+          </a>
+          <figcaption>
+            <strong>DOU 10/12/2026 · Edição Extra 232-C (pág. 10)</strong>
+            Portaria GM/MS nº 12.683/2026 institui a Sala de Situação Nacional para Mpox.
+          </figcaption>
+        </figure>
+        <figure class="mpox-doc-figure">
+          <a href="assets/print_dou_12683_p11.jpg" target="_blank" rel="noopener">
+            <img src="assets/print_dou_12683_p11.jpg" alt="DOU 10 de dezembro de 2026, pág. 11 — Composição da Sala de Situação">
+          </a>
+          <figcaption>
+            <strong>DOU 10/12/2026 · Edição Extra 232-C (pág. 11)</strong>
+            Composição: DATHI, DEMSP, SCTIE e consultivos (Anvisa, Fiocruz, OPAS, CNS, CONASS e CONASEMS).
+          </figcaption>
+        </figure>
+        <figure class="mpox-doc-figure">
+          <a href="assets/print_nt403_p1.jpg" target="_blank" rel="noopener">
+            <img src="assets/print_nt403_p1.jpg" alt="Nota Técnica Conjunta nº 403/2026-DPNI/SVSA/MS">
+          </a>
+          <figcaption>
+            <strong>Nota Técnica Conjunta nº 403/2026 (05/11/2026)</strong>
+            Diretriz operacional posteriormente atualizada pela NT Conjunta nº 493/2026 (17/12/2026).
+          </figcaption>
+        </figure>
+      </div>
     </div>
+  </section>
 
-    <!-- Tabela Oficial dos 8 NUPs Protocolados em 20/12/2026 -->
-    <div id="protocolos-lai" style="margin-top: 2rem; scroll-margin-top: 138px;">
-      <h3 class="t-h3">8 Protocolos Oficiais de LAI no Informa.BR/CGU (20/12/2026 · Prazo: 11/01/2027)</h3>
-      <p class="t-body mt-1">Todos os pedidos abaixo solicitam expressamente <strong>datas discriminadas de envios, disparos e devoluções</strong> e <strong>acesso parcial tarjado com justificativa legal expressa</strong> onde houver hipótese legal de sigilo (arts. 7º, § 2º, e 11, § 4º, da Lei nº 12.527/2011).</p>
-      <div class="mpox-table-wrap" style="margin-top: 1rem;">
+  <!-- CAPÍTULO 4 -->
+  <section id="impacto-social" class="mpox-article-section bg-paper">
+    <div class="wrap-reading">
+      <h2>4. Quem paga a conta quando falta prevenção previsível</h2>
+
+      <p>
+        A mpox pode atingir qualquer pessoa por contato físico próximo. Mas, quando o Estado não mantém oferta previsível de vacinas para os grupos prioritários nem campanhas federais contínuas de redução de danos, o custo financeiro e moral dos surtos recai de forma desigual.
+      </p>
+
+      <p>
+        Se a auditoria documental de 2023 a 2026 confirmar um histórico de compras apenas reativas, o resultado na ponta é prejuízo econômico, estigma e negligência seletiva, atingindo especialmente parte da população LGBTQIA+, pessoas vivendo com HIV ou aids, pessoas trabalhadoras do sexo, espaços de sociabilidade e a cena noturna independente.
+      </p>
+
+      <p>
+        Em novembro de 2026, sem cobertura vacinal prévia nem campanha federal antes da alta de casos, espaços culturais agiram por conta própria: em São Paulo, a Festa Kevin adiou a edição de 14 de novembro; no Rio de Janeiro, o Dédalos Rio suspendeu atividades entre 9 e 19 de novembro. O prejuízo atingiu diretamente pessoas trabalhadoras do sexo, DJs, artistas, produtores independentes, bartenders, seguranças, equipes de limpeza, técnicos de som e ambulantes, categorias marcadas pela informalidade e sem seguro-renda.
+      </p>
+
+      <p>
+        O próprio manual de <em>Prevenção Combinada do HIV</em> do Ministério da Saúde (2017) e a literatura de saúde coletiva (José Ricardo Ayres, Vera Paiva, Richard Parker e UNAIDS) demonstram que recomendações centradas apenas no comportamento individual ou em pausas temporárias não se sustentam como política pública quando faltam vacina, testagem ágil e comunicação pública livre de estigma. Enquanto a Portaria GM/MS nº 12.301/2026 estruturou a Política Nacional de Informação e Saúde Digital, as propostas da 17ª Conferência Nacional de Saúde (Resolução CNS nº 719/2023) para uma Política Nacional de Comunicação Pública do SUS seguem sem regulamentação federal.
+      </p>
+    </div>
+  </section>
+
+  <!-- CAPÍTULO 5 -->
+  <section id="protocolos-lai" class="mpox-article-section bg-white">
+    <div class="wrap-reading" style="max-width: 920px;">
+      <h2>5. Os pedidos oficiais na LAI, o inquérito do MPF, a OPAS e a CIDH/OEA</h2>
+
+      <p>
+        Defendemos o SUS e não pedimos vacinação em massa, seguindo as diretrizes da OMS. Para sair das versões conflitantes entre Ministério da Saúde, OPAS e Bavarian Nordic, protocolamos no sistema Informa.BR (CGU) pedidos objetivos de acesso a documentos já produzidos, organizados em 8 frentes (10 protocolos NUPs ao todo, todos com prazo legal inicial em 11/01/2027). Todos exigem datas discriminadas de envios, disparos e devoluções, além de acesso parcial tarjado com indicação expressa da base legal caso algum órgão invoque hipótese de sigilo (arts. 7º, § 2º, e 11, § 4º, da Lei nº 12.527/2011).
+      </p>
+
+      <p>
+        Clique em <strong>Ler na íntegra</strong> em qualquer linha abaixo para abrir o texto completo exatamente como foi protocolado.
+      </p>
+
+      <div class="mpox-table-wrap">
         <table class="mpox-data-table">
           <thead>
             <tr>
               <th>Protocolo (NUP)</th>
-              <th>Órgão Destinatário</th>
-              <th>Objeto Documental Solicitado</th>
+              <th>Órgão</th>
+              <th>O que foi solicitado</th>
               <th>Prazo</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td><strong>25072.082986/2026-52</strong><br><button type="button" class="mpox-lai-btn no-print" data-lai-id="lai1">Ler na íntegra</button></td>
-              <td><strong>MS</strong> (SVSA / DPNI / DLOG)</td>
-              <td>Documento concretizado do pedido de <strong>127.000 doses</strong> + lote de <strong>25.000 doses</strong>; notas técnicas de demanda 2023–2026 (foco em 2025); requisições à OPAS e limites de oferta; compra direta; execução financeira e valor unitário.</td>
+              <td>MS (SVSA / DPNI / DLOG)</td>
+              <td>Documento concretizado do pedido de 127.000 doses e do lote de 25.000 doses; notas técnicas de demanda de 2023 a 2026 (com foco em 2025); requisições à OPAS e limites de oferta; tentativas de compra direta; execução financeira e valor unitário.</td>
               <td>11/01/2027</td>
             </tr>
             <tr>
               <td><strong>25072.082987/2026-05</strong><br><button type="button" class="mpox-lai-btn no-print" data-lai-id="lai2">Ler na íntegra</button></td>
-              <td><strong>MS</strong> (SVSA / DATHI / DEMSP)</td>
-              <td>Parecer técnico de desativação do <strong>COE-Mpox</strong> (Portaria nº 7.264/2025), atas e plano de transição para a rotina, hiato de 18 meses no DOU e critérios/atas da <strong>Sala de Situação</strong> (Portaria nº 12.683/2026).</td>
+              <td>MS (SVSA / DATHI / DEMSP)</td>
+              <td>Parecer técnico de desativação do COE-Mpox (Portaria nº 7.264/2025), atas e plano de transição para a rotina, hiato de 18 meses no DOU e critérios e atas da Sala de Situação (Portaria nº 12.683/2026).</td>
               <td>11/01/2027</td>
             </tr>
             <tr>
               <td><strong>25072.082988/2026-41</strong><br><small style="color:var(--gray-600);">+ 25072.083064/2026-62</small><br><button type="button" class="mpox-lai-btn no-print" data-lai-id="lai3">Ler na íntegra (2)</button></td>
-              <td><strong>MS</strong> (SVSA / DPNI / CTAI)</td>
-              <td>Dados agregados 2023–2026 com datas de envios/disparos/perdas/devoluções por UF/ano (LGPD e Lei nº 14.289/2022); <strong>estoque físico atual por lote/validade</strong> e parecer sobre discrepância distribuídas × aplicadas; contexto do <strong>Voto nº 54/2024 (Anvisa)</strong>; avaliações da <strong>CTAI</strong> sobre <strong>LC16m8</strong> e memórias das NTs 403/493.</td>
+              <td>MS (SVSA / DPNI / DLOG / CTAI)</td>
+              <td>Dados agregados 2023–2026 com datas de envios, perdas e devoluções por estado (respeitando LGPD e Lei nº 14.289/2022); estoque físico atual por lote e validade; parecer sobre discrepância distribuídas × aplicadas; contexto do Voto nº 54/2024 (Anvisa); avaliações da CTAI sobre a LC16m8 e memórias das NTs 403 e 493/2026.</td>
               <td>11/01/2027</td>
             </tr>
             <tr>
               <td><strong>25072.082989/2026-96</strong><br><small style="color:var(--gray-600);">+ 25072.083063/2026-18</small><br><button type="button" class="mpox-lai-btn no-print" data-lai-id="lai4">Ler na íntegra (2)</button></td>
-              <td><strong>MS</strong> (SCTIE / CONITEC)</td>
-              <td>Estudos/pareceres da <strong>SCTIE/CONITEC</strong> sobre incorporação da <strong>MVA-BN</strong> (art. 19-T) ou compra via OPAS em 2027; e situação do <strong>21º lugar da vacina nacional no PDIL (Nota Informativa nº 5/2026-DECIS/SCTIE/MS)</strong> após bloqueios orçamentários de 2025.</td>
+              <td>MS (SCTIE / CONITEC / DECIS)</td>
+              <td>Estudos concluídos sobre viabilidade de avaliação da MVA-BN na CONITEC (art. 19-T da Lei nº 8.080/1990) ou compra via OPAS em 2027; e situação do 21º lugar da vacina nacional no PDIL (Nota Informativa nº 5/2026) após bloqueios orçamentários de 2025.</td>
               <td>11/01/2027</td>
             </tr>
             <tr>
               <td><strong>25072.082990/2026-11</strong><br><button type="button" class="mpox-lai-btn no-print" data-lai-id="lai5">Ler na íntegra</button></td>
-              <td><strong>ANVISA</strong></td>
-              <td>Pedidos de registro, uso emergencial ou pré-submissão de <strong>MVA-BN</strong> e <strong>LC16m8</strong> (2022–2026); relação de dispensas excepcionais (datas, quantitativos, validade e devoluções); estágio público de eventual submissão clínica nacional.</td>
+              <td>ANVISA</td>
+              <td>Existência de pedido de registro, uso emergencial ou pré-submissão para MVA-BN e LC16m8 (2022–2026); relação das dispensas excepcionais concedidas ao MS (datas, quantitativos, validade e devoluções); estágio público de eventual submissão clínica da vacina nacional.</td>
               <td>11/01/2027</td>
             </tr>
             <tr>
               <td><strong>25072.082991/2026-65</strong><br><button type="button" class="mpox-lai-btn no-print" data-lai-id="lai6">Ler na íntegra</button></td>
-              <td><strong>FIOCRUZ</strong> (Bio-Manguinhos)</td>
-              <td>Vacina nacional contra mpox (Bio-Manguinhos + CTVacinas): planos de trabalho públicos, TEDs/convênios, valores globais executados (com datas de repasses/devoluções) e cronograma público de submissão clínica.</td>
+              <td>FIOCRUZ (Bio-Manguinhos)</td>
+              <td>Vacina nacional contra mpox: planos de trabalho públicos, TEDs e convênios, valores globais executados (com datas de repasses e devoluções) e cronograma público de submissão clínica.</td>
               <td>11/01/2027</td>
             </tr>
             <tr>
               <td><strong>23546.177982/2026-11</strong><br><button type="button" class="mpox-lai-btn no-print" data-lai-id="lai7">Ler na íntegra</button></td>
-              <td><strong>UFMG</strong> (CTVacinas)</td>
-              <td>Vacina nacional contra mpox (CTVacinas/UFMG + Bio-Manguinhos): planos de trabalho públicos, fomento, valores globais executados (com datas de repasses/devoluções) e estágio/cronograma público clínico.</td>
+              <td>UFMG (CTVacinas)</td>
+              <td>Vacina nacional contra mpox: planos de trabalho públicos, instrumentos de fomento, valores globais executados (com datas de repasses e devoluções) e estágio e cronograma público clínico.</td>
               <td>11/01/2027</td>
             </tr>
             <tr>
               <td><strong>01233.000497/2026-32</strong><br><button type="button" class="mpox-lai-btn no-print" data-lai-id="lai8">Ler na íntegra</button></td>
-              <td><strong>FINEP</strong> (FNDCT)</td>
-              <td>Fomento público à vacina nacional / Centro Nacional de Vacinas (UFMG/Fiocruz): instrumentos públicos, valores contratados/liberados/executados (com datas e devoluções de saldo) e marcos públicos.</td>
+              <td>FINEP (FNDCT)</td>
+              <td>Fomento público à vacina nacional e ao Centro Nacional de Vacinas: instrumentos públicos, valores contratados e liberados (com datas e devoluções de saldo) e marcos públicos.</td>
               <td>11/01/2027</td>
             </tr>
           </tbody>
         </table>
       </div>
+
+      <h3>Ministério Público Federal, OPAS e possível audiência na CIDH/OEA</h3>
+
+      <p>
+        No <strong>Ministério Público Federal</strong> (PR/AC, procurador da República Lucas Costa Almeida Dias), protocolamos subsídios iniciais em 4 de dezembro e uma segunda atualização técnica em 20 de dezembro nos autos do <strong>Inquérito Civil nº 1.10.000.001360/2026-74</strong>. Em dezembro, o MPF expediu Recomendação formal ao Ministério da Saúde (prazo de 15 dias) cobrando painel semanal de estoques e validades, garantia de vacinação pós-exposição em todos os estados, campanha nacional antiestigma antes do Carnaval de 2027 e planejamento prévio de aquisições. Nossa atualização de 20 de dezembro complementa essa frente com as lacunas retroativas de 2023 a 2026 e os protocolos da LAI.
+      </p>
+
+      <p>
+        Também encaminhamos ofício formal à <strong>Representação da OPAS/OMS no Brasil</strong> pedindo esclarecimentos públicos sobre as regras de alocação da MVA-BN no Fundo Rotatório, as janelas regionais de oferta entre 2023 e 2026 (especialmente em 2025) e o preço referencial. Por ser um organismo internacional com imunidade diplomática, a OPAS não está sujeita à LAI brasileira e não tem obrigação legal de resposta direta a OSCs, razão pela qual requisitamos ao Ministério da Saúde a íntegra das trocas com o Fundo Rotatório sob guarda do Estado brasileiro.
+      </p>
+
+      <p>
+        Caso a auditoria documental de 2023 a 2026 confirme um padrão de compras estritamente reativas ou recusa injustificada de transparência, avaliamos encaminhar informe de monitoramento (art. 41 da Convenção Americana) e solicitar <strong>audiência temática na Comissão Interamericana de Direitos Humanos (CIDH/OEA)</strong> (art. 66 do Regulamento, relatorias REDESCA, Direitos das Pessoas LGBTI e RELE), discutindo também em escala regional as barreiras criadas por monopólios sem registro sanitário nas Américas.
+      </p>
+
+      <details class="mpox-details">
+        <summary>English summary (December 20, 2026) for IACHR/OAS &amp; UN Special Procedures</summary>
+        <div class="mpox-details-body">
+          <p><strong>Context:</strong> Following 10,821 confirmed cases in 2022, Brazil recorded continuous local mpox transmission: 847 cases in 2023, 1,989 in 2024, 1,081 confirmed (1,127 confirmed/probable) in 2025, and over 3,000 confirmed cases with 5 reported deaths in 2026. The Ministry of Health deactivated its emergency operations center (COE-Mpox, Ordinance 7.264/2025) in June 2025 without publishing its technical rationale, and created a lighter National Situation Room only on December 10, 2026 (Ordinance 12.683/2026).</p>
+          <p><strong>December 2026 filings:</strong> On December 17, 2026, the Ministry issued Joint Technical Note No. 493/2026; on December 18–19, it began distributing 25,000 doses and formalized a 127,000-dose PAHO order for January 2027, while manufacturer Bavarian Nordic publicly stated it holds up to 10 million doses/year in capacity and imposes no purchase cap on Brazil (while never filing for full Anvisa registration). Separately, Information Note No. 5/2026-DECIS/SCTIE/MS showed that Brazil's national UFMG/Fiocruz vaccine ranked 21st in PDIL, just below the 20-project funding cutoff due to 2025 budget freezes. On December 20, 2026, o História LGBTI+ filed 10 official Freedom of Information (LAI) requests grouped in 8 fronts on Informa.BR/CGU (deadline January 11, 2027), updated its technical submission in MPF Civil Inquiry No. 1.10.000.001360/2026-74, and sent an official inquiry to PAHO Brazil. If the 2023–2026 audit confirms strictly reactive procurement or unjustified opacity, civil society plans to request a public thematic hearing before the IACHR/OAS (REDESCA, LGBTI Rapporteurship, and RELE).</p>
+        </div>
+      </details>
     </div>
+  </section>
+</article>
 
-    <!-- Texto Corrido Editorial — As Frentes da Auditoria (sem caixinhas/bloquinhos) -->
-    <div class="wrap-reading" style="margin-top: 2.5rem; padding-left: 0; padding-right: 0;">
-      <div class="prose">
-        <h3>1. Compras da MVA-BN via OPAS (2023–2026), o pedido de 127 mil doses e o impasse com a Bavarian Nordic</h3>
-        <p>
-          Em pronunciamento oficial publicado em <strong>16 de dezembro de 2026</strong>, o ministro da Saúde <strong>Alexandre Padilha</strong> afirmou que o Brasil adquiriu todas as doses disponibilizadas todos os anos desde 2023 — referência à <strong>MVA-BN</strong> (Jynneos/Imvanex), única vacina não replicante pré-qualificada pela OMS (setembro de 2024) e segura para pessoas imunossuprimidas. Na mesma semana (<strong>17–18 de dezembro</strong>), contudo, a fabricante dinamarquesa <strong>Bavarian Nordic</strong> encaminhou nota pública à imprensa brasileira declarando capacidade fabril anual de até <strong>10 milhões de doses</strong> e afirmando não impor teto máximo de compra ao Brasil, atribuindo os volumes aos pedidos formalizados via OPAS.
-        </p>
-        <p>
-          Nos dias <strong>18 e 19 de dezembro</strong>, o Ministério iniciou a distribuição do lote emergencial de <strong>25 mil doses</strong> (13.120 enviadas inicialmente a 18 estados, incluindo 500 frascos entregues ao Distrito Federal em 19/12, com reserva para a segunda dose) e confirmou a formalização de um novo pedido de <strong>127 mil doses via Fundo Rotatório da OPAS</strong>, com entregas previstas a partir de janeiro de 2027. Embora bem-vindas no curto prazo, essas medidas emergenciais não encerram a pergunta central dos últimos quatro anos: o que foi efetivamente planejado, pedido, ofertado, negado ou adiado entre 2023 e 2026 — especialmente em <strong>2025</strong>, ano em que não localizamos registro público de nova aquisição anunciada? Por isso, no protocolo <code>25072.082986/2026-52</code>, requisitamos tanto o <strong>documento concretizado do pedido de 127.000 doses</strong> e do lote de 25.000 doses quanto o histórico integral de notas técnicas de demanda, ofícios à OPAS, registros de limite de oferta, eventuais tentativas de compra direta e execução financeira com datas discriminadas. Onde houver hipótese legal específica de sigilo ou documento preparatório, exigimos <strong>acesso parcial tarjado e justificativa fundamentada com base legal expressa</strong> (arts. 7º, § 2º, e 11, § 4º, da LAI).
-        </p>
-
-        <h3>2. Do COE-Mpox desativado em junho de 2025 à Sala de Situação criada em 10 de dezembro de 2026</h3>
-        <p>
-          Em levantamento direto no Diário Oficial da União, identificamos que o <strong>COE-Mpox</strong> — instituído pela <strong>Portaria GM/MS nº 5.192/2024</strong> (agosto de 2024) — foi desativado em junho de 2025 pela <strong>Portaria GM/MS nº 7.264/2025</strong>, ainda durante a vigência da emergência internacional da OMS, sem publicação do parecer técnico que embasou a decisão. Reconhecemos com rigor sanitário que uma estrutura de emergência pode legitimamente ser encerrada diante da queda da curva <em>desde que a rotina do SUS sustente a vigilância e a prevenção</em>: no Painel Mpox do Ministério da Saúde, 2025 registrou cerca de <strong>697 casos no 1º semestre (~116/mês)</strong> e <strong>~430 no 2º semestre (~72/mês)</strong>, fechando com <strong>1.127 casos confirmados e prováveis (1.081 confirmados)</strong>.
-        </p>
-        <p>
-          O problema documental aparece quando se observa a sequência completa: durante <strong>18 meses</strong> (junho de 2025 a 10 de dezembro de 2026), mantida a vigilância de rotina da SVSA, não foi publicado no DOU nenhum ato instituindo instância extraordinária dedicada à mpox. Nesse período, 2026 saltou de <strong>665 casos confirmados</strong> (em 4 de novembro, na instauração do IC do MPF) para <strong>2.050–2.200 casos</strong> (início de dezembro) e <strong>ultrapassou 3.000 casos confirmados com 5 óbitos noticiados</strong>. Somente em <strong>10 de dezembro de 2026</strong> (DOU Edição Extra nº 232-C), já após a aceleração consolidada, saiu a <strong>Portaria GM/MS nº 12.683/2026</strong> criando a <strong>Sala de Situação Nacional para Mpox</strong> — colegiado de monitoramento mais leve que um COE com comando unificado. No protocolo <code>25072.082987/2026-05</code>, pedimos o parecer técnico da desativação de 2025, eventual plano de transição para a rotina, atas concluídas do antigo COE e critérios e atas já aprovadas da nova Sala.
-        </p>
-
-        <h3>3. As alternativas citadas pelo Ministério: vacina japonesa LC16m8 e projeto nacional UFMG/Fiocruz</h3>
-        <p>
-          No pronunciamento de 16 de dezembro, o Ministério citou tratativas com fabricante japonês — referência à vacina <strong>LC16m8 (KM Biologics)</strong>, incluída na lista de uso emergencial (EUL) da OMS em 19 de novembro de 2024 — e o projeto da vacina nacional MVA (<strong>CTVacinas/UFMG + Bio-Manguinhos/Fiocruz</strong>). Pela própria OMS, a LC16m8 é uma vacina <strong>viva atenuada minimamente replicante</strong>, aplicada em dose única com agulha bifurcada (exigindo treinamento específico e manejo de lesão vacinal) e <strong>contraindicada para pessoas gestantes, pessoas imunocomprometidas ou com HIV não controlado, e pessoas com dermatite atópica ou dermatoses esfoliativas</strong> — não substituindo, portanto, a MVA-BN para pessoas vivendo com HIV ou aids com imunossupressão. Já a vacina nacional, que apoiamos integralmente respeitando o tempo da ciência, ainda cumpre escalonamento em boas práticas de fabricação (BPF) e futuras fases clínicas sob crivo da Anvisa, não sendo solução imediata. Os protocolos <code>25072.082988/2026-41</code> (CTAI/MS), <code>25072.082990/2026-11</code> (Anvisa), <code>25072.082991/2026-65</code> (Fiocruz), <code>23546.177982/2026-11</code> (UFMG) e <code>01233.000497/2026-32</code> (Finep/FNDCT) cobram pareceres encerrados, planos de trabalho públicos, execução global com datas e marcos clínicos públicos.
-        </p>
-
-        <h3>4. A nova Nota Técnica nº 493/2026 (17/12), ausência de painel desagregado e estudos na SCTIE/CONITEC</h3>
-        <p>
-          Em <strong>17 de dezembro de 2026</strong>, o Ministério publicou a <strong>Nota Técnica Conjunta nº 493/2026-DPNI/DATHI/SVSA/MS</strong> (atualizando a NT nº 403/2026), estabelecendo que, nos primeiros <strong>15 dias após o descongelamento dos frascos</strong>, a prioridade máxima permanece para <strong>pessoas vivendo com HIV ou aids</strong> com CD4 abaixo de 200 células/mm³ (e outras imunodeficiências), obrigatoriamente pela <strong>via subcutânea (0,5 mL)</strong>; decorrido esse prazo, para evitar desperdício, a oferta se estende simultaneamente às demais pessoas vivendo com HIV ou aids, usuários de PrEP, profissionais de laboratório e pós-exposição (18 a 49 anos com contato de risco), priorizando a <strong>via intradérmica (0,1 mL)</strong> com intercambiabilidade para a 2ª dose. Reafirmamos: <strong>nunca pedimos vacinação em massa</strong>. No NUP <code>25072.082988/2026-41</code>, pedimos os dados agregados já produzidos de 2023 a 2026 (doses distribuídas, D1, D2, PEP, perdas e devoluções com datas discriminadas por UF/ano, respeitando integralmente a <strong>LGPD</strong> e a <strong>Lei nº 14.289/2022</strong>); e no NUP <code>25072.082989/2026-96</code> (SCTIE/CONITEC), pedimos eventuais estudos concluídos sobre avaliação pela CONITEC mesmo sem registro na Anvisa (<strong>art. 19-T, § único, II, da Lei nº 8.080/1990</strong> c/c <strong>art. 8º, § 5º, da Lei nº 9.782/1999</strong>, sopesada a regra de 180 dias do <strong>Decreto nº 7.646/2011</strong>) ou sobre a manutenção de compras via OPAS no orçamento de 2027.
-        </p>
-      </div>
-    </div>
-
-    <!-- Provas Documentais Oficiais Assinadas (DOU + NT 403) -->
-    <div id="provas-oficiais" style="margin-top: 2.5rem; scroll-margin-top: 138px;">
-      <h3 class="t-h3">Provas documentais oficiais consultadas (clique para ampliar)</h3>
-      <p class="t-body mt-1">Reproduções diretas dos atos oficiais publicados no Diário Oficial da União e pelo Departamento do Programa Nacional de Imunizações (DPNI/SVSA/MS) — posteriormente complementados pela <strong>Nota Técnica Conjunta nº 493/2026 (17/12/2026)</strong>.</p>
-      <div class="mpox-doc-grid">
-        <figure class="mpox-doc-figure">
-          <a href="assets/print_dou_12683_p10.jpg" target="_blank" rel="noopener">
-            <img src="assets/print_dou_12683_p10.jpg" alt="Diário Oficial da União, Edição Extra nº 232-C, 10 de dezembro de 2026, página 10 — Portaria GM/MS nº 12.683/2026 instituindo a Sala de Situação Nacional para Mpox">
-          </a>
-          <figcaption>
-            <strong>DOU 10/12/2026 · Edição Extra 232-C (pág. 10)</strong>
-            Portaria GM/MS nº 12.683/2026 — institui a Sala de Situação Nacional para Mpox no âmbito da SVSA/MS.
-          </figcaption>
-        </figure>
-        <figure class="mpox-doc-figure">
-          <a href="assets/print_dou_12683_p11.jpg" target="_blank" rel="noopener">
-            <img src="assets/print_dou_12683_p11.jpg" alt="Diário Oficial da União, Edição Extra nº 232-C, 10 de dezembro de 2026, página 11 — Composição da Sala de Situação (DATHI, DEMSP, SCTIE e órgãos consultivos)">
-          </a>
-          <figcaption>
-            <strong>DOU 10/12/2026 · Edição Extra 232-C (pág. 11)</strong>
-            Art. 2º: coordenação DATHI, secretaria-executiva DEMSP, presença da SCTIE e órgãos consultivos (Anvisa, Fiocruz, OPAS, CNS, CONASS e CONASEMS).
-          </figcaption>
-        </figure>
-        <figure class="mpox-doc-figure">
-          <a href="assets/print_nt403_p1.jpg" target="_blank" rel="noopener">
-            <img src="assets/print_nt403_p1.jpg" alt="Nota Técnica Conjunta nº 403/2026-DPNI/SVSA/MS, de 05 de novembro de 2026">
-          </a>
-          <figcaption>
-            <strong>Nota Técnica Conjunta nº 403/2026 (05/11/2026)</strong>
-            Documento operacional posteriormente atualizado pela <strong>NT Conjunta nº 493/2026 (17/12/2026)</strong> — distinto das NTs internas de demanda e compra solicitadas via LAI.
-          </figcaption>
-        </figure>
-      </div>
-    </div>
-
-    <div class="mpox-callout mpox-callout-accent" style="margin-top: 1.5rem;">
-      <strong>Transparência e compromisso de atualização contínua:</strong> os <strong>8 protocolos oficiais de LAI registrados em 20/12/2026</strong> no Informa.BR/CGU têm prazo legal inicial de resposta em <strong>11/01/2027</strong> (20 dias, prorrogáveis por mais 10, art. 11 da Lei nº 12.527/2011). Assim que cada órgão responder — ou apresentar eventuais negativas sujeitas a recurso —, publicaremos as respostas integrais nesta página e nos autos do IC do MPF. Encontrou alguma brecha técnica ou tem documentação complementar? Utilize o <a href="#sugerir-edicao" style="text-decoration: underline; color: var(--ink); font-weight: 700;">canal de revisão colaborativa abaixo</a>.
-    </div>
-  </div>
-</section>
-
-<!-- 0. PREMISSAS, POSICIONAMENTO E METODOLOGIA -->
-<section id="escopo" class="mpox-section bg-white">
-  <div class="wrap-reading">
-    <h2 class="t-h2">Premissas metodológicas e demarcação do objeto deste dossiê</h2>
-
-    <div class="prose mt-3">
-      <p>
-        Este documento parte de quatro compromissos explícitos que blindam a discussão contra usos oportunistas, pânico moral ou desinformação: <strong>defesa integral do Sistema Único de Saúde (SUS)</strong>, <strong>respeito irrestrito à evidência científica e à segurança vacinal</strong>, <strong>separação honesta entre gargalos externos de mercado e responsabilidades internas de gestão</strong>, e <strong>recusa de soluções simplistas</strong>.
-      </p>
-      <p>
-        Não estamos prescrevendo uma rota tecnológica única, tampouco defendendo vacinação universal em massa da população brasileira ou o atropelamento de protocolos clínicos da Anvisa. A tese central deste dossiê é objetiva: passados quase cinco anos desde a emergência global de 2022, a mpox consolidou <strong>transmissão autóctone contínua no Brasil</strong>, com períodos recorrentes de aceleração. Mesmo diante da concentração produtiva internacional, o Estado brasileiro deve à população e às comunidades mais afetadas <strong>transparência ativa de dados</strong>, <strong>avaliação formal de rotina focalizada na CONITEC</strong>, <strong>planejamento plurianual para 2027 em diante</strong>, <strong>comunicação pública territorial livre de estigma</strong> e <strong>governança participativa permanente</strong>.
-      </p>
-      <p>
-        <strong>Nota sobre metodologia, histórico de versões e abertura à revisão por pares:</strong> a base histórica original deste dossiê foi checada em fontes primárias oficiais até <strong>26 de novembro de 2026 (Versão 1.0)</strong>, atualizada em <strong>16 de dezembro de 2026 (Versão 2.0)</strong> e <strong>integralmente reescrita em formato de reportagem longa na Versão 4.0 em 20 de dezembro de 2026, às 11h15 BRT</strong>, incorporando a Recomendação do MPF de dez/2026, a NT Conjunta nº 493/2026 (17/12), a nota pública da Bavarian Nordic (17–18/12), o início da distribuição de 25 mil doses e o pedido de 127 mil doses via OPAS (18–19/12), os <strong>8 protocolos oficiais (NUPs) no Informa.BR/CGU</strong> e a <strong>2ª atualização técnica ao MPF (20/12/2026)</strong>. Mantemos ao final desta página um <a href="#sugerir-edicao">canal aberto de revisão colaborativa</a> para correções, atualizações ou dados locais.
-      </p>
-    </div>
-  </div>
-</section>
-
-<!-- 1. EPIDEMIOLOGIA, EFETIVIDADE VACINAL E GENÔMICA -->
-<section id="epidemiologia" class="mpox-section bg-paper">
-  <div class="wrap-reading">
-    <h2 class="t-h2">Vigilância epidemiológica, efetividade real da vacina e circulação genômica no Brasil (2022 a dezembro de 2026)</h2>
-
-    <div class="prose mt-3">
-      <p>
-        Após o pico inicial da primeira emergência global em 2022, quando o Brasil contabilizou aproximadamente <strong>10.821 casos</strong>, o tema perdeu espaço na cobertura diária da imprensa, gerando a percepção equivocada de que o vírus teria sido eliminado do país. A série consolidada pelo Painel Mpox do Ministério da Saúde (SVSA/MS) e pelas secretarias estaduais — atualizada até <strong>dezembro de 2026</strong> — demonstra o oposto: <strong>transmissão autóctone ininterrupta em todos os anos subsequentes</strong>, com <strong>847 registros em 2023</strong>, <strong>1.989 em 2024</strong>, <strong>1.127 casos confirmados e prováveis em 2025 (1.081 confirmados — cerca de 697 no 1º semestre, ~116/mês, e ~430 no 2º semestre, ~72/mês)</strong> e uma forte aceleração ao longo de 2026, que saltou de <strong>665 casos confirmados</strong> em 4 de novembro (instauração do IC do MPF) para <strong>mais de 3.000 casos confirmados e 5 óbitos noticiados em dezembro de 2026</strong> — quase o triplo do total anual de 2025.
-      </p>
-      <p>
-        A distribuição geográfica evidencia concentração expressiva nos estados com maior rede de diagnóstico molecular — sobretudo <strong>São Paulo</strong>, <strong>Rio de Janeiro</strong> e <strong>Ceará</strong> (que, juntos, concentraram mais de 73% dos registros e receberam as maiores parcelas do lote emergencial distribuído em 18–19 de dezembro: 3.000 doses para SP, 3.000 para RJ e 1.500 para o CE, além de 500 frascos entregues ao DF em 19/12), acompanhados por casos em Minas Gerais, Bahia, Distrito Federal e demais unidades federativas. Fora dos grandes polos, o acesso desigual a exames PCR e o medo do estigma nos serviços locais elevam o risco de subnotificação silenciosa — reforçando a urgência de <strong>boletins epidemiológicos regulares em transparência ativa</strong> com clados, internações e óbitos.
-      </p>
-    </div>
-
-    <div class="mpox-chart-card" style="background: var(--white);">
-      <div class="mpox-chart-head">
-        <h3 class="mpox-chart-title">Série temporal de casos confirmados de mpox no Brasil (2023 a dezembro de 2026)</h3>
-        <span class="mpox-chart-badge">~2,8x em 2026 sobre 2025</span>
-      </div>
-      <svg viewBox="0 0 640 240" width="100%" role="img" aria-label="Gráfico de barras de casos confirmados de mpox no Brasil: 847 em 2023, 1.989 em 2024, 1.081 em 2025 e mais de 3.000 em dezembro de 2026">
-        <rect x="0" y="0" width="640" height="240" fill="transparent"/>
-        <rect x="16" y="10" width="270" height="26" rx="6" fill="#ECEEE9"/>
-        <text x="26" y="27" font-family="Inter, sans-serif" font-size="11.5" font-weight="600" fill="#17191C">Pico inicial em 2022: 10.821 casos (fora de escala)</text>
-        <line x1="20" y1="200" x2="620" y2="200" stroke="#17191C" stroke-width="1.5"/>
-
-        <rect x="65" y="162" width="90" height="38" rx="6" fill="#CBD5E1"/>
-        <text x="110" y="154" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#17191C">847</text>
-        <text x="110" y="221" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#525760">2023</text>
-
-        <rect x="205" y="111" width="90" height="89" rx="6" fill="#94A3B8"/>
-        <text x="250" y="103" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#17191C">1.989</text>
-        <text x="250" y="221" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#525760">2024</text>
-
-        <rect x="345" y="152" width="90" height="48" rx="6" fill="#94A3B8"/>
-        <text x="390" y="144" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#17191C">1.081</text>
-        <text x="390" y="221" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#525760">2025</text>
-
-        <rect x="485" y="65" width="90" height="135" rx="6" fill="#17191C"/>
-        <rect x="485" y="65" width="90" height="10" rx="3" fill="#CCFF00"/>
-        <text x="530" y="56" text-anchor="middle" font-family="Inter, sans-serif" font-size="13.5" font-weight="800" fill="#17191C">&gt;3.000*</text>
-        <text x="530" y="221" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#17191C">2026* (dez)</text>
-      </svg>
-      <p class="mpox-chart-foot">
-        *Dados consolidados até meados de dezembro de 2026 (Painel Mpox/MS, Agência Brasil/EBC e secretarias estaduais; 5 óbitos noticiados em 2026; 2025 fechou com 1.081 confirmados e 1.127 confirmados/prováveis). A separação do pico pandêmico de 2022 evita distorção visual da circulação de 2023 a 2026.
-      </p>
-    </div>
-
-    <div class="mpox-callout" style="background: #FEF3C7; border-left: 4px solid #D97706; margin-top: 1.5rem;">
-      <strong>Atenção — recorte histórico preservado (até 24/11/2026):</strong> a tabela municipal abaixo foi levantada na <strong>Versão 1.0 (novembro de 2026)</strong> para documentar a velocidade inicial da curva na capital paulista (de setembro a novembro) e <strong>não incorpora os registros posteriores de dezembro de 2026</strong>, período em que o acumulado nacional já ultrapassou 3.000 casos.
-    </div>
-
-    <div class="mpox-table-wrap">
-      <table class="mpox-data-table">
-        <thead>
-          <tr>
-            <th>Recorte na capital paulista (2026)</th>
-            <th>Casos notificados</th>
-            <th>Janela observada</th>
-            <th>Média diária normalizada</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Setembro de 2026</strong></td>
-            <td>22 casos</td>
-            <td>30 dias</td>
-            <td><strong>0,7 caso/dia</strong></td>
-          </tr>
-          <tr>
-            <td><strong>Outubro de 2026</strong></td>
-            <td>81 casos</td>
-            <td>31 dias</td>
-            <td><strong>2,6 casos/dia</strong></td>
-          </tr>
-          <tr>
-            <td><strong>Novembro de 2026 (parcial)</strong></td>
-            <td>120 casos</td>
-            <td>24 dias (até 24/11)</td>
-            <td><strong>5,0 casos/dia</strong> (mais de 7x a taxa diária de setembro)</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="prose">
-      <h3>Por que compras reativas no pico falham: janela imunológica e efetividade de 1 vs. 2 doses</h3>
-      <p>
-        Estudos observacionais de referência publicados no <em>New England Journal of Medicine</em> (Deputy, Dalton et al., 2023 — base nacional Epic Cosmos, incluindo pacientes imunossuprimidos) e no <em>MMWR</em> do CDC (Dalton et al., 2023 — estudo caso-controle multijurisdicional em serviços de saúde sexual) demonstram dois dados cruciais para o planejamento público:
-      </p>
-      <ul>
-        <li><strong>Esquema completo (2 doses, intervalo de 28 dias):</strong> efetividade real estimada entre <strong>66,0% (NEJM) e 86% (CDC MMWR)</strong> na prevenção da doença clinicamente atendida;</li>
-        <li><strong>Dose única (1 dose):</strong> proteção substancialmente menor, entre <strong>35,8% (NEJM) e 75% (CDC MMWR)</strong>.</li>
-      </ul>
-      <p>
-        Como a resposta imune plena exige duas doses separadas por 28 dias somadas a cerca de 14 dias após a segunda aplicação (<strong>aproximadamente 42 dias desde a primeira dose</strong>), depender de compras emergenciais apenas quando a curva já acelerou em outubro ou novembro é, por definição imunológica, tardio para conter a onda em curso. O mesmo vale para a <strong>vacinação pós-exposição (PEP vacinal)</strong>, cuja eficácia depende de aplicação preferencial em até 4 dias (limite de até 14 dias) após o contato — algo inviabilizado quando faltam estoques locais, como o próprio Ministério Público Federal ressaltou ao abrir inquérito após a suspensão da vacinação no Distrito Federal em 3 de novembro de 2026.
-      </p>
-    </div>
-
-    <div class="mpox-callout" style="background: var(--white);">
-      <strong>Vigilância genômica sem alarmismo (Clado Ib e Clado IIb):</strong> o Instituto Adolfo Lutz (SP) e laboratórios de referência identificaram expansão relevante do <strong>Clado Ib</strong> ao lado do <strong>Clado IIb</strong> em amostras sequenciadas no segundo semestre de 2026, quando em 2025 sua participação era estatisticamente residual. É indispensável manter rigor metodológico: a vigilância genômica analisa uma fração amostral dos casos (com cobertura desigual entre estados) e, até o momento, os dados clínicos brasileiros mostram <strong>gravidade e letalidade semelhantes às do Clado IIb</strong>, concentradas em pacientes com imunossupressão grave. O achado não autoriza pânico midiático nem estigmatização, mas elimina qualquer justificativa para manter a resposta em modo de improviso episódico.
-    </div>
-  </div>
-</section>
-
-<!-- 2. DESIGUALDADE NORTE-SUL E MONOPÓLIO -->
-<section id="desigualdade" class="mpox-section bg-white">
-  <div class="wrap-reading">
-    <h2 class="t-h2">Desigualdade Norte-Sul e a anatomia do monopólio estrutural da Bavarian Nordic</h2>
-
-    <div class="prose mt-3">
-      <p>
-        Qualquer crítica justa à gestão brasileira precisa reconhecer o terreno desigual do mercado internacional de imunobiológicos. A diferença brutal de cobertura vacinal entre o Norte Global e a América Latina não decorre de uma suposta incapacidade do PNI brasileiro — historicamente um dos maiores e mais respeitados programas públicos de vacinação do mundo —, mas da interseção entre <strong>assimetria fiscal/geopolítica</strong>, <strong>concentração fabril privada</strong> e <strong>ausência de coordenação plurianual de demanda na região</strong>.
-      </p>
-      <p>
-        Os <strong>Estados Unidos</strong> aplicaram <strong>mais de 1,2 milhão de doses</strong> apoiando-se em estoques estratégicos de biodefesa pré-pagos ao longo de duas décadas sob o <em>Project BioShield</em> (NIH/BARDA). A <strong>Inglaterra</strong> ultrapassou <strong>165 mil doses aplicadas</strong> (101 mil primeiras doses e 63 mil segundas doses — taxa de completude de ~62%) mediante contratos bilaterais plurianuais em moeda forte e, em <strong>agosto de 2025</strong>, incorporou a vacina como <strong>programa nacional de rotina</strong> nos serviços de saúde sexual do NHS. Na outra ponta, toda a <strong>América Latina</strong> somou cerca de <strong>50 mil esquemas completos via OPAS</strong> até 2025. No <strong>Brasil</strong>, desde o início da aplicação em março de 2023 até novembro de 2026, foram registradas cerca de <strong>41.200 doses acumuladas</strong>. Normalizando pela população (IBGE ~212,6 milhões vs. ONS Inglaterra ~57 milhões), a Inglaterra aplicou cerca de <strong>290 doses por 100 mil habitantes</strong> contra <strong>~19 por 100 mil no Brasil</strong> — defasagem proporcional próxima de <strong>15 vezes</strong>.
-      </p>
-    </div>
-
-    <div class="mpox-chart-card">
-      <div class="mpox-chart-head">
-        <h3 class="mpox-chart-title">Desigualdade proporcional de acesso: doses aplicadas por 100 mil habitantes</h3>
-        <span class="mpox-chart-badge">Defasagem per capita de ~15x</span>
-      </div>
-      <svg viewBox="0 0 640 155" width="100%" role="img" aria-label="Comparativo proporcional: Inglaterra cerca de 290 doses por 100 mil habitantes versus Brasil cerca de 19 doses por 100 mil habitantes">
-        <text x="10" y="30" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#17191C">Inglaterra (UKHSA / NHS England)</text>
-        <text x="630" y="30" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#525760">Rotina desde ago/2025 • &gt;165 mil doses</text>
-        <rect x="10" y="40" width="530" height="24" rx="5" fill="#17191C"/>
-        <text x="550" y="57" font-family="Inter, sans-serif" font-size="13.5" font-weight="800" fill="#17191C">~290 / 100 mil</text>
-
-        <text x="10" y="102" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#17191C">Brasil (SUS / PNI)</text>
-        <text x="630" y="102" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#525760">Lotes pontuais desde mar/2023 • ~41,2 mil doses</text>
-        <rect x="10" y="112" width="530" height="24" rx="5" fill="#ECEEE9"/>
-        <rect x="10" y="112" width="36" height="24" rx="5" fill="#CCFF00" stroke="#17191C" stroke-width="1.5"/>
-        <text x="58" y="129" font-family="Inter, sans-serif" font-size="13.5" font-weight="800" fill="#17191C">~19 / 100 mil</text>
-      </svg>
-      <p class="mpox-chart-foot">
-        Referências internacionais: EUA (&gt;1,2 milhão de doses, CDC) e América Latina (~50 mil esquemas completos via OPAS até 2025). Fontes: UKHSA/NHS England (2025), Painel Mpox/MS (nov/2026), IBGE e ONS.
-      </p>
-    </div>
-
-    <div class="prose">
-      <h3>Por que o monopólio da MVA-BN não se resolve com "quebra de patente" simples</h3>
-      <p>
-        Para evitar simplificações que enfraquecem a incidência pública, é necessário descrever o monopólio da dinamarquesa <strong>Bavarian Nordic A/S</strong> com rigor jurídico e industrial:
-      </p>
-      <ul>
-        <li><strong>Única vacina segura para imunossuprimidos graves:</strong> embora existam outras vacinas contra ortopoxvírus (como a ACAM2000, replicante, e a LC16m8 da japonesa KM Biologics, minimamente replicante e incluída na lista EUL da OMS em novembro de 2024), ambas são contraindicadas ou fortemente restritas para pessoas com imunossupressão avançada. A <strong>MVA-BN (Jynneos/Imvanex)</strong>, pré-qualificada pela OMS em 13 de setembro de 2024, é a única vacina não replicante de 3ª geração com perfil amplo de segurança para PVHA imunossuprimidas.</li>
-        <li><strong>Monopólio estrutural composto (além da patente primária):</strong> depósitos originais da cepa MVA-BN do início dos anos 2000 (como o depósito brasileiro BRPI0115533) já venceram ou sofreram o limite de prazo fixado pelo STF na <strong>ADI 5529/2021</strong>. A barreira atual combina <strong>patentes secundárias</strong> de processo/formulação, <strong>segredo industrial biológico</strong> (cultivo em fibroblastos de embrião de galinha e domínio de biorreatores), plantas certificadas em BPF e proteção de dados regulatórios (art. 39.3 do TRIPS). No Brasil, o <strong>Veto nº 48/2021</strong> à Lei nº 14.200/2021 (mantido pelo Congresso) retirou a obrigatoriedade de repasse de <em>know-how</em> e material biológico em licenças compulsórias — tornando uma quebra de patente isolada no INPI insuficiente para produzir uma vacina viral sem transferência tecnológica ou desenvolvimento autônomo.</li>
-        <li><strong>Risco socializado, controle concentrado e preços elevados:</strong> conforme relatório da <em>Public Citizen</em> (2024), a Bavarian Nordic recebeu <strong>mais de US$ 2,3 bilhões</strong> em financiamentos de P&amp;D (NIH/BARDA) e contratos governamentais de biodefesa dos EUA desde 2003. Ainda assim, o preço contratual de referência da UNICEF ficou em <strong>US$ 65 por dose</strong> (chegando a até <strong>US$ 100</strong> no mercado comercial), acima do estimado em compras volumosas norte-americanas (~US$ 55).</li>
-        <li><strong>Capacidade fabril e demanda previsível:</strong> diante da crise africana do Clado Ib, a Bavarian Nordic anunciou expansão fabril para até <strong>10 milhões de doses até o fim de 2025</strong> e abriu tratativas de envase local (<em>fill-and-finish</em>) com o <strong>Africa CDC</strong> e o <strong>Mecanismo de Acesso e Alocação (AAM)</strong> da OMS/Gavi/UNICEF/CEPI. Na América Latina, porém, o acesso continuou fragmentado em compras pontuais e sem transparência pública de preços no Fundo Rotatório da OPAS.</li>
-      </ul>
-      <p>
-        <em>(Nota de rigor financeiro: este dossiê <strong>evita propositalmente</strong> usar a margem EBITDA consolidada da Bavarian Nordic no 3º trimestre de 2026 — 34,4% — como prova de lucro exclusivo na mpox, pois o balanço corporativo da empresa indica que 63,4% da receita trimestral veio de vacinas comerciais de viagem e apenas 33,6% de preparação pública. A crítica de economia política sustenta-se integralmente nos fatos diretamente ligados à mpox: financiamento público norte-americano de US$ 2,3 bi, preço unitário elevado de US$ 65 a US$ 100, ausência de registro no Brasil e concentração produtiva na Europa.)</em>
-      </p>
-    </div>
-  </div>
-</section>
-
-<!-- 3. MARCO REGULATÓRIO, LOGÍSTICA E INQUÉRITO DO MPF -->
-<section id="sus-logistica" class="mpox-section bg-paper">
-  <div class="wrap-reading">
-    <h2 class="t-h2">Marco regulatório da Anvisa, gargalos logísticos no SUS e o Inquérito Civil do MPF</h2>
-
-    <div class="prose mt-3">
-      <h3>Evolução normativa na Anvisa: por que o país opera em excepcionalidade permanente</h3>
-      <p>
-        É juridicamente incorreto atribuir à Anvisa a ausência de registro definitivo da vacina no país. Nos termos do <strong>art. 12 da Lei nº 6.360/1976</strong>, o pedido de registro sanitário é ato de iniciativa voluntária da empresa fabricante ou detentora com Autorização de Funcionamento (AFE) no Brasil — e a Bavarian Nordic nunca protocolou pedido de registro comercial no país. Para viabilizar o acesso pelo SUS sem travar a proteção da população, a Anvisa adotou autorizações excepcionais rigorosas, exigindo aprovação prévia por autoridades de referência (OMS, FDA, EMA, MHRA, PMDA ou Health Canada) e liberação de lotes pelo <strong>INCQS/Fiocruz</strong>:
-      </p>
-    </div>
-
-    <div class="mpox-table-wrap">
-      <table class="mpox-data-table">
-        <thead>
-          <tr>
-            <th>Norma / Ato</th>
-            <th>Período</th>
-            <th>Status jurídico atual (Dez/2026)</th>
-            <th>Alcance prático</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>RDC Anvisa nº 747/2022</strong></td>
-            <td>Ago/2022 a Jul/2024</td>
-            <td><strong>Revogada</strong> (jul/2024)</td>
-            <td>Criou a primeira dispensa emergencial de registro durante o surto global de 2022.</td>
-          </tr>
-          <tr>
-            <td><strong>RDC Anvisa nº 892/2024</strong></td>
-            <td>Ago/2024 a Set/2025</td>
-            <td><strong>Vigência cessada</strong> (art. 25)</td>
-            <td>Reeditou a dispensa temporária na 2ª ESPII; perdeu vigência automática quando a OMS encerrou a ESPII em 05/09/2025.</td>
-          </tr>
-          <tr>
-            <td><strong>Lei nº 9.782/1999 (art. 8º, § 5º) + RDC nº 203/2017 (art. 3º, III)</strong></td>
-            <td>Permanente</td>
-            <td><strong>Vigente</strong></td>
-            <td>Regra permanente para importação excepcional pelo MS de imunobiológicos sem registro via Fundo Rotatório da OPAS.</td>
-          </tr>
-          <tr>
-            <td><strong>Nota Técnica Conjunta nº 403/2026-DPNI/SVSA/MS</strong></td>
-            <td>05/11/2026</td>
-            <td><strong>Vigente</strong> (ato orientador)</td>
-            <td>Autoriza via <strong>intradérmica (0,1 mL, até 5 doses/frasco)</strong> para PrEP e técnicos de lab imunocompetentes; mantém <strong>subcutânea (0,5 mL)</strong> para PVHA imunossuprimidas.</td>
-          </tr>
-          <tr>
-            <td><strong>Lei nº 8.080/1990 (art. 19-T, § único, II)</strong></td>
-            <td>Permanente (redação Lei 14.313/2022)</td>
-            <td><strong>Vigente</strong></td>
-            <td>Prevê avaliação pela CONITEC, <strong>mesmo sem registro na Anvisa</strong>, para produtos adquiridos via organismos multilaterais (OPAS) em programas do MS, por demanda interna.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="prose">
-      <h3>Escala da demanda prioritária, cadeia de frio e necessidade de conciliação oficial via LAI</h3>
-      <p>
-        Nos comunicados públicos localizados até dezembro de 2026, constam anúncios de compras via OPAS de <strong>47 mil doses em 2023</strong>, <strong>25 mil em 2024</strong>, <strong>25 mil doses</strong> cuja distribuição emergencial se iniciou em <strong>18–19/12/2026</strong> (13.120 iniciais para 18 UFs, incluindo 500 frascos ao DF) e a formalização de um novo pedido de <strong>127 mil doses</strong> via Fundo Rotatório da OPAS com previsão a partir de janeiro de 2027 — sendo <strong>2025 o ano em que não localizamos registro público de nova aquisição anunciada</strong>. Diante da divergência entre o pronunciamento ministerial (16/12) e a nota pública da Bavarian Nordic (17–18/12), requisitamos via LAI (NUP <code>25072.082986/2026-52</code>) os registros concluídos de 2023 a 2026 e o documento concretizado do pedido de 127.000 doses. Dois descompassos estruturais seguem exigindo transparência documental:
-      </p>
-      <ol>
-        <li><strong>Descompasso frente à população-alvo já eleita pelo SUS:</strong> segundo o <strong>Painel PrEP oficial do Ministério da Saúde (2025/2026)</strong>, o SUS acompanha cerca de <strong>166,1 mil usuários ativos de PrEP</strong> (dos quais 76,6% a 78,6% são homens gays e outros HSH, 7,3% a 7,6% mulheres cis e 2,6% a 3% mulheres trans e travestis), além do contingente de <strong>pessoas vivendo com HIV ou aids</strong> com baixa contagem de células CD4. Mesmo com o fracionamento intradérmico das NTs Conjuntas nº 403/2026 e nº 493/2026 — restrito a imunocompetentes elegíveis, com prioridade de 15 dias pós-descongelamento para CD4 &lt; 200 na via subcutânea (0,5 mL) e rendimento prático frequentemente de 3 a 4 doses por frasco devido ao volume morto de seringas e <strong>validade de poucas horas (8h em 2 a 8 °C) após perfuração</strong> —, lotes pontuais de 25 mil doses ficaram estruturalmente aquém da demanda prioritária nacional.</li>
-        <li><strong>Ausência de painel aberto consolidado e conciliação físico-financeira (2023–2026):</strong> no levantamento público de novembro de 2026, entre as <strong>72 mil doses com aquisição pública localizada até 2024</strong> e cerca de <strong>41,2 mil doses aplicadas reportadas até nov/2026</strong>, permanecia uma diferença aproximada de <strong>30,8 mil doses</strong> sem balanço aberto. Como o imunizante exige congelamento profundo a <strong>-20 °C</strong> e expira em <strong>28 dias após descongelamento (2 a 8 °C)</strong>, a ausência de um painel aberto desagregado por dose (D1, D2, esquema completo e pós-exposição), categoria prioritária, perdas/devoluções e estado impede a conciliação pela sociedade — objeto expresso do NUP <code>25072.082988/2026-41</code> (Informa.BR) e da Recomendação do MPF de dez/2026.</li>
-      </ol>
-    </div>
-
-    <div class="mpox-callout mpox-callout-accent">
-      <strong>O Inquérito Civil do Ministério Público Federal (IC nº 1.10.000.001360/2026-74 — subsídios em 04/12 e 2ª atualização em 20/12/2026):</strong> em decorrência de relatos de desabastecimento e da suspensão temporária da vacinação no Distrito Federal em <strong>3 de novembro de 2026</strong>, a Procuradoria da República no Acre (Dr. Lucas Costa Almeida Dias) instaurou o <strong>IC nº 1.10.000.001360/2026-74</strong> e expediu <strong>Recomendação formal em dezembro de 2026</strong> (prazo de 15 dias para painel semanal de estoques, reserva de PEP, campanha pré-Carnaval 2027 e planejamento para 2027). <strong>O História LGBTI+</strong> protocolou subsídios iniciais em <strong>04/12/2026</strong> e a <strong>2ª atualização técnica em 20/12/2026</strong> com os fatos supervenientes (10–20/12) e os <strong>8 NUPs oficiais de LAI</strong> listados na <a href="#protocolos-lai" style="text-decoration:underline; color:var(--ink); font-weight:700;">tabela de protocolos acima</a>.
-    </div>
-  </div>
-</section>
-
-<!-- 4. PREVENÇÃO COMBINADA, COMUNICAÇÃO E ECONOMIA NOTURNA -->
-<section id="prevencao" class="mpox-section bg-white">
-  <div class="wrap-reading">
-    <h2 class="t-h2">Prevenção combinada, vazio de comunicação pública e impacto sobre a cena cultural</h2>
-
-    <div class="prose mt-3">
-      <h3>Por que terceirizar a prevenção apenas ao comportamento individual na ponta falha</h3>
-      <p>
-        Uma objeção recorrente no debate clínico afirma que, por se tratar de agravo com baixa letalidade geral na população ampla, bastaria reforçar a "orientação comportamental na ponta" sem estruturar programa contínuo de imunização focalizada — mesmo com o país ultrapassando <strong>3.000 casos confirmados e 5 óbitos noticiados em 2026</strong> (após 1.127 confirmados e prováveis em 2025). Essa posição contraria tanto o consenso internacional recente quanto a própria doutrina científica do SUS:
-      </p>
-      <ul>
-        <li><strong>Consenso internacional de rotina focalizada:</strong> o NHS England/UKHSA (agosto de 2025), o CDC norte-americano, os Países Baixos e o <em>WHO Strategic Framework for Mpox (2024–2027)</em> não recomendam vacinação universal da população geral, mas consolidaram a <strong>vacinação pré-exposição focalizada de rotina</strong> nos serviços de saúde sexual para redes de maior exposição (HSH com múltiplas parcerias ou frequência a espaços de sociabilidade sexual, usuários de PrEP, pessoas trans em vulnerabilidade ampliada e PVHA imunossuprimidas).</li>
-        <li><strong>Fundamento oficial do SUS — Prevenção Combinada:</strong> o manual <em>Prevenção Combinada do HIV: bases conceituais para profissionais, trabalhadores(as) e gestores(as) de saúde</em>, publicado pelo próprio <strong>Ministério da Saúde (2017)</strong>, e o quadro conceitual de <strong>vulnerabilidade individual, social e programática</strong> (José Ricardo Ayres, Vera Paiva, Richard Parker e UNAIDS) demonstram que estratégias puramente comportamentais fracassam quando o Estado não oferece o eixo <strong>biomédico</strong> (vacina, testagem rápida, PrEP) nem enfrenta as barreiras <strong>estruturais</strong> (estigma, acesso desigual a exames e afastamento laboral no isolamento).</li>
-      </ul>
-
-      <h3>Vazio de comunicação pública federal, sobrecarga local e proteção ao art. 220 da CF/88</h3>
-      <p>
-        Em <strong>27 de outubro de 2026</strong>, o Ministério da Saúde publicou a <strong>Portaria GM/MS nº 12.301/2026</strong>, instituindo a Política Nacional de Informação e Saúde Digital (PNISD), voltada à infraestrutura de dados e RNDS. Em contraste, as propostas aprovadas pela <strong>17ª Conferência Nacional de Saúde (Resolução CNS nº 719/2023)</strong> para estruturar uma <strong>Política Nacional de Comunicação Pública do SUS</strong> seguem sem regulamentação federal.
-      </p>
-      <p>
-        Na ausência de campanhas federais territoriais e permanentes, a orientação acaba recaindo sobre serviços públicos estaduais e municipais sobrecarregados — como CTAs, SAEs, ambulatórios trans e o CRT DST/Aids de São Paulo, que não dispõem de orçamento federal de mídia de massa — e sobre coletivos comunitários e divulgadores científicos independentes. Esse vazio facilita a circulação de desinformação em plataformas digitais e coberturas sensacionalistas que reativam estigmas históricos contra pessoas LGBTQIA+ e afastam pessoas sintomáticas do teste e do cuidado (Sousa, Sousa e Fronteira, <em>Revista Brasileira de Enfermagem</em>, 2022). <em>(Ressalva constitucional expressa: este dossiê defende integralmente a liberdade de imprensa assegurada no art. 220 da CF/88 e na ADPF 130/STF, propondo transparência ativa e comunicação pública estatal qualificada — nunca censura editorial.)</em>
-      </p>
-
-      <h3>Externalidade econômica regressiva, estigma e negligência seletiva na ponta</h3>
-      <p>
-        A mpox pode atingir qualquer pessoa por contato físico próximo — premissa sanitária essencial que deve orientar toda comunicação pública. Contudo, quando o Estado não constrói cobertura vacinal prévia entre 2023 e 2026 nem promove comunicação antecipada de redução de danos, o custo financeiro e moral da contenção em momentos de aceleração é privatizado e transferido de forma desproporcional. Se confirmado um histórico de compras apenas reativas, tais efeitos configuram <strong>prejuízo econômico, estigma e negligência seletiva — atingindo especialmente parte da população LGBTQIA+, pessoas vivendo com HIV ou aids, pessoas trabalhadoras do sexo, espaços de sociabilidade e a cena noturna independente</strong>. Em novembro de 2026, espaços LGBTQIA+ agiram com responsabilidade sanitária voluntária (em São Paulo, a <strong>Festa Kevin</strong> adiou a edição de 14 de novembro; no Rio de Janeiro, o <strong>Dédalos Rio</strong> suspendeu atividades entre 9 e 19 de novembro), e o impacto financeiro recaiu diretamente sobre <strong>pessoas trabalhadoras do sexo, DJs, artistas e performers, produtores, bartenders, seguranças, equipes de limpeza, caixa, técnicos de som e luz e ambulantes</strong> — categorias marcadas por alta informalidade e sem seguro-renda. Espaços culturais e de sociabilidade não são responsáveis pelo surto: são parceiros estratégicos de acolhimento, testagem e prevenção quando incluídos no planejamento público.
-      </p>
-    </div>
-  </div>
-</section>
-
-<!-- 5. GOVERNANÇA, VACINA NACIONAL E ESTRATÉGIA DE PORTFÓLIO -->
-<section id="governanca" class="mpox-section bg-paper">
-  <div class="wrap-reading">
-    <h2 class="t-h2">Governança participativa, vacina nacional e estratégia em três horizontes (2027+)</h2>
-
-    <div class="prose mt-3">
-      <h3>Evolução da governança no DOU: do COE-Mpox (2024–2025) à Sala de Situação Nacional (10/12/2026)</h3>
-      <p>
-        A <strong>Portaria GM/MS nº 5.192, de 14 de agosto de 2024</strong> (DOU 15/08/2024, p. 48), instituiu o Centro de Operações de Emergências em Saúde Pública para Mpox (<strong>COE-Mpox</strong>) com <strong>25 membros titulares</strong> (Art. 2º, incisos I a XV): <strong>18 representantes internos do Ministério da Saúde</strong> (incluindo a então SECTICS — hoje denominada <strong>SCTIE</strong>, Secretaria de Ciência, Tecnologia e Inovação em Saúde, nos termos do <strong>Decreto nº 12.708/2025</strong>) e <strong>7 representantes externos</strong> (Anvisa, Fiocruz, Conass, Conasems, OPAS e 1 vaga do CNS). Posteriormente, a <strong>Portaria GM/MS nº 7.264, de 20 de junho de 2025</strong> (DOU 23/06/2025, p. 119), <strong>desativou o COE-Mpox</strong> sem publicar os critérios técnicos da decisão.
-      </p>
-      <p>
-        Em <strong>10 de dezembro de 2026</strong>, edição extra do DOU (nº 232-C, págs. 10–11) publicou a <strong>Portaria GM/MS nº 12.683/2026</strong>, instituindo a <strong>Sala de Situação Nacional para Mpox</strong> na SVSA (coordenação DATHI, secretaria-executiva DEMSP e participação consultiva de Anvisa, Fiocruz, OPAS, CNS, CONASS e CONASEMS). Reconhecemos que um COE pode legitimamente ser encerrado na queda da curva <em>se a rotina sustentar a prevenção</em> (em 2025, o Painel Mpox registrou ~697 casos no 1º sem. e ~430 no 2º sem., fechando com 1.127 confirmados/prováveis e 1.081 confirmados). Contudo, após <strong>18 meses</strong> sem instância extraordinária no DOU e com 2026 ultrapassando <strong>3.000 casos e 5 óbitos noticiados</strong>, a criação da Sala em 10/12 ocorreu posteriormente à aceleração já consolidada — razão pela qual requisitamos via LAI (NUP <code>25072.082987/2026-05</code>) o parecer técnico da desativação de 2025, o plano de transição e as atas concluídas (<a href="#protocolos-lai">veja a tabela dos 8 NUPs acima</a>). Em paralelo, persiste o desafio estrutural de participação permanente de redes comunitárias LGBTQIA+ e movimentos de pessoas vivendo com HIV ou aids, reforçado pela nota pública do <strong>GT Saúde da População LGBTI+ da Abrasco</strong> (nov/2026), que também cobra o preenchimento obrigatório de <strong>orientação sexual e identidade de gênero</strong> nos sistemas do SUS.
-      </p>
-    </div>
-
-    <div class="mpox-chart-card" style="background: var(--white);">
-      <div class="mpox-chart-head">
-        <h3 class="mpox-chart-title">Composição histórica do antigo COE-Mpox (Portaria GM/MS nº 5.192/2024 — desativado pela Portaria nº 7.264/2025)</h3>
-        <span class="mpox-chart-badge">25 titulares • 0 vagas diretas para redes comunitárias</span>
-      </div>
-      <div class="mpox-dots-grid" aria-label="18 assentos do Ministério da Saúde, 6 órgãos técnicos externos, 1 vaga do CNS e 0 assentos diretos para redes LGBTQIA+ e HIV">
-        <span class="mpox-dot mpox-dot-ms" title="MS"></span><span class="mpox-dot mpox-dot-ms" title="MS"></span><span class="mpox-dot mpox-dot-ms" title="MS"></span><span class="mpox-dot mpox-dot-ms" title="MS"></span><span class="mpox-dot mpox-dot-ms" title="MS"></span><span class="mpox-dot mpox-dot-ms" title="MS"></span><span class="mpox-dot mpox-dot-ms" title="MS"></span><span class="mpox-dot mpox-dot-ms" title="MS"></span><span class="mpox-dot mpox-dot-ms" title="MS"></span><span class="mpox-dot mpox-dot-ms" title="MS"></span><span class="mpox-dot mpox-dot-ms" title="MS"></span><span class="mpox-dot mpox-dot-ms" title="MS"></span><span class="mpox-dot mpox-dot-ms" title="MS"></span><span class="mpox-dot mpox-dot-ms" title="MS"></span><span class="mpox-dot mpox-dot-ms" title="MS"></span><span class="mpox-dot mpox-dot-ms" title="MS"></span><span class="mpox-dot mpox-dot-ms" title="MS"></span><span class="mpox-dot mpox-dot-ms" title="MS"></span>
-        <span style="width: 10px;"></span>
-        <span class="mpox-dot mpox-dot-ext" title="Órgão técnico"></span><span class="mpox-dot mpox-dot-ext" title="Órgão técnico"></span><span class="mpox-dot mpox-dot-ext" title="Órgão técnico"></span><span class="mpox-dot mpox-dot-ext" title="Órgão técnico"></span><span class="mpox-dot mpox-dot-ext" title="Órgão técnico"></span><span class="mpox-dot mpox-dot-ext" title="Órgão técnico"></span>
-        <span class="mpox-dot mpox-dot-cns" title="CNS"></span>
-        <span style="width: 12px;"></span>
-        <span class="mpox-dot mpox-dot-zero" title="Redes comunitárias: convidadas pontuais"></span>
-      </div>
-      <div class="mpox-legend">
-        <span class="mpox-legend-item"><span class="mpox-dot mpox-dot-ms" style="width:12px;height:12px;"></span> 18 Ministério da Saúde</span>
-        <span class="mpox-legend-item"><span class="mpox-dot mpox-dot-ext" style="width:12px;height:12px;"></span> 6 Órgãos técnicos (Anvisa, Fiocruz, Conass, Conasems, OPAS)</span>
-        <span class="mpox-legend-item"><span class="mpox-dot mpox-dot-cns" style="width:12px;height:12px;"></span> 1 Conselho Nacional de Saúde (CNS)</span>
-        <span class="mpox-legend-item"><span class="mpox-dot mpox-dot-zero" style="width:12px;height:12px;"></span> Redes LGBTQIA+, de HIV e serviços da ponta: convidadas pontuais (§ 5º)</span>
-      </div>
-      <p class="mpox-chart-foot">
-        A história da resposta brasileira ao HIV — acesso universal à TARV nos anos 1990 (Lei nº 9.313/1996) e incorporação de PEP e PrEP no SUS — demonstra que políticas eficazes nascem quando populações vulnerabilizadas ocupam conselhos e comissões permanentes, como CNS e CNAIDS (Galvão, 2000; Terto Jr., 2002; Grangeiro et al., 2009).
-      </p>
-    </div>
-
-    <div class="prose">
-      <h3>Vacina brasileira (UFMG / Fiocruz), portfólio global e o orçamento real do PNI</h3>
-      <p>
-        A candidata nacional baseada em plataforma MVA não replicante, desenvolvida pelo <strong>CTVacinas/UFMG</strong> em parceria com <strong>Bio-Manguinhos/Fiocruz</strong>, concluiu estudos pré-clínicos (BPL) e prepara o dossiê de desenvolvimento clínico (DDCM) para submissão de Fase 1 à Anvisa. Este dossiê adota total realismo científico: <strong>ensaios clínicos de Fases 1, 2 e 3 (ou estudos de imunogenicidade comparativa / <em>immunobridging</em>), certificação de lote em Boas Práticas de Fabricação (BPF), registro sanitário e incorporação levam anos — a vacina nacional não resolverá 2027 nem 2028</strong>.
-      </p>
-      <p>
-        Ao mesmo tempo, é preciso dar transparência pública aos planos de trabalho e à execução global: o projeto divide estrutura no <strong>Centro Nacional de Vacinas (CNVacinas)</strong> com recursos públicos integrados via <strong>Finep, Ministério da Saúde (incluindo o pacote PDIL da Portaria GM/MS nº 4.473/2024) e MCTI</strong>. Sem exigir rateios contábeis inexistentes e respeitando a autonomia técnica da Anvisa e o tempo da ciência, nossos pedidos de LAI de 16/12/2026 junto a <strong>Finep, MS, MCTI, UFMG, Fiocruz e Anvisa</strong> solicitam planos de trabalho públicos, valores globais executados e marcos de submissão clínica — mitigando atrasos puramente administrativos.
-      </p>
-      <p>
-        Por isso, em vez de apostar tudo em uma única rota tecnológica, o Estado precisa apresentar transparência sobre uma <strong>estratégia integrada em três horizontes</strong>:
-      </p>
-    </div>
-
-    <div class="mpox-grid-3">
-      <div class="mpox-req-card">
-        <p class="mpox-req-dest">Curto prazo (Orçamento 2027 e programação vigente)</p>
-        <h3>Estudos SCTIE/CONITEC (art. 19-T) e programação contínua</h3>
-        <p>Transparência sobre eventuais estudos concluídos na <strong>SCTIE e CONITEC</strong> quanto à via de demanda interna do <strong>art. 19-T, § único, II da Lei nº 8.080/1990</strong> (c/c art. 8º, § 5º da Lei nº 9.782/1999) — considerando com rigor a cautela do prazo de 180 dias do <strong>Decreto nº 7.646/2011</strong> diante do monopólio global — ou sobre a manutenção do modelo atual no <strong>orçamento de 2027 e na programação vigente</strong>, acompanhada de painel aberto desagregado.</p>
-      </div>
-      <div class="mpox-req-card">
-        <p class="mpox-req-dest">Médio prazo (2028 a 2030)</p>
-        <h3>Articulação regional e diversificação tecnológica</h3>
-        <p>Atuação coordenada via OPAS/Mercosul por transparência de preços, registro definitivo no Brasil e acordos de envase local (<em>fill-and-finish</em>), acompanhando ativamente o pipeline global de nova geração — como as candidatas de mRNA <strong>BNT166a (BioNTech/CEPI</strong>, com dados de Fase 1/2 publicados na <em>Lancet Infectious Diseases</em> em set/2026 e Fase 2 na África) e <strong>mRNA-1769 (Moderna</strong>, em Fase 2 após dados na <em>Cell</em>).</p>
-      </div>
-      <div class="mpox-req-card">
-        <p class="mpox-req-dest">Longo prazo (Soberania CEIS)</p>
-        <h3>Desenvolvimento nacional auditado por marcos</h3>
-        <p>Transparência pública de planos de trabalho, valores globais executados (Finep, MS e MCTI) e marcos públicos de submissão clínica da vacina <strong>CTVacinas/UFMG + Bio-Manguinhos/Fiocruz</strong>, respeitando o tempo científico, a autonomia regulatória da Anvisa e os riscos inerentes à pesquisa clínica.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 6. BLINDAGEM TÉCNICA: MATRIZ DE CONTRAPONTOS -->
-<section id="contrapontos" class="mpox-section bg-white">
-  <div class="wrap">
-    <div class="max-860">
-      <h2 class="t-h2">Blindagem técnica: respostas diretas às 6 objeções mais fortes ao dossiê</h2>
-      <p class="t-lead mt-2">
-        Antes de ir a público, este texto foi submetido a revisão crítica sob as lentes da epidemiologia do SUS, do direito sanitário, da economia política, do controle social e do jornalismo de dados. Abaixo respondemos frontalmente às principais críticas que técnicos, economistas ou juristas poderiam levantar.
-      </p>
-    </div>
-
-    <div class="mpox-grid-2">
-      <div class="mpox-req-card">
-        <p class="mpox-rebuttal-q">1. "Com cerca de 1.500 casos notificados por ano e baixa letalidade geral, não seria irracional desviar verba de dengue ou tuberculose para vacinar contra mpox?"</p>
-        <p class="mpox-rebuttal-a"><strong>Resposta:</strong> Ninguém propõe vacinação universal da população inteira — isso não é recomendação da OMS. O foco são exclusivamente os públicos prioritários já definidos pelo SUS e pela OMS, além da transparência sobre eventuais estudos da <strong>SCTIE/CONITEC</strong> (art. 19-T, § único, II da Lei nº 8.080/1990, observada a cautela do prazo de 180 dias do Decreto nº 7.646/2011) e sobre a previsão no orçamento de 2027, evitando surtos recorrentes e internações evitáveis de pessoas imunossuprimidas.</p>
-      </div>
-
-      <div class="mpox-req-card">
-        <p class="mpox-rebuttal-q">2. "Não dá para comprar o que o único fabricante do mundo não entrega no prazo."</p>
-        <p class="mpox-rebuttal-a"><strong>Resposta:</strong> Reconhecemos expressamente o monopólio estrutural da Bavarian Nordic e que a oferta global da MVA-BN opera fora do fluxo de rotina. Exatamente por isso, nossos pedidos de LAI de 16/12/2026 buscam lastro documental oficial ano a ano (2023–2026, incluindo 2025, ano sem registro público localizado de nova aquisição), registros de limite de oferta, eventuais tratativas de compra direta ou doação internacional e conciliação aberta de doses distribuídas, aplicadas (D1/D2/PEP) e estocadas.</p>
-      </div>
-
-      <div class="mpox-req-card">
-        <p class="mpox-rebuttal-q">3. "Por que citar a Anvisa se ela não pode registrar a vacina sem pedido da farmacêutica?"</p>
-        <p class="mpox-rebuttal-a"><strong>Resposta:</strong> O dossiê <strong>não acusa a Anvisa</strong>. Deixamos explícito que o registro depende de iniciativa da fabricante (Lei nº 6.360/1976) e que as autorizações excepcionais da agência (hoje amparadas na RDC nº 203/2017 com controle do INCQS/Fiocruz) foram justamente o instrumento que garantiu segurança e acesso. O alerta é sobre a vulnerabilidade de operar indefinidamente em regime de exceção sem planejamento plurianual.</p>
-      </div>
-
-      <div class="mpox-req-card">
-        <p class="mpox-rebuttal-q">4. "Injetar dinheiro não encurta ensaios clínicos da vacina da UFMG e da Fiocruz."</p>
-        <p class="mpox-rebuttal-a"><strong>Resposta:</strong> Exatamente por isso o dossiê afirma com clareza que a vacina nacional (pré-Fase 1) <strong>não resolverá 2027 nem 2028</strong>. Transparência orçamentária e fluxo previsível de empenhos/TEDs não servem para atropelar a ciência, mas para eliminar atrasos puramente burocráticos na produção do lote clínico BPF.</p>
-      </div>
-
-      <div class="mpox-req-card">
-        <p class="mpox-rebuttal-q">5. "Infectologistas dizem que basta reforçar orientação comportamental e prevenção na ponta."</p>
-        <p class="mpox-rebuttal-a"><strong>Resposta:</strong> O próprio manual oficial de <strong>Prevenção Combinada do Ministério da Saúde (2017)</strong>, o UNAIDS e os dados reais de efetividade da MVA-BN (66% a 86% com 2 doses em <em>NEJM</em> e <em>CDC MMWR</em>) provam que orientação comportamental isolada falha sem insumo biomédico contínuo. É por isso que Inglaterra, EUA e diretrizes da OMS institucionalizaram rotina focalizada para grupos de maior exposição.</p>
-      </div>
-
-      <div class="mpox-req-card">
-        <p class="mpox-rebuttal-q">6. "Cobrar transparência e acionar MPF/ONU não enfraquece o SUS nem alimenta narrativas antivacina?"</p>
-        <p class="mpox-rebuttal-a"><strong>Resposta:</strong> Pelo contrário. O texto reafirma integralmente a segurança da vacina MVA-BN e defende o fortalecimento do SUS e da pesquisa pública brasileira. Controle social (Lei nº 8.142/1990), transparência ativa (LAI) e cooperação com o MPF e as Relatorias da ONU ampliam a força institucional do próprio Ministério da Saúde para defender orçamento e enfrentar monopólios globais.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 7. PEDIDOS FORMAIS SEPARADOS POR COMPETÊNCIA -->
-<section id="pedidos" class="mpox-section bg-paper">
-  <div class="wrap-reading">
-    <h2 class="t-h2">Encaminhamentos formais separados por competência jurídica</h2>
-    <p class="t-lead mt-2">
-      Para evitar indeferimentos por erro de canal (como cobrar promessas políticas futuras via LAI ou exigir voto em colegiado operacional), cada frente abaixo segue o instrumento jurídico adequado ao órgão destinatário.
-    </p>
-
-    <div class="prose mt-4">
-      <h3>1. Ministério Público Federal (PR/AC • Dr. Lucas Dias • IC nº 1.10.000.001360/2026-74)</h3>
-      <p>
-        Em <strong>04/12/2026</strong>, <strong>o História LGBTI+</strong> protocolou a 1ª manifestação de subsídios técnicos nos autos do Inquérito Civil nº <strong>1.10.000.001360/2026-74</strong>. Em <strong>20/12/2026</strong> — em plena deferência à <strong>Recomendação formal expedida pelo MPF em dezembro de 2026</strong> (prazo de 15 dias para painel semanal de estoques, reserva de PEP, campanha pré-Carnaval 2027 e planejamento para 2027) —, protocolamos a <strong>2ª Atualização Técnica</strong> trazendo os fatos supervenientes de 10 a 20 de dezembro: a requisição complementar do documento concretizado do pedido de <strong>127.000 doses</strong>, o histórico completo <strong>2023–2026</strong> (foco em 2025) para dirimir a divergência MS × Bavarian Nordic, o parecer de desativação do COE-Mpox (jun/2025), os estudos da SCTIE/CONITEC para 2027, a dimensão socioeconômica e antiestigma e o registro dos <strong>8 NUPs oficiais da LAI</strong>.
-      </p>
-
-      <h3>2. Informa.BR / CGU — 8 Protocolos Oficiais em 20/12/2026 (Prazo legal: 11/01/2027)</h3>
-      <p>
-        Com amparo na <strong>Lei nº 12.527/2011 (LAI)</strong>, foram protocolados 8 pedidos segmentados por órgão competente: <strong>4 no Ministério da Saúde</strong> (<code>25072.082986/2026-52</code> — compras, 127 mil doses, 25 mil doses, OPAS e 2023–2026; <code>25072.082987/2026-05</code> — COE-Mpox e Sala de Situação; <code>25072.082988/2026-41</code> — dados agregados 2023–2026 com datas de envios/disparos/devoluções sob LGPD e Lei nº 14.289/2022, CTAI/LC16m8 e NTs 403/493; e <code>25072.082989/2026-96</code> — SCTIE/CONITEC), <strong>1 na ANVISA</strong> (<code>25072.082990/2026-11</code>) e <strong>3 sobre a vacina nacional</strong> na <strong>Fiocruz</strong> (<code>25072.082991/2026-65</code>), <strong>UFMG</strong> (<code>23546.177982/2026-11</code>) e <strong>Finep/FNDCT</strong> (<code>01233.000497/2026-32</code>). Todos exigem <strong>datas discriminadas de envios, disparos e devoluções</strong> e <strong>acesso parcial tarjado + justificativa legal expressa</strong> onde houver hipótese de sigilo (arts. 7º, § 2º, e 11, § 4º).
-      </p>
-
-      <h3>3. Transparência ativa, controle social (CNS / CNAIDS / DPU) e política permanente</h3>
-      <p>
-        Em paralelo aos pedidos de documentos existentes via LAI, mantemos a cobrança em transparência ativa (art. 5º, XXXIV, CF/88) por painel federal aberto desagregado por dose, categoria, validade e estado, boletins epidemiológicos regulares, atas periódicas da Sala de Situação (Portaria nº 12.683/2026), preenchimento obrigatório de <strong>orientação sexual e identidade de gênero</strong> nos sistemas do SUS (Abrasco) e campanhas federais contínuas de Prevenção Combinada livres de estigma (Resolução CNS nº 719/2023), construídas em diálogo com pessoas vivendo com HIV ou aids, pessoas trabalhadoras do sexo, população LGBTQIA+ e espaços de sociabilidade.
-      </p>
-
-      <h3>4. Ofício à Representação da OPAS/OMS no Brasil</h3>
-      <p>
-        Em complemento aos pedidos feitos aos órgãos federais brasileiros, encaminhamos <strong>ofício formal à Representação da OPAS/OMS no Brasil</strong> solicitando esclarecimentos públicos sobre o funcionamento do <strong>Fundo Rotatório Regional</strong> para a vacina MVA-BN: regras de alocação de cotas em cenário de oferta restrita, histórico regional de janelas de compra de 2023 a 2026 (especialmente em 2025) e preço referencial público. Por se tratar de organismo internacional intergovernamental com imunidade diplomática, a OPAS <strong>não está submetida à jurisdição da LAI brasileira</strong> e não possui obrigação legal de resposta direta a organizações da sociedade civil — razão pela qual requisitamos em paralelo ao Ministério da Saúde (<code>25072.082986/2026-52</code>) os documentos trocados com o Fundo Rotatório que estão sob guarda do Estado brasileiro.
-      </p>
-
-      <h3>5. Sistema Interamericano (CIDH/OEA) e ONU / ACNUDH</h3>
-      <p>
-        Caso a auditoria documental de 2023 a 2026 confirme um padrão de compras estritamente reativas ou a persistência de restrições injustificadas de transparência, avaliamos encaminhar dossiê de monitoramento (art. 41 da Convenção Americana) e solicitar <strong>Audiência Temática na Comissão Interamericana de Direitos Humanos (CIDH/OEA)</strong> (art. 66 do Regulamento — janela do 199º Período de Sessões em abril/2027, formato virtual), junto às relatorias <strong>REDESCA</strong>, <strong>Direitos das Pessoas LGBTI</strong> e <strong>RELE</strong> — incluindo o debate regional sobre barreiras impostas por monopólios privados sem registro sanitário local nas Américas. Mantemos, em complemento, o preparo de comunicação aos <strong>Procedimentos Especiais da ONU (ACNUDH)</strong> (Relatoria sobre o Direito à Saúde e Especialista Independente SOGI).
-      </p>
-    </div>
-
-    <details class="mpox-details">
-      <summary>Read full updated English summary (December 20, 2026 — Version 4.0) for IACHR/OAS &amp; UN Special Procedures</summary>
-      <div class="mpox-details-body">
-        <p><strong>Title:</strong> Structural Inequities in Mpox Vaccine Access, 2023–2026 Documentary Audit (8 FOI/LAI Filings), Socioeconomic &amp; Anti-Stigma Impacts, and Community Participation in Brazil — Updated Civil Society Submission (December 20, 2026, Version 3.0) for the Inter-American Commission on Human Rights (IACHR/OAS — REDESCA, LGBTI Rapporteurship, and RELE) and UN Special Procedures (Right to Health &amp; IE SOGI).</p>
-        <p><strong>Submitting Coalitions:</strong> o História LGBTI+, data2comms, partner Brazilian civil society organizations, public health researchers, cultural workers, and individual citizens.</p>
-        <p><strong>1. Epidemiological Escalation &amp; Governance Timeline (2025–2026):</strong> Following 10,821 confirmed cases in 2022, Brazil experienced uninterrupted autochthonous transmission: 847 cases in 2023, 1,989 in 2024, 1,127 confirmed/probable cases (1,081 confirmed — ~697 in H1 and ~430 in H2) in 2025, and over 3,000 confirmed cases with 5 reported deaths in 2026. Although an emergency EOC (COE-Mpox, Ordinance 5.192/2024) may legitimately close during curve declines if routine prevention is sustained, the Ministry of Health deactivated COE-Mpox in June 2025 (Ordinance 7.264/2025) while the WHO global emergency remained active, without publishing its technical rationale. After 18 months with no extraordinary mpox body published in the Official Gazette, the Ministry created a lighter National Situation Room only on December 10, 2026 (Ordinance 12.683/2026), after cases had nearly tripled the 2025 total.</p>
-        <p><strong>2. December 2026 Developments &amp; Manufacturer vs. Government Discrepancy:</strong> On December 17, 2026, the Ministry issued Joint Technical Note No. 493/2026 (updating NT 403/2026 with a 15-day post-thaw priority window for people living with HIV or AIDS with CD4 &lt; 200 via subcutaneous 0.5 mL before opening simultaneously to other priority groups via intradermal 0.1 mL). On December 18–19, 2026, it began distributing 25,000 doses (13,120 initially to 18 states, including 500 vials to the Federal District) and formalized a new 127,000-dose order via the PAHO Revolving Fund (expected from January 2027). That same week, Bavarian Nordic publicly stated it holds up to 10 million doses/year in manufacturing capacity and imposes no purchase cap on Brazil. Civil society strictly separates four stages — annual manufacturing capacity, PAHO allocation, formalized procurement, and frontline administration — without absolving Bavarian Nordic's monopoly (which has never filed for full Anvisa registration in Brazil).</p>
-        <p><strong>3. Eight Official FOI/LAI Protocols (December 20, 2026) &amp; MPF Civil Inquiry:</strong> Complementing our December 4, 2026 submission and the Federal Public Prosecutor's Office (MPF) Recommendation (IC No. 1.10.000.001360/2026-74), on December 20, 2026 we filed a 2nd technical update to the MPF and 8 official Freedom of Information (LAI — Law No. 12.527/2011) requests on Informa.BR/CGU (statutory deadline January 11, 2027): MS procurement/127k order/2023–2026 records (<code>25072.082986/2026-52</code>), COE-Mpox deactivation &amp; Situation Room (<code>25072.082987/2026-05</code>), disaggregated 2023–2026 vaccination/returns data compliant with LGPD &amp; Law 14.289/2022 plus CTAI/LC16m8 reviews (<code>25072.082988/2026-41</code>), SCTIE/CONITEC 2027 studies (<code>25072.082989/2026-96</code>), Anvisa registration/waivers/clinical status (<code>25072.082990/2026-11</code>), and national vaccine public work plans/expenditures at Fiocruz (<code>25072.082991/2026-65</code>), UFMG (<code>23546.177982/2026-11</code>), and Finep (<code>01233.000497/2026-32</code>).</p>
-        <p><strong>4. Socioeconomic/Anti-Stigma Impact &amp; Possible IACHR Thematic Hearing:</strong> While mpox can affect anyone through close contact, reactive-only procurement shifts disproportionate economic losses, stigma, and selective neglect onto segments of the LGBTQIA+ population, people living with HIV or AIDS, sex workers, social venues, and independent nightlife workers. Should the 2023–2026 audit confirm strictly reactive procurement or unjustified opacity, signatories plan to submit monitoring findings and request a public thematic hearing before the IACHR/OAS (Art. 41 ACHR; Art. 66 Rules — REDESCA, LGBTI Rapporteurship, and RELE), addressing both domestic planning and regional monopoly barriers across the Americas.</p>
-      </div>
-    </details>
-  </div>
-</section>
-
-<!-- 8. ÁREA DE ASSINATURA NATIVA NO SITE -->
-<section id="assinar" class="mpox-section bg-gray">
+<!-- ASSINATURA NATIVA NO SITE -->
+<section id="assinar" class="mpox-article-section bg-gray">
   <div class="wrap">
     <div class="split-layout split-contact">
       <div class="card-light">
-        <h2 class="t-h2">Assine dentro do site para corroborar o subsídio</h2>
+        <h2 class="t-h2" style="margin-top: 0;">Assine para apoiar esta auditoria</h2>
         <p class="t-body">
-          A lista consolidada de pessoas físicas e organizações signatárias integrará o <strong>Anexo Oficial de Corroboração da Sociedade Civil</strong> nos protocolos enviados ao <strong>Inquérito Civil do MPF</strong>, à <strong>PFDC</strong>, ao <strong>Ministério da Saúde (LAI e petição)</strong>, ao <strong>CNS/CNAIDS</strong>, à <strong>DPU</strong> e às <strong>Relatorias Especiais da ONU (ACNUDH)</strong>.
+          A lista de pessoas físicas e organizações signatárias acompanha os protocolos enviados ao Inquérito Civil do MPF, ao Ministério da Saúde, ao CNS/CNAIDS e a eventuais instâncias internacionais (CIDH/OEA e ONU).
         </p>
 
         <ul class="clean-list">
-          <li><strong>Sem precisar sair para o gov.br:</strong> para subsídios coletivos da sociedade civil, a assinatura eletrônica registrada com nome completo, e-mail válido, cidade/UF, carimbo de data/hora e declaração expressa de consentimento LGPD possui plena legitimidade política e documental.</li>
-          <li><strong>Coautoria de organizações e coletivos:</strong> ONGs, redes de HIV/Aids, coletivos LGBTQIA+, movimentos periféricos, produtores culturais e núcleos de pesquisa podem aderir com ou sem CNPJ.</li>
-          <li><strong>Privacidade e prestação de contas:</strong> e-mail e WhatsApp nunca serão divulgados publicamente; servem exclusivamente para validação das adesões e envio posterior dos números oficiais de protocolo e das respostas recebidas.</li>
+          <li><strong>Sem redirecionamento externo:</strong> seu apoio é registrado nesta página, com geração imediata de protocolo de adesão.</li>
+          <li><strong>Pessoas físicas e organizações:</strong> selecione abaixo se assina em nome próprio ou por coletivo, ONG, movimento social, núcleo acadêmico ou espaço cultural.</li>
+          <li><strong>Privacidade e LGPD:</strong> seu e-mail não é divulgado publicamente e serve apenas para validação da assinatura e envio de atualizações quando os órgãos responderem em janeiro de 2027.</li>
         </ul>
-
-        <div style="padding-top: 1rem; border-top: 1px solid var(--line);">
-          <p class="t-body" style="font-size: 0.86rem;"><strong>Proponentes iniciais:</strong> História LGBTI+ e data2comms.</p>
-          <p class="t-body mt-1" style="font-size: 0.86rem;">Quer corrigir um dado ou enviar relato territorial? Use a <a href="#sugerir-edicao" style="text-decoration: underline; color: var(--ink); font-weight: 600;">área de revisão aberta logo abaixo</a>.</p>
-        </div>
       </div>
 
       <div class="form-box">
         <h3 class="t-h3 mb-1">Registre sua assinatura</h3>
-        <p class="t-body mb-3">Escolha abaixo se você está assinando como cidadão ou representando uma organização, coletivo ou pesquisa.</p>
+        <p class="t-body mb-3">Leva menos de 30 segundos.</p>
 
-        <div class="sign-tabs" role="tablist" aria-label="Tipo de signatário">
-          <button type="button" id="tab-pf" class="sign-tab is-active" role="tab" aria-selected="true" data-sign-mode="pf">Pessoa Física</button>
-          <button type="button" id="tab-org" class="sign-tab" role="tab" aria-selected="false" data-sign-mode="org">Organização / Coletivo</button>
+        <div class="sign-toggle" role="tablist" aria-label="Tipo de signatário">
+          <button type="button" class="sign-toggle-btn is-active" data-sign-mode="pf" role="tab" aria-selected="true">Pessoa Física</button>
+          <button type="button" class="sign-toggle-btn" data-sign-mode="org" role="tab" aria-selected="false">Organização / Coletivo</button>
         </div>
 
         <form id="mpoxSignForm" class="form-stack" novalidate>
-          <input type="hidden" id="mpox-mode" value="pf">
+          <input type="hidden" id="s-tipo" value="Pessoa Física">
 
-          <div id="org-fields" class="hidden-fields form-stack">
+          <div class="form-row-2">
             <div>
-              <label for="m-org-nome" class="field-label">Nome da Organização, Coletivo ou Núcleo de Pesquisa *</label>
-              <input id="m-org-nome" type="text" class="field-input" placeholder="Ex.: Fórum ONG/Aids, Coletivo Cultural, Laboratório Universitário...">
+              <label for="s-nome" class="field-label">Nome completo *</label>
+              <input id="s-nome" type="text" required class="field-input" placeholder="Seu nome">
             </div>
+            <div>
+              <label for="s-email" class="field-label">E-mail *</label>
+              <input id="s-email" type="email" required class="field-input" placeholder="nome@email.com">
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div>
+              <label for="s-cidade" class="field-label">Cidade / UF *</label>
+              <input id="s-cidade" type="text" required class="field-input" placeholder="Ex.: São Paulo / SP">
+            </div>
+            <div>
+              <label for="s-atuacao" class="field-label">Área de atuação (opcional)</label>
+              <input id="s-atuacao" type="text" class="field-input" placeholder="Ex.: Profissional de saúde, pesquisador, cultura...">
+            </div>
+          </div>
+
+          <div id="org-fields" class="hidden-fields">
             <div class="form-row-2">
               <div>
-                <label for="m-org-cnpj" class="field-label">CNPJ (opcional para coletivos)</label>
-                <input id="m-org-cnpj" type="text" class="field-input" placeholder="00.000.000/0000-00">
+                <label for="s-org" class="field-label">Nome da organização / coletivo *</label>
+                <input id="s-org" type="text" class="field-input" placeholder="Ex.: Coletivo, ONG, sindicato, casa cultural">
               </div>
               <div>
-                <label for="m-org-cargo" class="field-label">Cargo ou função do responsável *</label>
-                <input id="m-org-cargo" type="text" class="field-input" placeholder="Ex.: Coordenação, Diretoria, Pesquisador(a)">
+                <label for="s-cargo" class="field-label">Cargo ou função</label>
+                <input id="s-cargo" type="text" class="field-input" placeholder="Ex.: Coordenação, diretoria, pesquisador">
               </div>
             </div>
           </div>
 
           <div>
-            <label for="m-nome" id="label-nome" class="field-label">Nome completo *</label>
-            <input id="m-nome" type="text" required autocomplete="name" class="field-input" placeholder="Seu nome completo">
-          </div>
-
-          <div class="form-row-2">
-            <div>
-              <label for="m-email" class="field-label">E-mail *</label>
-              <input id="m-email" type="email" required autocomplete="email" class="field-input" placeholder="seuemail@exemplo.com.br">
-            </div>
-            <div>
-              <label for="m-cidade" class="field-label">Cidade / UF *</label>
-              <input id="m-cidade" type="text" required class="field-input" placeholder="Ex.: São Paulo / SP">
-            </div>
-          </div>
-
-          <div class="form-row-2">
-            <div id="pf-atuacao-wrap">
-              <label for="m-atuacao" class="field-label">Área de atuação ou profissão (opcional)</label>
-              <input id="m-atuacao" type="text" class="field-input" placeholder="Ex.: Saúde, Cultura, Estudante, Direito...">
-            </div>
-            <div>
-              <label for="m-telefone" class="field-label">WhatsApp (opcional, só para retorno)</label>
-              <input id="m-telefone" type="tel" autocomplete="tel" class="field-input" placeholder="(11) 99999-9999">
-            </div>
+            <label for="s-obs" class="field-label">Comentário ou relato breve (opcional)</label>
+            <textarea id="s-obs" rows="3" class="field-input" placeholder="Se quiser, registre sua experiência na rede pública ou mensagem de apoio."></textarea>
           </div>
 
           <label class="sign-check-row">
-            <input id="m-consent" type="checkbox" required>
-            <span>Declaro meu apoio ao <strong>Dossiê Mpox (2022 a 2026)</strong> e autorizo a inclusão do meu nome (e/ou nome da organização representada) e cidade/UF no anexo público de signatários encaminhado ao MPF, ao Ministério da Saúde, ao CNS/CNAIDS, à DPU e às Relatorias Especiais da ONU, ciente de que e-mail e telefone serão mantidos sob sigilo conforme a LGPD e a <a href="/privacidade.html" style="text-decoration: underline; color: var(--ink);">Política de privacidade</a>.</span>
+            <input id="s-publico" type="checkbox" checked>
+            <span>Autorizo listar meu nome (ou da organização) e cidade/UF no anexo de apoiadores deste dossiê. Meu e-mail permanece privado.</span>
           </label>
 
-          <button type="submit" id="btn-mpox-sign" class="btn btn-dark btn-full">Assinar e corroborar o dossiê</button>
+          <button type="submit" id="btn-mpox-sign" class="btn btn-dark btn-full">Registrar assinatura</button>
 
-          <div id="mpox-error" class="form-feedback form-feedback-error" role="alert"></div>
+          <div id="mpox-sign-error" class="form-feedback form-feedback-error" role="alert"></div>
 
-          <div id="mpox-receipt" class="sign-receipt" role="status" aria-live="polite">
+          <div id="mpox-sign-receipt" class="sign-receipt" role="status" aria-live="polite">
             <strong style="font-size: 1rem; color: var(--ink);">Assinatura registrada com sucesso.</strong>
             <p class="t-body mt-1" id="receipt-summary" style="color: var(--ink-soft); font-size: 0.9rem;"></p>
             <div class="sign-receipt-code" id="receipt-code"></div>
-            <p class="t-body" style="font-size: 0.84rem;">
-              Sua adesão foi gravada na base oficial de corroboração do dossiê. Compartilhe com sua rede e com organizações parceiras:
-            </p>
             <div class="sign-share-row">
-              <button type="button" id="btn-copy-link" class="btn btn-dark" style="min-height: 40px; padding: 0 1rem; font-size: 0.84rem;">Copiar link do dossiê</button>
-              <a id="btn-share-wa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="min-height: 40px; padding: 0 1rem; font-size: 0.84rem;">Compartilhar no WhatsApp</a>
+              <a id="btn-share-wa" href="#" target="_blank" rel="noopener" class="btn btn-dark" style="padding: 0.45rem 0.9rem; font-size: 0.84rem;">Compartilhar no WhatsApp</a>
+              <button type="button" id="btn-copy-link" class="btn btn-outline" style="padding: 0.45rem 0.9rem; font-size: 0.84rem;">Copiar link do dossiê</button>
             </div>
           </div>
         </form>
@@ -1398,59 +838,41 @@ extra_head: |
   </div>
 </section>
 
-<!-- 9. ÁREA DEDICADA PARA SUGESTÃO DE EDIÇÕES E REVISÃO COLABORATIVA -->
-<section id="sugerir-edicao" class="mpox-section bg-paper">
+<!-- REVISÃO COLABORATIVA -->
+<section id="sugerir-edicao" class="mpox-article-section bg-paper">
   <div class="wrap">
     <div class="split-layout split-contact">
       <div class="card-light">
-        <h2 class="t-h2">Revisão colaborativa: sugira edições, correções ou dados locais</h2>
+        <h2 class="t-h2" style="margin-top: 0;">Envie documentos, correções ou relatos locais</h2>
         <p class="t-body">
-          Um dossiê de monitoramento contínuo que subsidia o MPF, os pedidos na LAI e o diálogo com o Ministério da Saúde e organismos internacionais precisa permanecer aberto ao escrutínio da comunidade científica, jurídica e dos territórios. Este espaço é dedicado a quem deseja <strong>aprimorar o texto, apontar brechas técnicas ou enviar novas fontes e relatos locais</strong>.
-        </p>
-
-        <ul class="clean-list">
-          <li><strong>Pesquisadores e profissionais do SUS:</strong> envie correções epidemiológicas, notas técnicas estaduais/municipais recentes, dados de sala de vacina ou novas referências bibliográficas.</li>
-          <li><strong>Juristas e defensores de direitos humanos:</strong> sugira aperfeiçoamentos no acompanhamento dos pedidos de LAI, no Inquérito Civil do MPF ou na comunicação às Relatorias da ONU.</li>
-          <li><strong>Territórios e ponta (sigilo opcional):</strong> trabalhadores de CTAs, SAEs, UBSs, coletivos periféricos ou da cena cultural podem relatar desabastecimentos ou barreiras locais escolhendo manter o nome em sigilo total.</li>
-        </ul>
-
-        <p class="t-body" style="padding-top: 1rem; border-top: 1px solid var(--line); font-size: 0.86rem;">
-          Todas as edições incorporadas são registradas no histórico público de versões deste dossiê (atualmente na <strong>Versão 4.0, de 20/12/2026</strong>).
+          Este levantamento permanece aberto a revisão por pares. Profissionais do SUS, pesquisadores, juristas e pessoas na ponta podem enviar novas fontes oficiais, correções ou relatos territoriais de estoque e atendimento (com opção de sigilo nominal).
         </p>
       </div>
 
       <div class="form-box">
-        <h3 class="t-h3 mb-1">Enviar sugestão de edição ao dossiê</h3>
-        <p class="t-body mb-3">Indique a seção correspondente e descreva o ajuste ou a fonte sugerida.</p>
-
+        <h3 class="t-h3 mb-1">Enviar contribuição</h3>
         <form id="mpoxEditForm" class="form-stack" novalidate>
           <div class="form-row-2">
             <div>
-              <label for="e-secao" class="field-label">Seção do dossiê *</label>
+              <label for="e-secao" class="field-label">Seção *</label>
               <select id="e-secao" required class="field-input" style="cursor: pointer;">
-                <option value="">Selecione a seção...</option>
-                <option value="Atualização 20/12 (8 NUPs LAI + NT 493 + Bavarian Nordic + MPF)">Atualização 20/12 (8 NUPs LAI + NT 493 + Bavarian Nordic + MPF)</option>
-                <option value="Premissas e metodologia">Premissas e metodologia</option>
-                <option value="Epidemiologia, efetividade e genômica">Epidemiologia, efetividade e genômica</option>
-                <option value="Desigualdade Norte-Sul e monopólio">Desigualdade Norte-Sul e monopólio</option>
-                <option value="Anvisa, logística, estoques e MPF">Anvisa, logística, estoques e MPF</option>
-                <option value="Prevenção combinada, comunicação e cena noturna">Prevenção combinada, comunicação e cena noturna</option>
-                <option value="Governança, vacina nacional e portfólio">Governança, vacina nacional e portfólio</option>
-                <option value="Blindagem e contrapontos">Blindagem e contrapontos</option>
-                <option value="Pedidos formais (MPF, LAI, MS/CNS, ONU)">Pedidos formais (MPF, LAI, MS/CNS, ONU)</option>
-                <option value="Referências e fontes">Referências e fontes</option>
-                <option value="Outro / Proposta geral">Outro / Proposta geral</option>
+                <option value="">Selecione...</option>
+                <option value="Os números (2022–2026)">1. Os números (2022–2026)</option>
+                <option value="Governo, OPAS e Bavarian Nordic">2. Governo, OPAS e Bavarian Nordic</option>
+                <option value="COE e Diário Oficial">3. COE e Diário Oficial</option>
+                <option value="Quem paga a conta">4. Quem paga a conta</option>
+                <option value="Pedidos na LAI, MPF e CIDH">5. Pedidos na LAI, MPF e CIDH</option>
+                <option value="Referências e fontes">Fontes e referências</option>
               </select>
             </div>
             <div>
-              <label for="e-tipo" class="field-label">Tipo de contribuição *</label>
+              <label for="e-tipo" class="field-label">Tipo *</label>
               <select id="e-tipo" required class="field-input" style="cursor: pointer;">
-                <option value="">Selecione o tipo...</option>
-                <option value="Correção factual, estatística ou técnica">Correção factual, estatística ou técnica</option>
-                <option value="Atualização jurídica ou normativa">Atualização jurídica ou normativa</option>
-                <option value="Relato territorial (estoque, testagem ou serviço local)">Relato territorial (estoque, testagem ou serviço local)</option>
-                <option value="Nova referência científica ou documento oficial">Nova referência científica ou documento oficial</option>
-                <option value="Sugestão de redação nos pedidos formais">Sugestão de redação nos pedidos formais</option>
+                <option value="">Selecione...</option>
+                <option value="Correção factual ou técnica">Correção factual ou técnica</option>
+                <option value="Novo documento oficial">Novo documento oficial</option>
+                <option value="Relato territorial (estoque/atendimento)">Relato territorial (estoque/atendimento)</option>
+                <option value="Sugestão jurídica">Sugestão jurídica</option>
               </select>
             </div>
           </div>
@@ -1461,43 +883,40 @@ extra_head: |
               <input id="e-nome" type="text" required class="field-input" placeholder="Nome completo">
             </div>
             <div>
-              <label for="e-email" class="field-label">E-mail para retorno *</label>
-              <input id="e-email" type="email" required class="field-input" placeholder="nome@instituicao.org.br">
+              <label for="e-email" class="field-label">E-mail *</label>
+              <input id="e-email" type="email" required class="field-input" placeholder="nome@email.com">
             </div>
           </div>
 
           <div class="form-row-2">
             <div>
-              <label for="e-vinculo" class="field-label">Instituição, área técnica ou território (opcional)</label>
-              <input id="e-vinculo" type="text" class="field-input" placeholder="Ex.: Fiocruz, CTA Fortaleza, OAB, Coletivo...">
+              <label for="e-vinculo" class="field-label">Instituição ou território (opcional)</label>
+              <input id="e-vinculo" type="text" class="field-input" placeholder="Ex.: CTA, universidade, coletivo...">
             </div>
             <div>
-              <label for="e-fonte" class="field-label">Link da fonte ou documento de apoio (opcional)</label>
+              <label for="e-fonte" class="field-label">Link da fonte (opcional)</label>
               <input id="e-fonte" type="url" class="field-input" placeholder="https://...">
             </div>
           </div>
 
           <div>
-            <label for="e-texto" class="field-label">Sugestão de edição, correção ou relato *</label>
-            <textarea id="e-texto" rows="4" required class="field-input" placeholder="Descreva com objetividade o trecho a ajustar, o dado complementar ou o contexto do seu estado/município."></textarea>
+            <label for="e-texto" class="field-label">Descrição *</label>
+            <textarea id="e-texto" rows="4" required class="field-input" placeholder="Descreva o documento, ajuste ou relato local."></textarea>
           </div>
 
           <label class="sign-check-row">
             <input id="e-sigilo" type="checkbox">
-            <span><strong>Desejo manter meu nome em sigilo:</strong> utilize minha contribuição apenas para revisão técnica/editorial sem crédito nominal público.</span>
+            <span>Manter meu nome em sigilo (usar apenas para verificação sem crédito público).</span>
           </label>
 
-          <button type="submit" id="btn-mpox-edit" class="btn btn-dark btn-full">Enviar sugestão de edição</button>
+          <button type="submit" id="btn-mpox-edit" class="btn btn-dark btn-full">Enviar contribuição</button>
 
           <div id="mpox-edit-error" class="form-feedback form-feedback-error" role="alert"></div>
 
           <div id="mpox-edit-receipt" class="sign-receipt" role="status" aria-live="polite">
-            <strong style="font-size: 1rem; color: var(--ink);">Sugestão de edição recebida.</strong>
+            <strong style="font-size: 1rem; color: var(--ink);">Contribuição recebida.</strong>
             <p class="t-body mt-1" id="edit-receipt-summary" style="color: var(--ink-soft); font-size: 0.9rem;"></p>
             <div class="sign-receipt-code" id="edit-receipt-code"></div>
-            <p class="t-body" style="font-size: 0.84rem;">
-              Nossa equipe técnica analisará a contribuição e atualizará o histórico público de versões deste monitoramento contínuo.
-            </p>
           </div>
         </form>
       </div>
@@ -1505,70 +924,34 @@ extra_head: |
   </div>
 </section>
 
-<!-- 10. REFERÊNCIAS COMPLETAS -->
-<section id="referencias" class="mpox-section bg-white" style="border-bottom: 0;">
+<!-- REFERÊNCIAS -->
+<section id="referencias" class="mpox-article-section bg-white" style="border-bottom: 0;">
   <div class="wrap-reading">
-    <h2 class="t-h2">Referências oficiais, legislação e bibliografia verificada</h2>
+    <h2>Fontes oficiais e referências</h2>
 
-    <h3 class="t-h3 mt-4">Atualização de dezembro de 2026 — Atos oficiais, notas públicas, protocolos LAI e MPF</h3>
+    <h3>Atos oficiais, notas técnicas e declarações (2024–2026)</h3>
     <ol class="mpox-ref-list">
-      <li><strong>Ministério da Saúde / DPNI / DATHI / SVSA.</strong> Nota Técnica Conjunta nº 493/2026-DPNI/DATHI/SVSA/MS (17 dez. 2026) — atualiza a NT Conjunta nº 403/2026, estabelecendo regra de prioridade de 15 dias pós-descongelamento para pessoas vivendo com HIV ou aids com CD4 &lt; 200 (via subcutânea 0,5 mL) e posterior extensão simultânea aos demais grupos elegíveis (via intradérmica 0,1 mL, com intercambiabilidade).</li>
-      <li><strong>Ministério da Saúde, Agência Brasil (EBC) e SES-DF (18–19 dez. 2026).</strong> Informes oficiais sobre o início da distribuição do lote emergencial de 25 mil doses (13.120 iniciais a 18 UFs, incluindo 500 frascos ao DF em 19/12) e formalização de pedido de 127 mil doses via Fundo Rotatório da OPAS com previsão a partir de janeiro de 2027.</li>
-      <li><strong>Bavarian Nordic A/S — Nota Pública à imprensa brasileira (17–18 dez. 2026).</strong> Reportada por <em>Veja/Abril</em>, <em>Metrópoles</em>, <em>Folha de S.Paulo</em> e <em>CNN Brasil</em>: informa capacidade fabril anual de até 10 milhões de doses e declara não impor teto máximo de compra ao Brasil, atribuindo volumes aos pedidos formalizados via OPAS.</li>
-      <li><strong>Ministério da Saúde / Ministro Alexandre Padilha (<code>@padilhando</code>).</strong> Pronunciamento oficial em vídeo sobre aquisições de vacinas contra mpox via Fundo Rotatório da OPAS (2023–2026), tratativas com fabricante do Japão e projeto da vacina nacional (Fiocruz/UFMG), publicado em 16 dez. 2026.</li>
-      <li><strong>BRASIL. Diário Oficial da União (DOU) — Portaria GM/MS nº 12.683, de 09 dez. 2026.</strong> Seção 1, Edição Extra nº 232-C, 10 dez. 2026, págs. 10–11. Institui a Sala de Situação Nacional para Mpox na SVSA (coordenação DATHI, secretaria-executiva DEMSP, participação da SCTIE e órgãos consultivos: Anvisa, Fiocruz, OPAS, CNS, CONASS e CONASEMS).</li>
-      <li><strong>BRASIL. Diário Oficial da União (DOU) — Portaria GM/MS nº 7.264, de 20 jun. 2025.</strong> Seção 1, 23 jun. 2025, p. 119. Desativa o COE-Mpox instituído pela Portaria GM/MS nº 5.192/2024 (DOU 15 ago. 2024, p. 48). Painel Mpox/MS: 1.127 confirmados e prováveis (1.081 confirmados) em 2025 (~697 no 1º sem. e ~430 no 2º sem.); mais de 3.000 casos e 5 óbitos noticiados em 2026.</li>
-      <li><strong>BRASIL. Decreto nº 12.708/2025</strong> (estrutura regimental vigente do Ministério da Saúde — SCTIE); <strong>Decreto nº 7.646/2011, art. 25</strong> (prazo de 180 dias após incorporação); <strong>Lei nº 8.080/1990, art. 19-T, § único, II</strong> c/c <strong>Lei nº 9.782/1999, art. 8º, § 5º</strong>.</li>
-      <li><strong>BRASIL. Lei nº 12.527/2011 (LAI)</strong> — arts. 7º (§ 2º e § 3º), 11 (§§ 1º, 2º e 4º), 22 e 23; <strong>Lei nº 13.709/2018 (LGPD)</strong>; <strong>Lei nº 14.289/2022</strong> (sigilo de pessoas vivendo com HIV ou aids).</li>
-      <li><strong>Ministério Público Federal (MPF / PR-AC — Dr. Lucas Costa Almeida Dias) — Inquérito Civil nº 1.10.000.001360/2026-74.</strong> 1º protocolo de subsídios pelo <strong>História LGBTI+</strong> em <strong>04 dez. 2026</strong>; Recomendação formal do MPF expedida em dez. 2026; e <strong>2ª Atualização Técnica protocolada em 20 dez. 2026</strong>.</li>
-      <li><strong>8 Protocolos Oficiais no Informa.BR / CGU (LAI — 20 dez. 2026 · Prazo legal: 11 jan. 2027).</strong> NUPs <code>25072.082986/2026-52</code>, <code>25072.082987/2026-05</code>, <code>25072.082988/2026-41</code>, <code>25072.082989/2026-96</code> (MS), <code>25072.082990/2026-11</code> (Anvisa), <code>25072.082991/2026-65</code> (Fiocruz), <code>23546.177982/2026-11</code> (UFMG) e <code>01233.000497/2026-32</code> (Finep).</li>
-      <li><strong>Ofício à Representação da OPAS/OMS no Brasil (dez. 2026).</strong> Pedido formal de esclarecimentos públicos encaminhado pelo <strong>História LGBTI+</strong> sobre regras de alocação da MVA-BN no Fundo Rotatório Regional, janelas de oferta (2023–2026, com destaque para 2025) e transparência de preços referenciais.</li>
-      <li><strong>Sistema Interamericano de Direitos Humanos (CIDH / OEA).</strong> Convenção Americana sobre Direitos Humanos (arts. 13, 24, 26 e 41) e Regulamento da CIDH (art. 66 — Audiências Temáticas; relatorias REDESCA, Direitos das Pessoas LGBTI e RELE).</li>
+      <li>Ministério da Saúde (DPNI/DATHI/SVSA). Nota Técnica Conjunta nº 493/2026 (17/12/2026) e Nota Técnica Conjunta nº 403/2026 (05/11/2026) — regras de vacinação contra mpox, prioridade de 15 dias pós-descongelamento e vias subcutânea/intradérmica.</li>
+      <li>Ministério da Saúde (DECIS/SCTIE). Nota Informativa nº 5/2026-DECIS/SCTIE/MS (Processo SEI 25000.175815/2025-39, jan/2026) — ranqueamento do PDIL e classificação em 21º lugar da vacina nacional contra mpox (CTVacinas/UFMG) após bloqueios orçamentários de 2025.</li>
+      <li>Diário Oficial da União (DOU). Portaria GM/MS nº 5.192/2024 (criação do COE-Mpox, ago/2024); Portaria GM/MS nº 7.264/2025 (desativação do COE-Mpox, jun/2025); Portaria GM/MS nº 12.683/2026 (Sala de Situação Nacional para Mpox, Edição Extra nº 232-C, 10/12/2026, págs. 10–11).</li>
+      <li>Ministério da Saúde, Agência Brasil (EBC) e SES-DF (18–19/12/2026) — início da distribuição de 25 mil doses (13.120 iniciais para 18 estados; 500 frascos no DF) e pedido formalizado de 127 mil doses via Fundo Rotatório da OPAS para janeiro de 2027.</li>
+      <li>Pronunciamento em vídeo do ministro da Saúde Alexandre Padilha (16/12/2026) e nota pública da fabricante Bavarian Nordic à imprensa brasileira (Veja/Abril, Metrópoles, Folha de S.Paulo, CNN Brasil e Folha de Pernambuco, 17–18/12/2026).</li>
+      <li>Anvisa. Voto nº 54/2024/SEI/DIRE2/ANVISA (Processo 25351.905294/2024-94, mar/2024), RDC nº 203/2017 e Lei nº 9.782/1999 (art. 8º, § 5º).</li>
     </ol>
 
-    <h3 class="t-h3 mt-4">Vigilância epidemiológica, efetividade vacinal e genômica</h3>
+    <h3>Epidemiologia, mercado global e prevenção combinada</h3>
     <ol class="mpox-ref-list">
-      <li><strong>Ministério da Saúde / SVSA.</strong> Painel de Monitoramento da Mpox, Boletins Epidemiológicos e Rede Nacional de Dados em Saúde (RNDS), séries históricas 2022 a novembro de 2026.</li>
-      <li><strong>Ministério da Saúde / DATHI / SVSA.</strong> Painel de Monitoramento da Profilaxia Pré-Exposição ao HIV (PrEP), 2025/2026 (~166,1 mil usuários ativos no SUS).</li>
-      <li><strong>Ministério da Saúde / DPNI / SVSA.</strong> Nota Técnica Conjunta nº 403/2026-DPNI/SVSA/MS (indicações prioritárias e adoção da via intradérmica 0,1 mL para imunocompetentes elegíveis, mantendo 0,5 mL subcutâneo para PVHA imunossuprimidas).</li>
-      <li><strong>Secretaria de Estado da Saúde de São Paulo (SES-SP), SMS-SP e Instituto Adolfo Lutz (IAL).</strong> Monitoramento por Semanas Epidemiológicas (SE 40 a 48), remessa de 1.000 doses ao estado (600 doses à capital) em 23 a 25/11/2026 e vigilância genômica (expansão do Clado Ib ao lado do Clado IIb).</li>
-      <li><strong>SES-RJ e SESA-CE.</strong> Boletins estaduais de vigilância de mpox (novembro de 2026), incluindo registro de 1 óbito em paciente imunossuprimido no Rio de Janeiro e aceleração de casos em Fortaleza/CE.</li>
-      <li><strong>Deputy, N. P.; Deckert, J.; Chard, A. N.; Dalton, A. F. et al. (2023).</strong> Vaccine Effectiveness of JYNNEOS against Mpox Disease in the United States. <em>New England Journal of Medicine (NEJM)</em>, 388:2434-2443 (efetividade de 66,0% com 2 doses vs. 35,8% com 1 dose).</li>
-      <li><strong>Dalton, A. F. et al. (2023).</strong> Estimated Effectiveness of JYNNEOS Vaccine in Preventing Mpox: A Multijurisdictional Case-Control Study — United States. <em>CDC Morbidity and Mortality Weekly Report (MMWR)</em>, 72(20):553-558 (efetividade de 86% com 2 doses vs. 75% com 1 dose).</li>
-      <li><strong>UK Health Security Agency (UKHSA) / NHS England.</strong> Mpox vaccination data (&gt;165 mil doses aplicadas: 101 mil D1 e 63 mil D2) e lançamento do programa nacional de vacinação pré-exposição de rotina em serviços de saúde sexual (agosto de 2025).</li>
-      <li><strong>Centers for Disease Control and Prevention (CDC / EUA).</strong> JYNNEOS Vaccine Administration Data (&gt;1,2 milhão de doses) e diretrizes de vacinação pré-exposição focalizada.</li>
-      <li><strong>IBGE e Office for National Statistics (ONS / Reino Unido).</strong> Estimativas populacionais de referência (Brasil ~212,6 milhões; Inglaterra ~57 milhões) para normalização proporcional por 100 mil habitantes.</li>
+      <li>Ministério da Saúde / SVSA. Painel Mpox Brasil (2022–2026) e Painel PrEP/DATHI (2025–2026, ~166,1 mil usuários ativos). Instituto Adolfo Lutz (SP) — vigilância genômica (Clados Ib e IIb).</li>
+      <li>Deputy, N. P. et al. (2023), <em>NEJM</em> 388:2434–2443; Dalton, A. F. et al. (2023), <em>CDC MMWR</em> 72(20):553–558. UKHSA/NHS England (&gt;165 mil doses) e CDC/EUA (&gt;1,2 milhão de doses).</li>
+      <li>OMS (Pré-qualificação MVA-BN, set/2024; EUL LC16m8, nov/2024; <em>Strategic Framework for Mpox 2024–2027</em>); UNICEF Supply Division (<em>Mpox vaccine prices</em>, 2026); Public Citizen (2024–2026).</li>
+      <li>Ministério da Saúde (2017), <em>Prevenção Combinada do HIV</em>; Resolução CNS nº 719/2023; Nota Pública do GT Saúde da População LGBTI+ da Abrasco (nov/2026); Sousa, Sousa &amp; Fronteira (2022), <em>REBEn</em>.</li>
     </ol>
 
-    <h3 class="t-h3 mt-3">Legislação, portarias, regulação sanitária e controle externo</h3>
+    <h3>Protocolos, legislação e instâncias de controle</h3>
     <ol class="mpox-ref-list">
-      <li><strong>Constituição da República Federativa do Brasil (1988).</strong> Art. 5º, XXXIV (direito de petição), arts. 127 e 129, III (Ministério Público), art. 134 (Defensoria Pública), arts. 196 e 198 (direito à saúde e participação social) e art. 220 (liberdade de imprensa; ADPF 130/STF).</li>
-      <li><strong>Lei nº 6.360/1976 (art. 12), Lei nº 8.080/1990, Lei nº 8.142/1990, Lei nº 9.313/1996, Lei nº 12.401/2011 (CONITEC) e Lei nº 12.527/2011 (LAI / Decreto nº 7.724/2012 / Súmula CMRI nº 6/2015).</strong> Arcabouço jurídico do SUS, controle social, registro sanitário, incorporação tecnológica e transparência pública.</li>
-      <li><strong>Lei nº 9.279/1996 (LPI), ADI 5529/STF (2021) e Lei nº 14.200/2021 (Veto nº 48/2021).</strong> Regime de patentes e limites práticos da licença compulsória para vacinas biológicas sem transferência de <em>know-how</em>.</li>
-      <li><strong>Anvisa.</strong> Lei nº 9.782/1999 (art. 8º, § 5º), RDC nº 203/2017 (art. 3º, III — importação excepcional permanente de imunobiológicos do PNI via OPAS), histórico das normas emergenciais RDC nº 747/2022 (revogada em jul/2024) e RDC nº 892/2024 (vigência cessada pelo art. 25 com o encerramento da 2ª ESPII em 05/09/2025).</li>
-      <li><strong>Ministério da Saúde.</strong> Portaria GM/MS nº 5.192, de 14 de agosto de 2024 (DOU 15/08/2024, p. 48) — instituiu o COE-Mpox com 25 titulares (18 MS + 7 externos, incluindo 1 vaga do CNS), posteriormente <strong>desativado pela Portaria GM/MS nº 7.264/2025</strong> (DOU 23/06/2025, p. 119).</li>
-      <li><strong>Ministério da Saúde.</strong> Portaria GM/MS nº 4.473, de 20 de junho de 2024 (PDIL); Portaria GM/MS nº 12.301, de 27 de outubro de 2026 (PNISD); Lei Complementar nº 177/2021 (vedação ao contingenciamento do FNDCT) e execução orçamentária do PNI (2025–2026).</li>
-      <li><strong>Conselho Nacional de Saúde (CNS).</strong> Resolução CNS nº 719, de 17 de agosto de 2023 (consolida diretrizes, propostas e moções da 17ª Conferência Nacional de Saúde, incluindo propostas para uma Política Nacional de Comunicação Pública do SUS).</li>
-      <li><strong>Ministério Público Federal (MPF / Procuradoria da República no Acre).</strong> Inquérito Civil nº <strong>1.10.000.001360/2026-74</strong>, instaurado em novembro de 2026 apurando aquisições, distribuição, validade de estoques e critérios de vacinação contra mpox após suspensão no Distrito Federal (03/11/2026), com subsídios técnicos protocolados pelo <strong>História LGBTI+</strong> em <strong>04/12/2026</strong>.</li>
-    </ol>
-
-    <h3 class="t-h3 mt-3">Economia política da saúde, pipeline vacinal e organismos internacionais</h3>
-    <ol class="mpox-ref-list">
-      <li><strong>Organização Mundial da Saúde (OMS).</strong> <em>Strategic Framework for Enhancing Prevention and Control of Mpox (2024–2027)</em>; Pré-qualificação da MVA-BN (13/09/2024); Listagem EUL da LC16m8 com contraindicação a imunossuprimidos (19/11/2024); Encerramento da 2ª ESPII (05/09/2025); Access and Allocation Mechanism (AAM / Africa CDC / Gavi / UNICEF / CEPI).</li>
-      <li><strong>Organização Pan-Americana da Saúde (OPAS).</strong> Dados regionais do Fundo Rotatório para acesso à vacina MVA-BN (~50 mil esquemas completos na América Latina até 2025).</li>
-      <li><strong>Public Citizen (2024), UNICEF Supply Division (2025/2026) e Bavarian Nordic A/S (2025/2026).</strong> Levantamento sobre fomento e contratos públicos dos EUA (&gt;US$ 2,3 bilhões desde 2003), preços referenciais (~US$ 65 UNICEF a US$ 100 comercial), expansão fabril anunciada (até 10 milhões de doses até 2025) e demonstrações financeiras Q3 2026.</li>
-      <li><strong>CTVacinas/UFMG, Bio-Manguinhos/Fiocruz e MCTI/Finep (2025/2026).</strong> Desenvolvimento da candidata vacinal nacional MVA contra mpox (pré-clínico concluído, preparo de DDCM para Fase 1), pacote compartilhado de R$ 161,5 milhões no PDIL e R$ 80 milhões no CNVacinas.</li>
-      <li><strong>Pipeline global de nova geração (mRNA):</strong> BioNTech/CEPI <strong>BNT166a</strong> (resultados de Fase 1/2 publicados em <em>The Lancet Infectious Diseases</em>, set/2026; Fase 2 <code>NCT07379580</code> na África) e Moderna <strong>mRNA-1769</strong> (dados pré-clínicos na <em>Cell</em>; ensaio Fase 1/2 <code>NCT05995275</code> e avanço para Fase 2).</li>
-      <li><strong>Comissão Interamericana de Direitos Humanos (CIDH / OEA) e ACNUDH / ONU.</strong> Resolução CIDH nº 1/2021 (parâmetros interamericanos de transparência, vacinas e direitos humanos, aplicada por analogia); Protocolo de San Salvador (art. 10); Procedimentos Especiais da ONU (Relatoria Especial sobre o Direito à Saúde e Especialista Independente SOGI).</li>
-    </ol>
-
-    <h3 class="t-h3 mt-3">Saúde coletiva, prevenção combinada, estigma e cena cultural</h3>
-    <ol class="mpox-ref-list">
-      <li><strong>Abrasco / GT Saúde da População LGBTI+.</strong> Nota Pública sobre o recrudescimento da mpox no Brasil (novembro de 2026), cobrando ampliação vacinal, transparência de estoques, controle social e inclusão obrigatória de orientação sexual e identidade de gênero nos sistemas do SUS.</li>
-      <li><strong>Ministério da Saúde (2017).</strong> <em>Prevenção Combinada do HIV: bases conceituais para profissionais, trabalhadores(as) e gestores(as) de saúde</em>. Brasília: MS; e referenciais teóricos de vulnerabilidade programática de <strong>Ayres, J. R. C. M.</strong> (<em>Ciência &amp; Saúde Coletiva</em>), <strong>Parker, R.</strong> (ABIA) e <strong>UNAIDS</strong>.</li>
-      <li><strong>Sousa, A. F. L.; Sousa, A. R.; Fronteira, I. (2022).</strong> Monkeypox: between precision public health and stigma risk. <em>Revista Brasileira de Enfermagem (REBEn)</em>, v. 75, n. 5.</li>
-      <li><strong>Galvão, J. (2000).</strong> <em>AIDS no Brasil: a agenda de construção de uma epidemia</em> (São Paulo: ABIA / Editora 34); <strong>Terto Jr., V. (2002).</strong> <em>Horizontes Antropológicos</em>, ano 8, n. 17; <strong>Grangeiro, A.; Silva, L. L.; Teixeira, P. R. (2009).</strong> Resposta à aids no Brasil: contribuições dos movimentos sociais e da reforma sanitária. <em>Revista Panamericana de Salud Pública</em>.</li>
-      <li><strong>Comunicados públicos da cena cultural (novembro de 2026).</strong> Adiamento preventivo da Festa Kevin (14/11/2026, SP / Shotgun) e suspensão temporária do Dédalos Rio (9 a 19/11/2026, RJ / Tempo Real RJ).</li>
+      <li>MPF (PR/AC — Dr. Lucas Costa Almeida Dias). Inquérito Civil nº 1.10.000.001360/2026-74: subsídios protocolados em 04/12/2026, Recomendação do MPF de dez/2026 e 2ª atualização técnica em 20/12/2026.</li>
+      <li>Informa.BR / CGU (LAI — prazo legal 11/01/2027): NUPs <code>25072.082986/2026-52</code>, <code>25072.082987/2026-05</code>, <code>25072.082988/2026-41</code>, <code>25072.083064/2026-62</code>, <code>25072.082989/2026-96</code>, <code>25072.083063/2026-18</code>, <code>25072.082990/2026-11</code>, <code>25072.082991/2026-65</code>, <code>23546.177982/2026-11</code> e <code>01233.000497/2026-32</code>.</li>
+      <li>Ofício encaminhado à Representação da OPAS/OMS no Brasil (dez/2026); Lei nº 8.080/1990 (art. 19-T), Decreto nº 7.646/2011 (art. 25), Decreto nº 12.708/2025 (SCTIE), Lei nº 12.527/2011 (LAI), Lei nº 13.709/2018 (LGPD) e Lei nº 14.289/2022; Convenção Americana sobre Direitos Humanos (arts. 13, 24, 26 e 41) e Regulamento da CIDH/OEA (art. 66).</li>
     </ol>
   </div>
 </section>
@@ -1893,3 +1276,4 @@ extra_head: |
   }
 })();
 </script>
+

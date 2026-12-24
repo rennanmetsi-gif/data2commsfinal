@@ -1,15 +1,15 @@
 ---
-title: "Shows de Leonardo somam R$ 32,87 milhões em verba pública e expõem falhas em 11 partidos"
+title: "Shows de Leonardo em 2026 somam R$ 32,87 milhões em verba pública e expõem falhas em 11 partidos"
 date: "2026-12-24 13:15:00 -03:00"
 category: "Apuração documental"
 location: "São Paulo"
 image: "/assets/press/2026-12-24-leonardo-shows-publicos-capa.jpg"
 image_alt: "Cantor Leonardo em apresentação ao vivo durante show público no Amapá"
 image_caption: "Foto: Festa da virada na Beira Rio (2023 - 2024), por Félix Alencar e Maksuel Martins / Governo do Estado do Amapá, via Wikimedia Commons, licença CC BY 3.0 (imagem redimensionada)."
-social_title: "Shows de Leonardo somam R$ 32,87 milhões em verba pública e expõem falhas em 11 partidos"
-social_description: "Levantamento em dez estados acha shows pagos antes da publicação no portal federal, atrasos de até 211 dias e 23 contratos sem planilha de custos."
-description: "Levantamento em dez estados acha shows pagos antes da publicação no portal federal, atrasos de até 211 dias e 23 contratos sem planilha de custos."
-excerpt: "Levantamento em dez estados acha shows pagos antes da publicação no portal federal, atrasos de até 211 dias e 23 contratos sem planilha de custos."
+social_title: "Shows de Leonardo em 2026 somam R$ 32,87 milhões em verba pública e expõem falhas em 11 partidos"
+social_description: "Apuração em dez estados aponta pagamentos antes do PNCP, atrasos de até 211 dias e 23 contratos sem custos abertos; 13 Tribunais de Contas foram acionados."
+description: "Apuração em dez estados aponta pagamentos antes do PNCP, atrasos de até 211 dias e 23 contratos sem custos abertos; 13 Tribunais de Contas foram acionados."
+excerpt: "Apuração em dez estados aponta pagamentos antes do PNCP, atrasos de até 211 dias e 23 contratos sem custos abertos; 13 Tribunais de Contas foram acionados."
 download_docx: "/assets/press/2026-12-24-dossie-shows-publicos-leonardo-2026.docx"
 attachment_url: "/assets/press/leonardo-2026/auditoria_contratos_exclusivos_leonardo_2026.xlsx"
 attachment_label: "Baixar base de contratos"
@@ -530,9 +530,9 @@ contact_email: "rennanmetsi@data2comms.com.br"
   </table>
 </div>
 
-<h2>Treze Tribunais de Contas serão acionados</h2>
+<h2>Treze Tribunais de Contas foram acionados</h2>
 
-<p>Com base nos documentos reunidos até 24 de dezembro de 2026, a Data2Comms e o projeto História LGBTQIA+ preparam <strong>13 pedidos formais de verificação e esclarecimentos</strong> às Ouvidorias de 12 Tribunais de Contas estaduais, em São Paulo, Paraná, Rio de Janeiro, Minas Gerais, Maranhão, Sergipe, Pernambuco, Rio Grande do Norte, Paraíba, Rondônia, Amazonas e Espírito Santo, e do Tribunal de Contas dos Municípios de Goiás, o TCM-GO, responsável por fiscalizar Nova Veneza. Os pedidos solicitam apuração preliminar com contraditório sobre os registros públicos encontrados. Esta página será atualizada com cada número de protocolo assim que os envios forem concluídos.</p>
+<p>Com base nos documentos reunidos até 24 de dezembro de 2026, a Data2Comms e o projeto História LGBTQIA+ acionaram <strong>13 Tribunais de Contas</strong> com pedidos formais de verificação e esclarecimentos às Ouvidorias de 12 tribunais estaduais, em São Paulo, Paraná, Rio de Janeiro, Minas Gerais, Maranhão, Sergipe, Pernambuco, Rio Grande do Norte, Paraíba, Rondônia, Amazonas e Espírito Santo, e do Tribunal de Contas dos Municípios de Goiás, o TCM-GO, responsável por fiscalizar Nova Veneza. Os pedidos solicitam apuração preliminar com contraditório sobre os registros públicos encontrados. Esta página será atualizada com os respectivos números de protocolo e eventuais respostas dos órgãos de controle.</p>
 
 <h2>Documentos e bases abertas</h2>
 

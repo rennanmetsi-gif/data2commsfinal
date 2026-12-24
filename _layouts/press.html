@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  {%- assign press_seo_title = page.title | truncate: 62 | append: ' | Imprensa data2comms' -%}
+  {%- assign press_seo_title = page.social_title | default: page.title | append: ' | Imprensa data2comms' -%}
   {%- assign press_desc = page.description | default: page.excerpt | strip_html | strip_newlines | truncate: 160 -%}
   {%- assign canonical_url = site.url | append: page.url -%}
   {%- assign raw_img = page.image | default: '/assets/images/og-data2comms.png' -%}
@@ -97,7 +97,6 @@
           <a href="/imprensa.html" class="back-link">← Voltar para sala de imprensa</a>
 
           <div class="press-meta-bar">
-            <span class="press-kicker">{{ press_cat }}</span>
             <span class="press-dateline">
               {%- if page.location %}{{ page.location }}, {% endif -%}
               <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d/%m/%Y" }}</time>
@@ -148,7 +147,7 @@
             </p>
 
             <div class="press-contact-meta">
-              <strong>Data2Comms — Assessoria de Imprensa e Relações Públicas</strong><br>
+              <strong>Data2Comms: Assessoria de Imprensa e Relações Públicas</strong><br>
               Atendimento: Rennan Metsi<br>
               Telefone / WhatsApp: <a href="https://wa.me/5511976628211" target="_blank" rel="noopener noreferrer">(11) 97662-8211</a><br>
               E-mail: <a href="mailto:{{ press_email }}">{{ press_email }}</a>

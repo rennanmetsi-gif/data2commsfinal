@@ -24,7 +24,6 @@ description: "Comunicados oficiais, apurações documentais, releases em Word (.
       {% if item_cat == '' %}{% assign item_cat = 'Comunicado à imprensa' %}{% endif %}
       <article class="card-light" style="padding: clamp(1.75rem, 3.5vw, 2.5rem);" data-reveal>
         <div class="press-meta-bar" style="margin-top: 0; margin-bottom: 0.75rem;">
-          <span class="press-kicker">{{ item_cat }}</span>
           <span class="press-dateline">
             {%- if item.location %}{{ item.location }}, {% endif -%}
             <time datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: "%d/%m/%Y" }}</time>
